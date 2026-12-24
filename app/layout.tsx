@@ -7,6 +7,8 @@
 // every look.
 import "./frame.css";
 import "./globals.css";
+import { siteConfig } from "@/lib/site-config";
+import { AnalyticsTags } from "@/components/AnalyticsTags";
 
 export const metadata = {
   // Native home pages can bypass PageRenderer. Stamp the shared layout once.
@@ -16,5 +18,12 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  // PageRenderer owns <html>/<head>; the loader mounts once here, in the body
+  // tree of every page (not-found included), and renders nothing itself.
+  return (
+    <>
+      {children}
+      <AnalyticsTags tags={siteConfig.analyticsTags} />
+    </>
+  );
 }
