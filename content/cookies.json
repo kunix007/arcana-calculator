@@ -1,25 +1,39 @@
 {
-  "title": "Cookie Policy — Arcana Calculator",
-  "description": "Cookie Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
+  "title": "Cookie Policy – Arcana Calculator",
+  "description": "Arcana Calculator sets no advertising or tracking cookies. See what does and does not reach your browser.",
   "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Arcana Calculator. Practices change only after this page is updated.",
-  "ctas": [],
+  "heroText": "This page explains what Arcana Calculator writes to your browser: the honest answer is almost nothing.",
+  "ctas": [
+    {
+      "label": "Back to Arcana Calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "no-tracking-cookies",
+      "title": "No advertising or tracking cookies",
+      "body": "Arcana Calculator sets no advertising cookies, no analytics cookies and no cross-site tracking of any kind. Your birth dates are calculated in your browser and are never sent anywhere, so there is nothing cookie-related to attach them to. The site runs no ad networks and no consent banner, because there is nothing to consent to."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "local-browser-storage",
+      "title": "What your browser keeps locally",
+      "body": "Your browser may keep ordinary local storage entries, such as a saved interface preference, so the tool remembers a setting between visits. That storage stays on your device, belongs to your browser profile, and is never readable by other websites. Clearing site data in your browser removes it like any other site's data."
+    },
+    {
+      "id": "clearing-cookies",
+      "title": "Clearing data yourself",
+      "body": "Every major browser lets you delete cookies and site data per site, usually under settings, privacy, then site data. Look for this site's address in the list and remove it. If you have questions this page does not cover, the [contact page](/contact/) is the fastest way to reach the owner."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-24"
+    "@type": "Article",
+    "headline": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Arcana Calculator"
+    }
   }
 }

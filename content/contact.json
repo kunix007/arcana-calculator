@@ -1,41 +1,50 @@
 {
   "title": "Contact Arcana Calculator",
-  "description": "Write to Arcana Calculator through the message form: report a wrong result, suggest a feature, or ask a privacy question.",
-  "h1": "Contact",
-  "heroText": "The message form below goes straight to the site's owner, who reads every message and usually replies within a few days.",
-  "ctas": [],
+  "description": "Write to Arcana Calculator about a wrong result, a missing feature or a privacy request. Use the message form; replies come by email to the address you give.",
+  "h1": "Contact Arcana Calculator",
+  "heroText": "This site is an independent calculator run by its owner, with no support desk. The message form below reaches the owner directly, and every message is read.",
+  "ctas": [
+    {
+      "label": "Go back to the calculator",
+      "href": "/destiny-matrix-calculator/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
       "id": "what-to-write",
-      "title": "What to write",
-      "body": "Most messages fall into one of these. Include the details listed, and the reply can actually fix or answer something.",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these kinds. Pick whichever fits and include the details listed.",
       "items": [
         {
           "title": "A result that looks wrong",
-          "body": "Include the birth date exactly as you typed it, and the card numbers the result showed for Method A and Method B. The arithmetic paths printed under each card are a big help, and so is saying which of the two you expected to come out differently."
+          "body": "Give the exact birth date you entered and the result you expected, so the arithmetic can be checked step by step against the published rule."
         },
         {
-          "title": "A missing feature or idea",
-          "body": "Say what you tried to do and what stopped you. If another calculator has the feature, a link helps — this page shapes what gets built next."
+          "title": "A missing feature or a mistake in the text",
+          "body": "Say which page you were on and what you expected to see. Reports of unclear wording are as useful as reports of wrong numbers."
         },
         {
-          "title": "A privacy or deletion request",
-          "body": "The calculator runs in your browser and keeps nothing; the only record this site holds is a message sent through this form, stored with the reply address it came from — see the [privacy policy](/privacy/). To have one deleted, say so in the message and include that address."
+          "title": "Privacy or deletion requests",
+          "body": "Because calculations run in your browser, no birth dates are stored on any server. If you believe data about you exists anyway, describe it and it will be removed."
         }
       ]
     },
     {
-      "id": "what-we-cannot-help",
-      "title": "What we cannot help with",
-      "body": "For the record: the calculator is free, needs no account, and reads birth dates only. The site cannot give medical, legal or financial advice, and there are no paid plans or subscriptions to cancel."
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "A working email address in the form so a reply can reach you, and the page address or the input you used. Messages about a result without the birth date entered cannot be checked."
+    },
+    {
+      "id": "not-covered",
+      "title": "What this site cannot help with",
+      "body": "Personal readings, predictions or advice about your life, health, money or relationships: the calculators here are arithmetic and entertainment, and the owner does not interpret charts for individuals. Those questions are outside what the [destiny matrix calculator](/destiny-matrix-calculator/) and the rest of the site can answer."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Contact Arcana Calculator",
-    "publisher": {
-      "@id": "https://site.example/#organization"
-    }
+    "description": "How to reach the owner of Arcana Calculator: what to write, what to include, and what the site cannot help with."
   }
 }

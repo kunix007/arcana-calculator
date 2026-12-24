@@ -1,0 +1,135 @@
+{
+  "title": "Destiny Matrix Compatibility – Free Couple Calculator",
+  "description": "Compare two birth dates and see destiny matrix compatibility side by side: each partner's core arcana positions and the numbers of your shared lines. Free online.",
+  "h1": "Destiny Matrix Compatibility",
+  "heroText": "Enter two birth dates and the calculator places each partner's core positions side by side, then computes the arcana numbers of the lines the two charts share, each with its name and a one-line meaning. Free and no sign-up.",
+  "ctas": [
+    {
+      "label": "Check our compatibility",
+      "href": "/destiny-matrix-compatibility/",
+      "primary": true
+    },
+    {
+      "label": "Read one chart first",
+      "href": "/destiny-matrix-calculator/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the comparison works",
+      "body": "Each birth date is reduced into its own matrix of destiny chart the same way the single calculator does it. The compatibility view then lines the two charts up so the differences and the shared lines are easy to see.",
+      "steps": [
+        {
+          "title": "Two charts, one screen",
+          "body": "Each partner's core positions are computed from their own date: the day, month and year values and the sums between them, every one reduced to an arcana number from 1 to 22."
+        },
+        {
+          "title": "Core positions side by side",
+          "body": "The headline positions of both charts are shown together, each with its arcana number, name and a one-line meaning, so you can compare temperament and life approach at a glance."
+        },
+        {
+          "title": "Shared-line numbers",
+          "body": "The lines both charts carry, such as the love line and money line, are computed for the pair. Each shared position is shown with its number, name and meaning."
+        },
+        {
+          "title": "Read it as a conversation",
+          "body": "Where the numbers differ, the meanings describe two different styles meeting; where they match, they describe a strength the pair repeats. Use each line as a prompt to talk, not as a verdict."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Compatibility questions",
+      "body": "Short answers to what couples and friends ask after seeing the two charts side by side. The comparison steps above cover how the numbers are built."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do both people need their full charts for this?",
+      "answer": "No. Only two birth dates are needed. Each partner's chart is computed on the spot, and you can still open either person's [full destiny matrix chart](/destiny-matrix-calculator/) afterwards if you want every position."
+    },
+    {
+      "question": "What are the shared lines in a compatibility reading?",
+      "answer": "They are the positions the two charts share, most often read as the love line and money line of the pair. Each shows one arcana number with its name and a short meaning for the two of you together."
+    },
+    {
+      "question": "Can I check compatibility with a friend or a business partner?",
+      "answer": "Yes. The comparison works on any two birth dates. The love line reads closest to romance, while the other core positions and shared lines describe working styles and likely friction points just as well."
+    },
+    {
+      "question": "Does a low match mean the relationship will fail?",
+      "answer": "No. Destiny matrix compatibility is a reflective numerology exercise, not a prediction. Different numbers usually mean different habits, and how a couple handles those differences matters far more than any chart."
+    },
+    {
+      "question": "How is this different from a tarot reading?",
+      "answer": "A tarot reading draws cards at random; a destiny matrix is computed from birth dates, so the same dates always give the same numbers. Both use the 22 major arcana, but only the matrix is repeatable and checkable."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Destiny Matrix Compatibility Calculator",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Arcana Calculator"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do both people need their full charts for this?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Only two birth dates are needed. Each partner's chart is computed on the spot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the shared lines in a compatibility reading?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are the positions the two charts share, most often read as the love line and money line of the pair."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I check compatibility with a friend or a business partner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The comparison works on any two birth dates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a low match mean the relationship will fail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Destiny matrix compatibility is a reflective numerology exercise, not a prediction."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is this different from a tarot reading?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A tarot reading draws cards at random; a destiny matrix is computed from birth dates, so the same dates always give the same numbers."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

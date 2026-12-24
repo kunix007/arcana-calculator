@@ -1,0 +1,170 @@
+{
+  "title": "Destiny Matrix Calculator – Free 22-Arcana Chart Online",
+  "description": "Free destiny matrix calculator: your full 22-arcana chart from a birth date, every position with its number, name and meaning, including the karmic tail. No sign-up.",
+  "h1": "Destiny Matrix Calculator",
+  "heroText": "Enter a birth date and this destiny matrix calculator fills all 22 positions of your chart: the personality line, love line, money line, the four corner arcana and the karmic tail. Each position shows its number, its card name and a one-line meaning. Everything is computed in your browser and nothing is uploaded.",
+  "ctas": [
+    {
+      "label": "Calculate my karmic tail",
+      "href": "/karmic-tail-calculator/",
+      "primary": true
+    },
+    {
+      "label": "Compare two charts",
+      "href": "/destiny-matrix-compatibility/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "chart-guide",
+      "title": "What the chart shows",
+      "body": "The matrix of destiny chart is an eight-pointed map of arcana numbers built from your date alone. Its lines group the positions into readable themes.",
+      "items": [
+        {
+          "title": "The four corners",
+          "body": "Your day, month and year reduced to arcana numbers, plus their sum. These four anchor the chart and reappear inside every other line."
+        },
+        {
+          "title": "Personality line",
+          "body": "The horizontal row across the middle: how you come across before you say a word, and the talents that feel natural to use."
+        },
+        {
+          "title": "Love line",
+          "body": "The line running toward relationships: what you bring to a partnership and what you look for in one."
+        },
+        {
+          "title": "Money line",
+          "body": "The line running toward work and income: where effort pays off most easily for you."
+        },
+        {
+          "title": "Karmic tail",
+          "body": "The three positions at the chart's bottom edge, read as the recurring pattern you are working through. They have their own [karmic tail calculator](/karmic-tail-calculator/) if you want them on their own page."
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "title": "How the 22 positions are calculated",
+      "body": "One rule fills the whole chart: sum the digits, and any total above 22 is reduced again by adding its digits. A total of 22 or less stays as it is.",
+      "steps": [
+        {
+          "title": "Reduce day, month, year",
+          "body": "Each of the three parts of your birth date becomes an arcana number. A day of 17 stays 17 (The Star); a year whose digits sum to 26 reduces to 8."
+        },
+        {
+          "title": "Sum the corners",
+          "body": "The fourth corner is the reduced sum of the first three, and it anchors the chart."
+        },
+        {
+          "title": "Fill the diagonals",
+          "body": "Each diagonal point is the reduced sum of the corner points that surround it, and the centre point is the reduced sum of the two diagonals."
+        },
+        {
+          "title": "Build the horizontal lines",
+          "body": "The personality, love and money line positions are each the reduced sum of the corner points on their side of the chart."
+        },
+        {
+          "title": "Close with the karmic tail",
+          "body": "The three tail positions are the reduced sums of the centre and the diagonal points above them, then reduced once more together. The rule comes from the community-maintained Natalia Ladini system, published as an [open specification](https://github.com/Akarishiki233/destiny-matrix-22-arcana-spec) with a cross-calculator [test suite](https://github.com/destinymatrixguide/destiny-matrix-calculator)."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "A worked example: 17 March 1988",
+      "body": "The same arithmetic your result screen shows, worked by hand.",
+      "steps": [
+        {
+          "title": "The corners",
+          "body": "Day 17 stays arcana 17, The Star. Month 3 is The Empress. The year digits 1+9+8+8 give 26, which reduces to 8, Strength. Their sum, 17+3+8=28, reduces to 10, The Wheel of Fortune."
+        },
+        {
+          "title": "One line filled",
+          "body": "The money line position on the work side sums its neighbouring corners: 3+8+10=21, The World. Every remaining position, down to the karmic tail, follows the same sum-and-reduce rule, and the finished chart shows all 22 at once."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Destiny matrix questions",
+      "body": "What visitors ask after seeing their first chart."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a destiny matrix?",
+      "answer": "A 22-position chart of Major Arcana numbers derived from your birth date, a form of birth date numerology. Each position sits on a line with a theme: personality, love, money, purpose and the karmic tail. It is read as a map of recurring patterns, not as a forecast."
+    },
+    {
+      "question": "Do I need my birth time or place?",
+      "answer": "No. The chart is computed from the day, month and year of your birth alone, so no time, place or name is needed, and approximations never change a result."
+    },
+    {
+      "question": "What does the karmic tail mean?",
+      "answer": "The three positions at the bottom of the chart, read as the pattern that keeps repeating until you work through it deliberately. Each carries its own arcana number and meaning; the [karmic tail calculator](/karmic-tail-calculator/) shows just those three."
+    },
+    {
+      "question": "Can I compare my chart with a partner's?",
+      "answer": "Yes. The [destiny matrix compatibility calculator](/destiny-matrix-compatibility/) takes two birth dates and places both partners' core positions side by side, marking the lines the two charts share."
+    },
+    {
+      "question": "Where does my birthday go when I calculate?",
+      "answer": "Nowhere. The reduction arithmetic runs entirely in your browser, so the date you type never leaves your device, and nothing about your reading is stored or sent to a server."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Destiny Matrix Calculator",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free destiny matrix calculator producing a full 22-arcana chart from a birth date, computed in the browser."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a destiny matrix?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 22-position chart of Major Arcana numbers derived from your birth date, read as a map of recurring patterns on lines of personality, love, money, purpose and the karmic tail."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need my birth time or place?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The chart is computed from the day, month and year alone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the karmic tail mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The three positions at the bottom of the chart, read as the pattern that keeps repeating until worked through deliberately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does my birthday go when I calculate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nowhere. The arithmetic runs entirely in your browser and nothing is stored or sent to a server."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

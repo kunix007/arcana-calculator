@@ -1,0 +1,39 @@
+{
+  "title": "Entertainment Disclaimer – Arcana Calculator",
+  "description": "Arcana Calculator results are for entertainment and reflection. Read what the site does and does not claim.",
+  "h1": "Entertainment Disclaimer",
+  "heroText": "Arcana Calculator turns birth dates into arcana numbers so you can reflect on them. It does not tell you what will happen to you.",
+  "ctas": [
+    {
+      "label": "Back to Arcana Calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-site-does",
+      "title": "What the site actually does",
+      "body": "Every calculator on this site runs the same kind of arithmetic: it reduces the digits of a birth date to a number from 1 to 22 and names the matching card among the 22 arcana of the major arcana cards. The destiny matrix chart works the same way for each of its positions, including the love line and the karmic tail. That is all a result is: a number, its card name, and a short traditional meaning."
+    },
+    {
+      "id": "what-it-does-not-do",
+      "title": "What it does not do",
+      "body": "No result on this site predicts your future, diagnoses anything, or replaces advice from a qualified professional on health, legal, financial or relationship matters. Two people with the same arcana number can live completely different lives, and many traditions count the cards differently. Treat each result as a prompt for your own thinking, not as an instruction or a verdict."
+    },
+    {
+      "id": "try-it-yourself",
+      "title": "Check the numbers yourself",
+      "body": "Because every result is arithmetic, you can verify it. Open the [destiny matrix calculator](/destiny-matrix-calculator/), enter your date, and follow the reduction steps shown beside each position; the [compatibility page](/destiny-matrix-compatibility/) does the same for two dates side by side. If any step does not match the formula you know, the [contact page](/contact/) is the place to tell us."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Entertainment Disclaimer",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Arcana Calculator"
+    }
+  }
+}

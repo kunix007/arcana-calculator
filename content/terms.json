@@ -1,34 +1,35 @@
 {
-  "title": "Terms of Use",
-  "description": "The terms of using Arcana Calculator: personal use, no warranties, no predictions, and the site's independence from the brands it names.",
+  "title": "Terms of Use – Arcana Calculator",
+  "description": "The simple rules for using Arcana Calculator: free use, no warranty, entertainment only.",
   "h1": "Terms of Use",
-  "heroText": "Plain terms for a free self-reflection tool.",
-  "ctas": [],
+  "heroText": "These terms cover how you may use Arcana Calculator and what the site promises — and does not promise — in return.",
+  "ctas": [
+    {
+      "label": "Back to Arcana Calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "acceptable-use",
-      "title": "Acceptable use",
-      "body": "Use the site for your own personal, lawful purposes. Do not scrape it at scale, resell it, or present its results as your own professional service."
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "Arcana Calculator is free to use, with no account required. You may use the calculators for yourself as often as you like. You may not resell the site, present it as your own service, or use automated tools to scrape it. The site is an independent calculator run by its owner, with no support desk; it is not affiliated with any tarot deck publisher or with any other calculator site you may have seen."
     },
     {
-      "id": "warranty-boundary",
-      "title": "What the results are",
-      "body": "The site provides the calculator as-is, with no warranty. A birth card is a symbolic framework for self-reflection, not a statement of fact about you and not a prediction of events. Decisions you make remain yours."
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The calculators are provided as they are, without any promise that every result will suit every purpose. Numerology formulas are traditions with more than one version, and the site explains on each tool page which formula it applies. If a result looks wrong, the best thing you can do is check it against the worked steps shown with the result, and [write to us through the contact page](/contact/) if it still does not add up."
     },
     {
-      "id": "liability",
-      "title": "Liability",
-      "body": "To the extent the law allows, the site's owner is not liable for any loss arising from use of the site or reliance on a reading."
+      "id": "entertainment-only",
+      "title": "Entertainment and reflection only",
+      "body": "Results on this site are for entertainment and personal reflection. Nothing here is advice about health, law, money or relationships, and nothing here predicts the future. That point is made in full on the [disclaimer page](/disclaimer/), which is part of these terms."
     },
     {
-      "id": "termination",
-      "title": "Changes and availability",
-      "body": "The site is offered free and may change or close at any time. If a page disappears, the other pages' terms still describe what was provided."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Independence",
-      "body": "Arcana Calculator is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to arcanacalculator.com, any tarot deck publisher, or any brand named on these pages; those names are used descriptively only."
+      "id": "changes-and-liability",
+      "title": "Changes and liability",
+      "body": "The owner may update these terms as the site changes; the date at the bottom of this page shows the current version. To the fullest extent the law allows, the owner is not liable for decisions you make based on results from the site. Using the site means you accept these terms."
     }
   ],
   "schema": {
@@ -36,7 +37,8 @@
     "@type": "Article",
     "headline": "Terms of Use",
     "publisher": {
-      "@id": "https://site.example/#organization"
+      "@type": "Organization",
+      "name": "Arcana Calculator"
     }
   }
 }

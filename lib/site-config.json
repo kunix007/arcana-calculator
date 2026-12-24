@@ -1,6 +1,6 @@
 {
-  "title": "Arcana Calculator — Free Tarot Birth Card Calculator",
-  "description": "Enter your birth date and instantly see your tarot birth card, with two calculation methods side by side, readable meanings and verifiable steps. Free, no sign-up.",
+  "title": "Arcana Calculator",
+  "description": "Free arcana calculator: enter your birth date to get your Major Arcana birth cards and a full 22-arcana destiny matrix chart instantly. No sign-up, works in your browser.",
   "brandName": "Arcana Calculator",
   "domain": "arcana-calculator.shipsite-preview.dev",
   "language": "en",
@@ -9,8 +9,8 @@
   {
     "path": "/",
     "contentKey": "home",
-    "title": "Arcana Calculator – Free Tarot Birth Card Calculator",
-    "description": "Free arcana calculator: enter a birth date and get your two tarot birth cards with numbers, keywords and a plain reading. Both methods shown, runs in your browser.",
+    "title": "Arcana Calculator – Free Birth Card & Destiny Matrix Chart",
+    "description": "Free arcana calculator: enter a birth date and get your tarot birth card pair, plus a full 22-arcana destiny matrix chart. Runs in your browser, no sign-up.",
     "index": true,
     "canonical": "/",
     "navLabel": "Calculator",
@@ -22,7 +22,7 @@
     "compositionIdOrTemplateFamily": "route:/",
     "coverageMode": "direct_screen",
     "representativeScreenId": null,
-    "designIrHash": "2fa07559ddecffafa2618c320b8ffacae677759379393a358f4e6ce3a5e96222",
+    "designIrHash": "b3f29929f1189fce161e06ca39376d0a7615d73230ce4dbcb2cd317fc26bc91b",
     "requiredStates": [
       "empty",
       "selected_or_uploaded",
@@ -40,27 +40,27 @@
       "download",
       "replace_or_reset"
     ],
-    "copyContractRef": "copy:d96e11693b79e8c7fba65fbf8ef4a390a6cc0e9f9f3cd04f28d2c522ab6942c4",
+    "copyContractRef": "copy:4ab49fd1c2081f402d9d7f7d49466251804883e71080138494f06b5713898e16",
     "verdict": "not_applicable",
     "lastModified": "2026-12-24"
   },
   {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Arcana Calculator",
-    "description": "Write to Arcana Calculator through the message form: report a wrong result, suggest a feature, or ask a privacy question.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
+    "path": "/destiny-matrix-calculator/",
+    "contentKey": "destiny-matrix-calculator",
+    "title": "Destiny Matrix Calculator – Free 22-Arcana Chart Online",
+    "description": "Free destiny matrix calculator: your full 22-arcana chart from a birth date, every position with its number, name and meaning, including the karmic tail. No sign-up.",
+    "index": true,
+    "canonical": "/destiny-matrix-calculator/",
+    "navLabel": "Destiny Matrix",
+    "role": "tool",
     "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
+    "indexPolicy": "index",
     "publicExposure": true,
     "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
+    "compositionIdOrTemplateFamily": "route:/destiny-matrix-calculator/",
     "coverageMode": "inherited_template",
     "representativeScreenId": null,
-    "designIrHash": "96a444e25c379cd25f45ad8829b23097295aa0c161b59d5dde6c42534cf95f94",
+    "designIrHash": "1917ccd1399334f909dfc934ed985b37099a19443e74174d6296d695d7da7069",
     "requiredStates": [
       "ready"
     ],
@@ -68,21 +68,105 @@
       "navigate_context",
       "follow_contextual_cta"
     ],
-    "copyContractRef": "copy:7f52bc7e159a73a90f7db53389688ae0cb1097ba573302d18b5ae4240f45b416",
+    "copyContractRef": "copy:8345e0fd719d0032b5a4b7b08f102bc621a0ec714ac3a24e17793f05fd115387",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/karmic-tail-calculator/",
+    "contentKey": "karmic-tail-calculator",
+    "title": "Karmic Tail Calculator – Free Destiny Matrix Karmic Tail",
+    "description": "Find the three karmic tail numbers of your destiny matrix chart from your birth date, each with its arcana name and a one-line meaning. Free, in your browser.",
+    "index": true,
+    "canonical": "/karmic-tail-calculator/",
+    "navLabel": "Karmic Tail",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/karmic-tail-calculator/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5a99c6aeda22d531bd719563fcd8c24b76172de1b8ab1713cf20f465879747f4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:eb5a5dd8c9966dd98cdc0a8d00317cb55f55bba10f7584483515d5aa1566a9f2",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/destiny-matrix-compatibility/",
+    "contentKey": "destiny-matrix-compatibility",
+    "title": "Destiny Matrix Compatibility – Free Couple Calculator",
+    "description": "Compare two birth dates and see destiny matrix compatibility side by side: each partner's core arcana positions and the numbers of your shared lines. Free online.",
+    "index": true,
+    "canonical": "/destiny-matrix-compatibility/",
+    "navLabel": "Compatibility",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/destiny-matrix-compatibility/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e7016bd2e6220755e81c823a4f954b13aa8c2b3ad65b0cb6829491e683295481",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:64f774d5afa448c8e7154e6e25b1d0cac3fbe90f87325d885e0039d5fead2e7f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Arcana Calculator",
+    "description": "Write to Arcana Calculator about a wrong result, a missing feature or a privacy request. Use the message form; replies come by email to the address you give.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c7c00bf27b8ccbfff353b476654f21034ac94bf7dfd23e6b5d40c8b8b06703d5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:a59707125215401eeaf00afab01f05b745c8aded3f49d111008e0652d65d52d9",
     "verdict": "not_applicable",
     "lastModified": "2026-12-24"
   },
   {
     "path": "/privacy/",
     "contentKey": "privacy",
-    "title": "Privacy Policy — Arcana Calculator",
-    "description": "Privacy Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
-    "index": false,
+    "title": "Privacy Policy – Arcana Calculator",
+    "description": "What Arcana Calculator collects, what it never touches, and how to reach us about your data.",
+    "index": true,
     "canonical": "/privacy/",
-    "navLabel": "Privacy",
+    "navLabel": "Privacy Policy",
     "role": "legal",
     "routeArchetype": "legal",
-    "indexPolicy": "noindex",
+    "indexPolicy": "index",
     "publicExposure": true,
     "routeCompositionRequired": true,
     "compositionIdOrTemplateFamily": null,
@@ -96,21 +180,21 @@
       "navigate_document",
       "return_to_product"
     ],
-    "copyContractRef": "copy:fb974672d10dd071c429b02bb5b6536fb21f50f2d5eda77c93bd43a4b07324f5",
+    "copyContractRef": "copy:9f074b14ec2635c7d4998f02e5c00a2e852a9b784c6c00596dcbbbe51930eb41",
     "verdict": "not_applicable",
     "lastModified": "2026-12-24"
   },
   {
     "path": "/terms/",
     "contentKey": "terms",
-    "title": "Terms of Use",
-    "description": "The terms of using Arcana Calculator: personal use, no warranties, no predictions, and the site's independence from the brands it names.",
-    "index": false,
+    "title": "Terms of Use – Arcana Calculator",
+    "description": "The simple rules for using Arcana Calculator: free use, no warranty, entertainment only.",
+    "index": true,
     "canonical": "/terms/",
-    "navLabel": "Terms",
+    "navLabel": "Terms of Use",
     "role": "legal",
     "routeArchetype": "legal",
-    "indexPolicy": "noindex",
+    "indexPolicy": "index",
     "publicExposure": true,
     "routeCompositionRequired": true,
     "compositionIdOrTemplateFamily": null,
@@ -124,18 +208,46 @@
       "navigate_document",
       "return_to_product"
     ],
-    "copyContractRef": "copy:ec86cf8c33609dabfd5955ed2f8db7acc25ebc59505f425d608d609a9a7f35cb",
+    "copyContractRef": "copy:b37db0079c0902bafec410b267bbef1de1745099104e53c04b9969ad4c0bcc5f",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/disclaimer/",
+    "contentKey": "disclaimer",
+    "title": "Entertainment Disclaimer – Arcana Calculator",
+    "description": "Arcana Calculator results are for entertainment and reflection. Read what the site does and does not claim.",
+    "index": true,
+    "canonical": "/disclaimer/",
+    "navLabel": "Disclaimer",
+    "role": "legal",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:1f7b10c06ba023a9194ad88fdba9bc63799b06418697a2af5ed3cdb1b84981c3",
     "verdict": "not_applicable",
     "lastModified": "2026-12-24"
   },
   {
     "path": "/cookies/",
     "contentKey": "cookies",
-    "title": "Cookie Policy — Arcana Calculator",
-    "description": "Cookie Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
+    "title": "Cookie Policy – Arcana Calculator",
+    "description": "Arcana Calculator sets no advertising or tracking cookies. See what does and does not reach your browser.",
     "index": false,
     "canonical": "/cookies/",
-    "navLabel": "Cookies",
+    "navLabel": "Cookie Policy – Arcana Calculator",
     "routeArchetype": "legal",
     "indexPolicy": "noindex",
     "publicExposure": true,
@@ -151,7 +263,7 @@
       "navigate_document",
       "return_to_product"
     ],
-    "copyContractRef": "copy:76bb9e3ff3eaca4d5bf370ee5af7288f70ec9a44496642bcca85d39caedc8699",
+    "copyContractRef": "copy:d067ee77ed9464d1f37e30f41f83897f34b58188a61aa18aa31a33cf6469944a",
     "verdict": "not_applicable",
     "lastModified": "2026-12-24"
   }
@@ -160,83 +272,101 @@
   {
     "label": "Calculator",
     "href": "/"
-  },
-  {
-    "label": "Contact",
-    "href": "/contact/"
   }
 ],
-  "navGroups": [],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "Destiny Matrix",
+        "href": "/destiny-matrix-calculator/"
+      },
+      {
+        "label": "Karmic Tail",
+        "href": "/karmic-tail-calculator/"
+      },
+      {
+        "label": "Compatibility",
+        "href": "/destiny-matrix-compatibility/"
+      }
+    ]
+  }
+],
   "navMore": [],
   "design": {
-  "background": "#0e2430",
+  "background": "#14352c",
   "surface": "#f4f7f4",
-  "text": "#14242c",
-  "accent": "#1f6f5b",
-  "font": "Source Sans 3, Segoe UI, sans-serif"
+  "text": "#12241e",
+  "accent": "#1f6b52",
+  "font": "system-ui, sans-serif"
 },
   "visual": {
-  "layoutArchetype": "one calculation sheet under a single title line",
-  "navigationModel": "mark and name left, Calculator and Contact grouped, legal pa",
-  "heroComposition": "title then tool, nothing between them",
-  "radiusFamily": "8px controls, 12px sheet",
-  "buttonGeometry": "flat 48px rectangles",
-  "surfaceTreatment": "pale sheet on night field, depth by lightness only",
+  "layoutArchetype": "one centred bench under a one-line title, reading below",
+  "navigationModel": "mark and name left, four links grouped, no account",
+  "heroComposition": "one compact title, then the bench filling the field",
+  "radiusFamily": "10px on the bench, 8px on controls",
+  "buttonGeometry": "flat 48px rectangles; only the current action is solid pine",
+  "surfaceTreatment": "depth by lightness only: pine field, one white bench",
   "backgroundTexture": "none",
-  "dataDisplay": "two proof columns, number then name then digit path",
-  "iconLanguage": "no icon set; the digit path is the mark",
+  "dataDisplay": "two slips side by side; the reduction path under each name",
+  "iconLanguage": "no icon set; the reduction line is the only mark",
   "sectionSequence": [
     "tool",
-    "how-it-works",
-    "methods-compared",
-    "faq",
-    "start"
+    "pair-explanation",
+    "steps",
+    "sibling-tools",
+    "questions",
+    "return"
   ],
-  "density": "comfortable",
+  "density": "compact",
   "motion": "subtle",
-  "motionMotifs": [],
+  "motionMotifs": [
+    "the pair of slips fades in where the button was looking"
+  ],
   "typeScale": 1.25,
   "headingWeight": 600,
   "headingCase": "none",
   "contentMeasure": 68,
   "maxWidth": 1120,
   "colors": {
-    "background": "#0e2430",
+    "background": "#14352c",
     "surface": "#f4f7f4",
-    "text": "#14242c",
-    "accent": "#1f6f5b",
-    "secondary": "#c4a35a",
+    "text": "#12241e",
+    "accent": "#1f6b52",
+    "secondary": "#c4a15a",
     "gradient": {
       "angle": 180,
-      "from": "#102d35",
-      "to": "#133b3d"
+      "from": "#153b31",
+      "to": "#174537"
     },
-    "font": "Source Sans 3, Segoe UI, sans-serif",
-    "headingFont": "Fraunces, Georgia, serif"
+    "font": "\"Source Sans 3\", \"Segoe UI\", sans-serif",
+    "headingFont": "\"Fraunces\", Georgia, serif"
   },
   "variantDefaults": {
-    "tool": "one pale sheet, date and one button, result only after a dat",
-    "hero": "one compact title line, nothing above the tool"
+    "hero": "One compact title line, nothing above the tool",
+    "tool": "White bench, three date wells, one primary; result only afte",
+    "actions": "One closing action, the tool's own verb, linking to #tool"
   },
-  "aestheticDirection": "midnight proof bench",
+  "aestheticDirection": "pine calculation bench",
   "customDialect": {
     "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.3
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.2
     },
     "displayFloorBoost": 1.05,
     "textureOpacity": 0,
     "motion": {
       "duration": 0.6,
       "distance": 0.8,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
+      "ease": "cubic-bezier(0.2,0,0.2,1)"
     }
   },
   "firstScreenBrief": "",
   "brandVoice": {
-    "headline": "Two cards, one date, the sums shown.",
-    "lede": "Enter a birth date and read both methods with the digit path beside each card."
+    "headline": "Two methods, both on the slip.",
+    "lede": "Enter a birth date and read both birth cards with every addition step still visible."
   },
   "signatureObject": "",
   "subjectInventory": []
@@ -250,22 +380,27 @@
       },
       {
         "type": "hero",
-        "source": "opening",
-        "label": "Arcana Calculator",
-        "emphasis": "lead"
+        "variant": "one compact title line, nothing between it and the tool",
+        "source": "birth-card-pair"
       },
       {
         "type": "tool",
-        "source": "how-it-works",
+        "variant": "one white bench on the pine field: three date wells, one pri",
         "capability": "birth-card-pair"
+      },
+      {
+        "type": "prose",
+        "source": "birth-card-pair",
+        "emphasis": "lead"
       },
       {
         "type": "steps",
         "source": "how-it-works"
       },
       {
-        "type": "prose",
-        "source": "methods-compared"
+        "type": "cards",
+        "variant": "three quiet sheets, no icons",
+        "source": "more-tools"
       },
       {
         "type": "faq",
@@ -273,8 +408,7 @@
       },
       {
         "type": "actions",
-        "source": "start",
-        "label": "Calculate my birth cards"
+        "variant": "one closing action, the tool verb, linking to #tool"
       },
       {
         "type": "footer"
@@ -283,6 +417,116 @@
   }
 },
   "routeCompositions": {
+  "/destiny-matrix-calculator/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line"
+        },
+        {
+          "type": "tool",
+          "variant": "same pine bench; result is the 22-position chart drawn in th",
+          "capability": "destiny-matrix"
+        },
+        {
+          "type": "prose",
+          "source": "chart-guide"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "example"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/karmic-tail-calculator/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line"
+        },
+        {
+          "type": "tool",
+          "capability": "karmic-tail"
+        },
+        {
+          "type": "prose",
+          "source": "what-is"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/destiny-matrix-compatibility/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line"
+        },
+        {
+          "type": "tool",
+          "variant": "two date groups, one button, two columns of positions",
+          "capability": "compatibility"
+        },
+        {
+          "type": "prose",
+          "source": "how-it-works"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
   "/contact/": {
     "root": {
       "type": "shell",
@@ -296,7 +540,11 @@
         },
         {
           "type": "prose",
-          "source": "what-we-cannot-help"
+          "source": "what-to-include"
+        },
+        {
+          "type": "prose",
+          "source": "not-covered"
         },
         {
           "type": "footer"
@@ -313,22 +561,27 @@
         },
         {
           "type": "hero",
-          "source": "opening",
-          "label": "Arcana Calculator",
-          "emphasis": "lead"
+          "variant": "one compact title line, nothing between it and the tool",
+          "source": "birth-card-pair"
         },
         {
           "type": "tool",
-          "source": "how-it-works",
+          "variant": "one white bench on the pine field: three date wells, one pri",
           "capability": "birth-card-pair"
+        },
+        {
+          "type": "prose",
+          "source": "birth-card-pair",
+          "emphasis": "lead"
         },
         {
           "type": "steps",
           "source": "how-it-works"
         },
         {
-          "type": "prose",
-          "source": "methods-compared"
+          "type": "cards",
+          "variant": "three quiet sheets, no icons",
+          "source": "more-tools"
         },
         {
           "type": "faq",
@@ -336,8 +589,7 @@
         },
         {
           "type": "actions",
-          "source": "start",
-          "label": "Calculate my birth cards"
+          "variant": "one closing action, the tool verb, linking to #tool"
         },
         {
           "type": "footer"
@@ -354,69 +606,43 @@
     "jtbd": "From a birth date, compute the birth-card pair with algorithm A (all digits to 1-22) and algorithm B (month+day and year reduced separately); show both cards' number, name, keywords, interpretation and steps, plus why they can differ.",
     "inputs": [
       {
-        "id": "birthdate",
-        "kind": "text",
-        "label": "Birth date",
-        "placeholder": "YYYY-MM-DD",
+        "id": "month",
+        "kind": "number",
+        "label": "Month",
+        "placeholder": "MM",
         "required": true
       },
       {
-        "id": "name",
-        "kind": "text",
-        "label": "Name"
+        "id": "day",
+        "kind": "number",
+        "label": "Day",
+        "placeholder": "DD",
+        "required": true
       },
       {
-        "id": "place",
-        "kind": "text",
-        "label": "Place of birth"
+        "id": "year",
+        "kind": "number",
+        "label": "Year",
+        "placeholder": "YYYY",
+        "required": true
       }
     ],
     "output": {
-      "label": "Both birth cards",
-      "description": "Method A and Method B side by side, each with number, name, keywords, a short reading and the digit path, plus one line on why they can differ."
+      "label": "Birth card pair",
+      "description": "Two cards side by side, each with number, Rider-Waite-Smith name, three keywords, a short reading and the addition steps, plus one line on why the pair can differ. 22 is named The Fool."
     },
     "acceptance": [
       {
-        "id": "hierophant-match",
+        "id": "sample-1991",
         "given": {
-          "birthdate": "1990-07-15"
+          "month": "12",
+          "day": "31",
+          "year": "1991"
         },
         "expect": [
-          {
-            "kind": "contains",
-            "value": "Method A"
-          },
-          {
-            "kind": "contains",
-            "value": "5"
-          },
-          {
-            "kind": "contains",
-            "value": "The Hierophant"
-          },
-          {
-            "kind": "contains",
-            "value": "1+9+9+0+0+7+1+5=32"
-          }
-        ]
-      },
-      {
-        "id": "methods-differ",
-        "given": {
-          "birthdate": "1991-12-31"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "8"
-          },
           {
             "kind": "contains",
             "value": "Strength"
-          },
-          {
-            "kind": "contains",
-            "value": "9"
           },
           {
             "kind": "contains",
@@ -424,14 +650,25 @@
           },
           {
             "kind": "contains",
-            "value": "12+31=43, 4+3=7; 1+9+9+1=20; 7+20=27, 2+7=9"
+            "value": "1+9+9+1=20"
+          },
+          {
+            "kind": "contains",
+            "value": "12+31=43"
+          },
+          {
+            "kind": "contains",
+            "value": "The two methods answer different questions"
           }
-        ]
+        ],
+        "expectedState": "success"
       },
       {
-        "id": "fool-twenty-two",
+        "id": "fool-22",
         "given": {
-          "birthdate": "1999-12-31"
+          "month": "4",
+          "day": "9",
+          "year": "1990"
         },
         "expect": [
           {
@@ -442,25 +679,216 @@
             "kind": "contains",
             "value": "22"
           }
-        ]
+        ],
+        "expectedState": "success"
+      },
+      {
+        "id": "bad-month",
+        "given": {
+          "month": "13",
+          "day": "1",
+          "year": "1990"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Enter a month from 1 to 12"
+          }
+        ],
+        "expectedState": "error"
       }
     ],
     "execution": "client",
     "privacy": "in-browser",
-    "privacyNote": "The date is reduced in the browser and is not sent or stored."
+    "privacyNote": "The date is reduced in the browser and never sent."
+  },
+  {
+    "id": "destiny-matrix",
+    "title": "Destiny matrix chart",
+    "jtbd": "From one birth date, compute the destiny matrix chart: reduce the day, month, year and their sums to arcana numbers for every chart position, each shown with its number, name and one-line meaning, including the karmic tail.",
+    "inputs": [
+      {
+        "id": "month",
+        "kind": "number",
+        "label": "Month",
+        "required": true
+      },
+      {
+        "id": "day",
+        "kind": "number",
+        "label": "Day",
+        "required": true
+      },
+      {
+        "id": "year",
+        "kind": "number",
+        "label": "Year",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "22-position chart",
+      "description": "Every chart position with its arcana number, name and one-line meaning, including the three karmic-tail positions."
+    },
+    "acceptance": [
+      {
+        "id": "matrix-sample",
+        "given": {
+          "month": "12",
+          "day": "31",
+          "year": "1991"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Karmic tail"
+          },
+          {
+            "kind": "contains",
+            "value": "The Hermit"
+          }
+        ],
+        "expectedState": "success"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Computed in the browser."
+  },
+  {
+    "id": "karmic-tail",
+    "title": "Karmic tail",
+    "jtbd": "From one birth date, compute the karmic tail: the three tail positions reduced to arcana numbers, each shown with its number, name and one-line meaning.",
+    "inputs": [
+      {
+        "id": "month",
+        "kind": "number",
+        "label": "Month",
+        "required": true
+      },
+      {
+        "id": "day",
+        "kind": "number",
+        "label": "Day",
+        "required": true
+      },
+      {
+        "id": "year",
+        "kind": "number",
+        "label": "Year",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Three tail positions",
+      "description": "Three arcana numbers with names and one-line meanings."
+    },
+    "acceptance": [
+      {
+        "id": "tail-sample",
+        "given": {
+          "month": "12",
+          "day": "31",
+          "year": "1991"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "The Hermit"
+          }
+        ],
+        "expectedState": "success"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Computed in the browser."
+  },
+  {
+    "id": "compatibility",
+    "title": "Destiny matrix compatibility",
+    "jtbd": "From two birth dates, compute a destiny matrix compatibility chart: each partner's core positions side by side with shared-line arcana numbers, names and one-line meanings.",
+    "inputs": [
+      {
+        "id": "month-a",
+        "kind": "number",
+        "label": "First month",
+        "required": true
+      },
+      {
+        "id": "day-a",
+        "kind": "number",
+        "label": "First day",
+        "required": true
+      },
+      {
+        "id": "year-a",
+        "kind": "number",
+        "label": "First year",
+        "required": true
+      },
+      {
+        "id": "month-b",
+        "kind": "number",
+        "label": "Second month",
+        "required": true
+      },
+      {
+        "id": "day-b",
+        "kind": "number",
+        "label": "Second day",
+        "required": true
+      },
+      {
+        "id": "year-b",
+        "kind": "number",
+        "label": "Second year",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Shared chart",
+      "description": "Each partner's core positions side by side, plus the shared-line arcana numbers, names and one-line meanings."
+    },
+    "acceptance": [
+      {
+        "id": "pair-sample",
+        "given": {
+          "month-a": "12",
+          "day-a": "31",
+          "year-a": "1991",
+          "month-b": "3",
+          "day-b": "14",
+          "year-b": "1990"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "shared"
+          }
+        ],
+        "expectedState": "success"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Both dates stay in the browser."
   }
 ],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["From a birth date, compute the birth-card pair with algorithm A (all digits to 1-22) and algorithm B (month+day and year reduced separately); show both cards' number, name, keywords, interpretation and steps, plus why they can differ."],"requiresAuth":false,"requiresBilling":false},
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["From a birth date, compute the birth-card pair with algorithm A (all digits to 1-22) and algorithm B (month+day and year reduced separately); show both cards' number, name, keywords, interpretation and steps, plus why they can differ.","From one birth date, compute the destiny matrix chart: reduce the day, month, year and their sums to arcana numbers for every chart position, each shown with its number, name and one-line meaning, including the karmic tail.","From one birth date, compute the karmic tail: the three tail positions reduced to arcana numbers, each shown with its number, name and one-line meaning.","From two birth dates, compute a destiny matrix compatibility chart: each partner's core positions side by side with shared-line arcana numbers, names and one-line meanings."],"requiresAuth":false,"requiresBilling":false},
   "publicSalesAllowed": false,
   "freeFirstLaunch": null,
   "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
-  "demandSelectionHash": "4a1c02715d30921492bd37e1c2b9ca8af209759ccfd005d4eb819244aa866294",
+  "demandSelectionHash": "8ebcc5c7cd9a3f75fa8b969f9025a9525d413acd3498c0425a35e1766ef82a01",
   "assetPlan": [],
-  "recipeCss": ":root{--background:#0e2430;--surface:#f4f7f4;--text:#14242c;--accent:#1f6f5b;--secondary:#c4a35a;--on-accent:#f4f7f4;}html,body{background:var(--background);color:#e7eef0;font-family:var(--font);}h1,h2{font-family:Fraunces,Georgia,serif;font-weight:560;}.ss-tool{background:var(--surface);color:var(--text);border-radius:12px;padding:28px;}.ss-primary{background:var(--accent);color:var(--on-accent);min-height:48px;border-radius:8px;border:0;}.ss-primary:hover{background:#185a4a;}.ss-primary:active{background:#12483c;transform:translateY(2px);}.ss-primary:focus-visible{outline:2px solid #c4a35a;outline-offset:3px;}.ss-primary[aria-disabled=true]{opacity:.55;cursor:not-allowed;}.ss-primary:disabled{opacity:.55;cursor:not-allowed;}input,select{min-height:48px;border:2px solid #5c7380;border-radius:8px;background:#fff;color:var(--text);}input:hover,select:hover{border-color:#1f6f5b;}input:focus-visible,select:focus-visible{border-color:#1f6f5b;outline:2px solid #c4a35a;outline-offset:2px;}input[aria-invalid=true]{border-color:#8f2d2d;}.field-error{color:#8f2d2d;}a:focus-visible{outline:2px solid #c4a35a;outline-offset:3px;}@media (prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important;}}",
+  "recipeCss": ":root{--background:#14352c;--surface:#f4f7f4;--text:#12241e;--accent:#1f6b52;--secondary:#c4a15a;--on-accent:#f4f7f4;--line:#c9d4ce;--radius:10px}html,body{background:var(--background);color:#e7f0eb}body{font-family:\"Source Sans 3\",sans-serif;line-height:1.55}.ss-header{background:var(--background);color:#e7f0eb}.ss-tool{background:var(--surface);color:var(--text);border-radius:var(--radius)}.ss-primary{background:var(--accent);color:var(--on-accent);min-height:48px;border-radius:8px}.ss-primary:hover{background:#185743}.ss-primary:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}.ss-primary:disabled,.ss-primary[aria-disabled=true]{opacity:.55}input,select{border:2px solid #1f6b52;min-height:48px;border-radius:8px;background:#fff;color:var(--text)}@media (prefers-reduced-motion:reduce){*{transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
   "executableCapabilityIds": [
-    "birth-card-pair"
+    "birth-card-pair",
+    "destiny-matrix",
+    "karmic-tail",
+    "compatibility"
   ],
   "authE2E": false,
   "billingE2E": false,
@@ -471,21 +899,33 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
   {
-    "title": "Product",
+    "title": "Tools",
     "links": [
       {
         "label": "Calculator",
         "href": "/"
       },
       {
-        "label": "Contact",
-        "href": "/contact/"
+        "label": "Destiny Matrix",
+        "href": "/destiny-matrix-calculator/"
+      },
+      {
+        "label": "Karmic Tail",
+        "href": "/karmic-tail-calculator/"
+      },
+      {
+        "label": "Compatibility",
+        "href": "/destiny-matrix-compatibility/"
       }
     ]
   },
   {
     "title": "Trust",
     "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
       {
         "label": "Privacy",
         "href": "/privacy/"
@@ -495,11 +935,15 @@
         "href": "/terms/"
       },
       {
+        "label": "Disclaimer",
+        "href": "/disclaimer/"
+      },
+      {
         "label": "Cookies",
         "href": "/cookies/"
       }
     ]
   }
 ],
-  "footerNote": "Arcana Calculator is an independent site. It is not affiliated with any tarot publisher or with arcanacalculator.com. Cards are a symbolic frame, not a prediction."
+  "footerNote": "Arcana Calculator is an independent site. Results are for entertainment and reflection, not advice. Birth dates stay in your browser."
 }

@@ -1,0 +1,138 @@
+{
+  "title": "Karmic Tail Calculator – Free Destiny Matrix Karmic Tail",
+  "description": "Find the three karmic tail numbers of your destiny matrix chart from your birth date, each with its arcana name and a one-line meaning. Free, in your browser.",
+  "h1": "Karmic Tail Calculator",
+  "heroText": "Enter a birth date and the calculator reads out your karmic tail: three numbers at the base of your matrix of destiny chart, each shown with its arcana name and a one-line meaning. It runs in your browser and no sign-up is needed.",
+  "ctas": [
+    {
+      "label": "Calculate my karmic tail",
+      "href": "/karmic-tail-calculator/",
+      "primary": true
+    },
+    {
+      "label": "See the full chart",
+      "href": "/destiny-matrix-calculator/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is",
+      "title": "What the karmic tail means",
+      "body": "In a destiny matrix chart, the karmic tail is the row of three numbers sitting at the bottom-left diagonal. Practitioners read it as patterns carried into adult life, most often around money, habit and close relationships.",
+      "items": [
+        {
+          "title": "Where it sits",
+          "body": "The tail is the diagonal that ends at the bottom corner of the chart, opposite the personality line at the top."
+        },
+        {
+          "title": "What it is read for",
+          "body": "Repeating situations people feel stuck in: spending, conflict habits, the way they react under pressure."
+        },
+        {
+          "title": "What it is not",
+          "body": "It is a reflective numerology reading, not a prediction. Your choices matter more than any chart."
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "title": "How the three numbers are calculated",
+      "body": "The calculator works the tail out the same way a full matrix of destiny chart is built, from the day, month and year of birth reduced to arcana numbers between 1 and 22.",
+      "steps": [
+        {
+          "title": "Reduce day, month and year",
+          "body": "Each part of the birth date is reduced to a number from 1 to 22. A value already in that range stays as it is, so 15 stays 15; 24 becomes 2+4 = 6; 1994 becomes 1+9+9+4 = 23, and 23 becomes 2+3 = 5."
+        },
+        {
+          "title": "Add adjacent values",
+          "body": "The three tail positions are built from sums of the reduced day, month and year values, each sum itself reduced to 22 or below the same way."
+        },
+        {
+          "title": "Read each position",
+          "body": "Each of the three numbers is shown with its major arcana name and a one-line meaning, so you can compare all three at a glance."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Karmic tail questions",
+      "body": "Short answers to what readers ask after their first result. Anything the calculation itself explains is covered in the method above."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the karmic tail the same on every destiny matrix site?",
+      "answer": "The three-position structure is standard, but some sites reduce numbers above 22 differently or start from different sums, so two sites can disagree. Arcana Calculator shows every number it computed so you can check the arithmetic yourself."
+    },
+    {
+      "question": "Do I need the full chart to read my karmic tail?",
+      "answer": "No. The tail stands on its own with three numbers and meanings. If you want the whole matrix of destiny chart, including the [personality line and the other core positions](/destiny-matrix-calculator/), use the full destiny matrix calculator."
+    },
+    {
+      "question": "Can two people have the same karmic tail?",
+      "answer": "Yes. Many birth dates reduce to the same three numbers, which is why the same reading can feel accurate to different people. Treat it as a shared description, not a personal diagnosis."
+    },
+    {
+      "question": "Should I make decisions based on my karmic tail?",
+      "answer": "No. It is a self-reflection tool in the tarot and numerology tradition. Use the meanings as prompts for journaling, and read the [entertainment disclaimer](/disclaimer/) before drawing conclusions about work, money or relationships."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Karmic Tail Calculator",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Arcana Calculator"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the karmic tail the same on every destiny matrix site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The three-position structure is standard, but some sites reduce numbers above 22 differently or start from different sums, so two sites can disagree."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need the full chart to read my karmic tail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tail stands on its own with three numbers and meanings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can two people have the same karmic tail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Many birth dates reduce to the same three numbers, which is why the same reading can feel accurate to different people."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I make decisions based on my karmic tail?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is a self-reflection tool in the tarot and numerology tradition."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

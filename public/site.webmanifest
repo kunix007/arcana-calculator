@@ -1,11 +1,11 @@
 {
   "name": "Arcana Calculator",
   "short_name": "Arcana Calculator",
-  "description": "Enter your birth date and instantly see your tarot birth card, with two calculation methods side by side, readable meanings and verifiable steps. Free, no sign-up.",
+  "description": "Free arcana calculator: enter your birth date to get your Major Arcana birth cards and a full 22-arcana destiny matrix chart instantly. No sign-up, works in your browser.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#0e2430",
-  "theme_color": "#0e2430",
+  "background_color": "#14352c",
+  "theme_color": "#14352c",
   "icons": [
     {
       "src": "/favicon.svg",

@@ -1,45 +1,44 @@
 {
-  "title": "Privacy Policy — Arcana Calculator",
-  "description": "Privacy Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
+  "title": "Privacy Policy – Arcana Calculator",
+  "description": "What Arcana Calculator collects, what it never touches, and how to reach us about your data.",
   "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Arcana Calculator. Practices change only after this page is updated.",
-  "ctas": [],
+  "heroText": "This privacy policy explains what the site keeps and what it never touches. The short version: your birth dates stay in your browser.",
+  "ctas": [
+    {
+      "label": "Back to Arcana Calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "what-we-do-not-collect",
+      "title": "What we do not collect",
+      "body": "Arcana Calculator is an independent calculator run by its owner, with no support desk. The tools on this site do the numerology arithmetic in your browser: when you enter a birth date to see a birth-card pair or a destiny matrix chart, the calculation happens on your device and nothing about that entry is uploaded, logged or stored. We never see the dates you enter, and we do not run accounts, so there is no profile to build on them."
     },
     {
-      "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings). No other party receives it."
+      "id": "what-we-do-collect",
+      "title": "What we do collect",
+      "body": "Two things, and both stay small. If you use the message form on the contact page, your message and the details you include in it are kept so the owner can read and reply to it. And like most websites, the server that delivers the pages may keep basic technical logs (pages requested, time of request) to keep the site working; these logs do not contain the birth dates you type into the calculators."
     },
     {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it. When that period ends, the data is deleted."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "The site sets no advertising or tracking cookies. For the full picture, see the [cookie policy](/cookies/) — it explains what does and does not get written to your browser when you visit."
     },
     {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "your-choices",
+      "title": "Your choices and how to reach us",
+      "body": "You can clear anything stored in your own browser at any time through your browser settings. If a message you sent needs deleting, or you have a privacy question this page does not answer, [write to us through the contact page](/contact/) and say what you would like done. We will answer as soon as the owner is able."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-24"
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Arcana Calculator"
+    }
   }
 }

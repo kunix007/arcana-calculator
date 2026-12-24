@@ -22,4 +22,7 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-24 · 首页绘制稿里方法 B 纸条写了两条互相否定的路径；1991-12-31 只保留 12+31=43，4+3=7；1+9+9+1=20；7+20=27，2+7=9。 — why: 公开归约与站点记忆要求这一条；草稿自相矛盾会被工程师照抄。 (from run_362279e9-a30-design)
+- 2026-12-24 · Kit Points items take `text`, not `body` — the page code must map content section bodies into item text, or titles render with empty bodies silently. — why: Home and contact sections rendered headings with no body text until the body→text mapping was added (confirmed in quick_check t10). (from run_6fa057ed-a6c)
+- 2026-12-24 · worker.mjs sets Cache-Control: no-store on every text/html response; only /_next/static/* gets public,max-age=31536000,immutable. — why: The assets layer answers an asset miss with no Content-Type; with nosniff, a stale cached HTML then loads scripts that no longer exist and Firefox blocks them (MIME ""). Found while fixing verify_live console errors. (from run_6fa057ed-a6c)
 - 2026-12-24 · HTML must be served with Cache-Control: no-store on the Workers: edge caching (even max-age=0) kept serving stale HTML across deploys and failed verify_live's first checks; no-store fixes it, and hashed_asset_cache still — why: Turn 14: verify_live on the dev worker failed with stale pre-deploy HTML until worker.mjs sent no-store on HTML; the transport probe then passed. (from run_6fa057ed-a6c)
