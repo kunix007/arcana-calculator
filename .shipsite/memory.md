@@ -22,4 +22,4 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
-_(none yet)_
+- 2026-12-24 · HTML must be served with Cache-Control: no-store on the Workers: edge caching (even max-age=0) kept serving stale HTML across deploys and failed verify_live's first checks; no-store fixes it, and hashed_asset_cache still — why: Turn 14: verify_live on the dev worker failed with stale pre-deploy HTML until worker.mjs sent no-store on HTML; the transport probe then passed. (from run_6fa057ed-a6c)

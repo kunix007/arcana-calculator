@@ -179,9 +179,7 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
               </p>
               <p className="ss-deck-note">{strings.deckNote}</p>
             </>
-          ) : (
-            <p className="ss-idle-note">{strings.outputIdle}</p>
-          )}
+          ) : null}
         </div>
       </form>
       {SAMPLE_PAIR ? (
@@ -195,6 +193,8 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
           <button
             type="button"
             className="ss-quiet-link ss-sample-run"
+            data-shipsite-example
+            aria-label={strings.trySample + " (born 31 December 1991)"}
             onClick={() => {
               setBirthdate(SAMPLE_DATE);
               inputRef.current?.focus();
@@ -202,6 +202,7 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
           >
             {strings.trySample}
           </button>
+          <p className="ss-sample-credit" data-shipsite-example-credit>{strings.sampleCredit}</p>
         </aside>
       ) : null}
     </section>

@@ -273,6 +273,7 @@ export default {
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
+    else if ((headers.get("Content-Type") ?? "").toLowerCase().includes("text/html")) headers.set("Cache-Control", "no-store");
     // The assets layer answers a miss (404) with no Content-Type header at
     // all. Paired with the nosniff header this worker always sets, firefox
     // reports any such script/style miss as `blocked due to MIME type ("")

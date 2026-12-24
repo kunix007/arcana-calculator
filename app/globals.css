@@ -346,11 +346,16 @@ input.ss-hint,
 /* The result: the two proof cards */
 .ss-proofs {
   display: grid;
-  gap: 14px;
+  gap: 10px;
   margin: 6px 0 0;
 }
+/* The two methods sit side by side (owner decision, 2026-12-24), one column on a phone. */
+.ss-proof-grid {
+  display: grid;
+  gap: 14px;
+}
 @media (min-width: 640px) {
-  .ss-proofs {
+  .ss-proof-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -453,6 +458,12 @@ input.ss-hint,
 .ss-sample-intro {
   margin: 0;
   color: #46565f;
+}
+.ss-sample-credit {
+  margin: 2px 0 0;
+  color: #46565f;
+  font-size: 13px;
+  max-inline-size: 52ch;
 }
 
 /* ---- Sections on the dark page ----------------------------------------- */

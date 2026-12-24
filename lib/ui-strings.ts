@@ -20,7 +20,6 @@ export type UiStrings = {
   placePlaceholder: string;
   primaryNotReady: string;
   primaryReady: string;
-  outputIdle: string;
   // Tool: the result
   resultHeading: string;
   methodATag: string;
@@ -36,6 +35,7 @@ export type UiStrings = {
   sampleTitle: string;
   sampleIntro: string;
   trySample: string;
+  sampleCredit: string;
   // Contact form
   contactIntro: string;
   contactBackText: string;
@@ -69,7 +69,6 @@ const en: UiStrings = {
   placePlaceholder: "e.g. Lisbon",
   primaryNotReady: "Add a birth date",
   primaryReady: "Show my cards",
-  outputIdle: "Enter a birth date, then press Show my cards.",
   resultHeading: "Your birth cards",
   methodATag: "Method A — all digits",
   methodBTag: "Method B — part sums",
@@ -83,6 +82,7 @@ const en: UiStrings = {
   sampleTitle: "Born 31 December 1991",
   sampleIntro: "A real calculation from this page's engine: both methods land on The Hermit for this date.",
   trySample: "Run this example",
+  sampleCredit: "Worked example computed on this page by Arcana Calculator's own engine; no outside material is loaded for it.",
   contactIntro: "Fields marked with * are needed; the rest is optional.",
   contactBackText: "Looking for the calculator instead?",
   contactBackAction: "Open Arcana Calculator",

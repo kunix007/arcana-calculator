@@ -54,8 +54,14 @@ function wire(page) {
     results.consoleErrors.push(text.slice(0, 220));
   });
   page.on("requestfailed", (req) => {
+    // A cancelled load is the browser dropping a request at navigation or
+    // page close (an analytics beacon, a cut-off prefetch) — Chromium words
+    // it net::ERR_ABORTED, WebKit "Load request cancelled". No server fault;
+    // real failures still surface as HTTP >= 400 responses below.
+    const err = req.failure()?.errorText ?? "";
+    if (/aborted|cancelled|canceled/i.test(err)) return;
     const u = req.url();
-    if (u.startsWith(BASE)) results.failedRequests.push(`${req.failure()?.errorText ?? "failed"} ${u.slice(BASE.length) || "/"}`.slice(0, 200));
+    if (u.startsWith(BASE)) results.failedRequests.push(`${err || "failed"} ${u.slice(BASE.length) || "/"}`.slice(0, 200));
   });
   page.on("response", (res) => {
     const u = res.url();
@@ -84,9 +90,29 @@ async function runToolFlow(page, tag) {
   const tool = page.locator("#tool");
   ok(`${tag} tool root`, (await tool.count()) === 1 && (await tool.getAttribute("data-capability")) === "birth-card-pair", await tool.getAttribute("data-capability"));
 
-  // idle: no result is drawn before there is one
-  const idleNote = await page.locator("[data-tool-output] .ss-idle-note").textContent();
-  ok(`${tag} idle note`, !!idleNote && idleNote.trim().length > 10, idleNote?.trim().slice(0, 80));
+  // idle: nothing is drawn before there is a result (the result area is empty,
+  // no placeholder, no figure) and the primary reads its not-ready state
+  const idle = await page.evaluate(() => {
+    const out = document.querySelector("[data-tool-output]");
+    const btn = document.querySelector("#btn");
+    return {
+      hasOutput: !!out,
+      proofCount: out ? out.querySelectorAll(".ss-proof").length : -1,
+      outText: out ? (out.textContent ?? "").trim() : "",
+      btnLabel: btn ? (btn.textContent ?? "").trim() : "",
+      btnAriaDisabled: btn ? btn.getAttribute("aria-disabled") : null,
+    };
+  });
+  ok(
+    `${tag} idle output empty`,
+    idle.hasOutput && idle.proofCount === 0 && idle.outText === "",
+    `proofs ${idle.proofCount}, text "${idle.outText.slice(0, 40)}"`,
+  );
+  ok(
+    `${tag} idle primary not ready`,
+    idle.btnLabel === "Add a birth date" && idle.btnAriaDisabled === "true",
+    `"${idle.btnLabel}" aria-disabled=${idle.btnAriaDisabled}`,
+  );
 
   // not ready: label says what is missing, one hue kept, aria-disabled
   const btn = page.locator("#btn");

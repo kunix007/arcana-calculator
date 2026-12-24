@@ -20,9 +20,17 @@ function sameRoute(a: string, b: string): boolean {
   return trim(a) === trim(b);
 }
 
-export function SiteHeader({ config }: { config: SiteConfig }) {
+export function SiteHeader({
+  config,
+  currentPath,
+}: {
+  config: SiteConfig;
+  /** Optional override for static renders/tests; the live route is used when absent. */
+  currentPath?: string;
+}) {
   const t = uiStringsFor();
-  const pathname = usePathname();
+  const livePath = usePathname();
+  const pathname = currentPath ?? livePath ?? "/";
   const links = (config.nav ?? []).map((item) => (
     <a
       key={item.href}
