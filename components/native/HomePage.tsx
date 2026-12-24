@@ -3,6 +3,7 @@
 // the two methods, the FAQ, and the closing action back to #tool.
 import { Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { BirthCardTool } from "@/components/native/BirthCardTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
@@ -19,7 +20,7 @@ export default function HomePage({ content }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader current="/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <HeroTool title={content.h1} intro={content.heroText}>
           <BirthCardTool strings={t} />
@@ -27,9 +28,9 @@ export default function HomePage({ content }: NativeRouteProps) {
         {withBody.map((section) => (
           <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
             {section.steps?.length ? (
-              <Points items={section.steps} ordered />
+              <Points items={section.steps.map((s) => ({ title: s.title, text: s.body }))} ordered />
             ) : (
-              <Points items={section.items ?? []} />
+              <Points items={(section.items ?? []).map((s) => ({ title: s.title, text: s.body }))} />
             )}
           </Section>
         ))}
@@ -48,7 +49,7 @@ export default function HomePage({ content }: NativeRouteProps) {
           />
         ))}
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

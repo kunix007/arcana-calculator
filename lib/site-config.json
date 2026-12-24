@@ -75,8 +75,8 @@
   {
     "path": "/privacy/",
     "contentKey": "privacy",
-    "title": "Privacy Policy",
-    "description": "How Arcana Calculator handles your data: calculations stay in your browser, contact messages are kept only to reply, no accounts and no tracking cookies.",
+    "title": "Privacy Policy — Arcana Calculator",
+    "description": "Privacy Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
     "index": false,
     "canonical": "/privacy/",
     "navLabel": "Privacy",
@@ -131,8 +131,8 @@
   {
     "path": "/cookies/",
     "contentKey": "cookies",
-    "title": "Cookie Notice",
-    "description": "Arcana Calculator uses no advertising or tracking cookies — only what the pages need to work, and how to clear them.",
+    "title": "Cookie Policy — Arcana Calculator",
+    "description": "Cookie Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
     "index": false,
     "canonical": "/cookies/",
     "navLabel": "Cookies",
@@ -160,6 +160,10 @@
   {
     "label": "Calculator",
     "href": "/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
   }
 ],
   "navGroups": [],

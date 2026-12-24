@@ -3,6 +3,7 @@
 // beside it, and the way back to the contact page and the tool at the end.
 import { inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import type { NativeRouteProps } from "@/components/native/registry";
 import type { PageContent } from "@/lib/content";
 
@@ -39,11 +40,11 @@ export function LegalBody({ content }: { content: PageContent }) {
 export function LegalPageRoute({ content, path }: NativeRouteProps & { path?: string }) {
   return (
     <>
-      <SiteHeader current={path} />
+      <SiteHeader config={siteConfig} />
       <main id="main" className="ss-legal">
         <LegalBody content={content} />
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

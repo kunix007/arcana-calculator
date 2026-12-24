@@ -18,19 +18,19 @@
       "steps": [
         {
           "title": "Enter your birth date",
-          "body": "Pick the day, month and year you were born. No name or location is asked for, and the form works the same on a phone as on a laptop."
+          "body": "One field: the day, month and year you were born, written as YYYY-MM-DD — 15 July 1990 is 1990-07-15. Slashes or spaces in place of the dashes are read the same way. A name and a place sit under More options, but the calculation never uses them: the cards come from the date alone."
+        },
+        {
+          "title": "Press Show my cards",
+          "body": "The button below the field reads Add a birth date while the date cannot be read, and Show my cards once it can. The two cards then appear directly beneath it — the arithmetic takes a browser a blink, so there is no spinner and no wait."
         },
         {
           "title": "Read your cards",
           "body": "You get two Major Arcana cards — a birth card pair such as The Tower and The Chariot — each with its number from 1 to 22, its name, its keywords, and a short interpretation written in plain English."
         },
         {
-          "title": "Check the working",
-          "body": "Each card's arithmetic is laid out beside it, so you can see how your birth date became that card, and run the same reading for a friend's birthday in a few taps."
-        },
-        {
           "title": "Compare the two methods",
-          "body": "The result screen shows both calculation methods at once, so a difference between them is explained rather than hidden."
+          "body": "Both methods are computed at once and shown side by side, each with the full arithmetic that led to its number, so you can check the working by hand and see exactly where any difference comes from."
         }
       ]
     },
@@ -41,15 +41,15 @@
       "items": [
         {
           "title": "Method A: sum every digit",
-          "body": "All the digits of your birth date are added together and reduced into the range 1 to 22, which maps straight onto the 22 Major Arcana cards of a standard tarot deck."
+          "body": "All the digits of your birth date are added together — year, month and day — and the total is reduced by digit sums until it falls inside 1 to 22, which maps straight onto the 22 Major Arcana cards of a standard tarot deck."
         },
         {
           "title": "Method B: reduce the parts separately",
-          "body": "The month plus day is reduced first, and the year is reduced on its own. Because the two numbers are built separately, this method often returns a different card for the same birthday."
+          "body": "The month plus day is reduced first, and the year is reduced on its own; the two are then added, and the total is reduced again if it passes 22. Because the numbers are built separately, the same birthday can land on a different card."
         },
         {
           "title": "Why the cards can differ",
-          "body": "The two methods are different arithmetic, not different truths. Most birth dates end up with a matching pair under both; when they split, the two results are read as two sides of one theme."
+          "body": "The two methods are different arithmetic, not different truths. Most birth dates end up with a matching pair under both; when they split, the two results are read as two sides of one theme. On 31 December 1999, for example, Method A gives 8, Strength, while Method B gives 17, The Star."
         },
         {
           "title": "Other systems, other results",
@@ -60,7 +60,7 @@
     {
       "id": "start",
       "title": "Find your birth cards",
-      "body": "Scroll back to the calculator, enter your birth date, and read your cards in under a minute."
+      "body": "Scroll back to the calculator, enter your birth date — or press Run this example first to watch 31 December 1991 worked out — and read your cards in under a minute."
     }
   ],
   "faq": [
@@ -78,7 +78,7 @@
     },
     {
       "question": "Something looks wrong with my result — what should I do?",
-      "answer": "First compare the two methods on the result screen, since a different card between them is normal and expected. If the arithmetic itself looks wrong, or an interpretation seems off, write through the [contact page](/contact/) with the birth date you entered and the result you expected, and it will be checked."
+      "answer": "First compare the two methods on the result screen, since a different card between them is normal and expected. A date the calculator cannot read is refused with a message, never a made-up card. If the arithmetic itself looks wrong, or an interpretation seems off, write through the [contact page](/contact/) with the birth date you entered and the result you expected, and it will be checked."
     }
   ],
   "schema": {

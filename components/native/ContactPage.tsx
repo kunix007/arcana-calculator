@@ -3,6 +3,7 @@
 // with. The way back into the tool closes the page.
 import { inline, Points, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
 import { ContactForm } from "@/components/native/ContactForm";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
@@ -11,7 +12,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
   return (
     <>
-      <SiteHeader current="/contact/" />
+      <SiteHeader config={siteConfig} />
       <main id="main" className="ss-contact">
         <article className="ss-container">
         <div className="ss-contact-grid">
@@ -27,7 +28,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
         {(content.sections ?? []).map((section) =>
           section.items?.length ? (
             <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-              <Points items={section.items} />
+              <Points items={section.items.map((s) => ({ title: s.title, text: s.body }))} />
             </Section>
           ) : (
             <Section key={section.id} id={section.id} title={section.title} lead={section.body} />
@@ -35,7 +36,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
         )}
         </article>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }
