@@ -196,12 +196,79 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// --- The site's own /api routes (the Worker backend) ----------------------
+// POST /api/_site/contact stores one contact message in D1
+// (shipsite_contact_messages, kept only to reply). POST /api/_site/events
+// stores one aggregate analytics event (shipsite_events); sid / attempt_id
+// are never stored. GETs to /api/* fall through to the asset layer, so an
+// opened backend address serves the site's real 404 page, never raw JSON.
+function apiJson(data, status = 200) {
+  return new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+}
+
+async function handleContactPost(request, env) {
+  if (!env.DB) return apiJson({ ok: false, error: "not_configured" }, 503);
+  let body;
+  try { body = await request.json(); } catch { return apiJson({ ok: false, error: "bad_request" }, 400); }
+  const email = String(body?.email ?? "").trim();
+  const message = String(body?.message ?? "").trim();
+  const path = String(body?.path ?? "/").slice(0, 200);
+  if (!message) return apiJson({ ok: false, error: "missing_message" }, 400);
+  if (message.length > 20000) return apiJson({ ok: false, error: "too_long" }, 400);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return apiJson({ ok: false, error: "bad_email" }, 400);
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)")
+      .bind(crypto.randomUUID(), path, JSON.stringify({ email, message }), new Date().toISOString()).run();
+  } catch (error) {
+    console.warn(`contact-store-failed: ${error?.message ?? error}`);
+    return apiJson({ ok: false, error: "storage_failed" }, 500);
+  }
+  return apiJson({ ok: true });
+}
+
+async function handleEventsPost(request, env) {
+  if (!env.DB) return new Response(null, { status: 204 });
+  // Aggregate counts only, as the cookie and privacy notices state: browsers
+  // that send Do Not Track or Global Privacy Control are not counted, and no
+  // identifier is ever stored.
+  if (request.headers.get("dnt") === "1" || request.headers.get("sec-gpc") === "1") {
+    return new Response(null, { status: 204 });
+  }
+  let body;
+  try { body = await request.json(); } catch { return new Response(null, { status: 204 }); }
+  const name = String(body?.name ?? "").trim().slice(0, 100);
+  if (!name) return new Response(null, { status: 204 });
+  const path = String(body?.path ?? "").slice(0, 300);
+  const props = body?.props && typeof body.props === "object" ? { ...body.props } : {};
+  delete props.sid;
+  delete props.attempt_id;
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, created_at) VALUES (?, ?, ?, ?, ?)")
+      .bind(crypto.randomUUID(), name, path, JSON.stringify(props), new Date().toISOString()).run();
+  } catch (error) {
+    console.warn(`event-store-failed: ${error?.message ?? error}`);
+  }
+  return new Response(null, { status: 204 });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    if (request.method === "POST") {
+      const apiPath = new URL(request.url).pathname;
+      if (apiPath === "/api/_site/contact" || apiPath === "/api/_site/events") {
+        const api = apiPath === "/api/_site/contact" ? await handleContactPost(request, env) : await handleEventsPost(request, env);
+        const apiHeaders = new Headers(api.headers);
+        apiHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+        apiHeaders.set("X-Content-Type-Options", "nosniff");
+        apiHeaders.set("Content-Security-Policy", "base-uri 'self'; object-src 'none'; form-action 'self'");
+        apiHeaders.set("Referrer-Policy", referrerPolicyFor(request.url));
+        return new Response(api.body, { status: api.status, statusText: api.statusText, headers: apiHeaders });
+      }
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

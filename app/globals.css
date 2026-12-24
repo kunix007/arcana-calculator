@@ -1,45 +1,678 @@
 @import "tailwindcss";
 @import "./frame-theme.css";
 
-/* This site's stylesheet. It is the site's own file: its engineer writes the
-   look here (the :root colour, font, radius and motion values, the base
-   styles, anything else). The geometry is the platform's: app/frame.css
-   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
-   page's lines, the spacing and type scale and the control sizes, and the
-   line above adds its names beside Tailwind's own (p-group, gap-related,
-   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
-   radius utilities after the site's CSS variables (bg-accent → var(--accent),
-   rounded-control → var(--radius-control), …); a variable the site does not
-   define paints nothing. Rename, extend or delete it as the design needs. */
-@theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-alt: var(--surface-alt);
-  --color-foreground: var(--text);
-  --color-muted: var(--text-muted);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
-  --color-on-accent: var(--on-accent);
-  --color-accent-soft: var(--accent-soft);
-  --color-accent-line: var(--accent-line);
-  --color-secondary: var(--secondary);
-  --color-secondary-ink: var(--secondary-ink);
-  --color-secondary-soft: var(--secondary-soft);
-  --color-secondary-line: var(--secondary-line);
-  --color-ok: var(--ok);
-  --color-warn: var(--warn);
-  --color-bad: var(--bad);
-  --color-ok-ink: var(--ok-ink);
-  --color-warn-ink: var(--warn-ink);
-  --color-bad-ink: var(--bad-ink);
-  --color-ok-soft: var(--ok-soft);
-  --color-warn-soft: var(--warn-soft);
-  --color-bad-soft: var(--bad-soft);
-  --color-ok-line: var(--ok-line);
-  --color-warn-line: var(--warn-line);
-  --color-bad-line: var(--bad-line);
+/* Arcana Calculator — the night-desk proof bench.
+   The page is a dark midnight-teal desk; the tool is the light proof card that
+   sits on it. Fraunces (display serif) carries the headings and the card
+   numbers; Source Sans 3 carries reading text. Gold is the quiet accent
+   (focus, links, markers), deep green the one primary action. Geometry is the
+   platform kit's (app/frame.css); this sheet gives it the site's look. */
 
-  --radius-panel: var(--radius);
-  --radius-control: var(--radius-control);
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 560;
+  font-display: swap;
+  src: url("/fonts/Fraunces.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/SourceSans3-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/SourceSans3-600.woff2") format("woff2");
+}
+
+:root {
+  --font: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --heading: "Fraunces", Georgia, "Times New Roman", serif;
+  /* Dark-context tokens (header, hero, sections, footer). */
+  --page-muted: #c3d2d9;
+  --page-soft: #8fa5ad;
+  --page-line: #3b505b;
+  --panel: #0b1d28;
+  /* Kit hooks: .ss-lines contexts are dark, .ss-tool resets to light. */
+  --text-muted: #c3d2d9;
+  --line: #5c7380;
+  --radius: 12px;
+  --radius-control: 8px;
+  --surface-alt: #e9f0ea;
+  --accent-soft: #e9f0ea;
+  --accent-line: #185a4a;
+  --secondary-soft: #f4ecd9;
+  --secondary-line: #a98d43;
+  color-scheme: dark;
+}
+
+/* ---- Base ------------------------------------------------------------- */
+
+body {
+  font-family: var(--font);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 560;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+summary {
+  cursor: pointer;
+}
+
+::selection {
+  background: #c4a35a;
+  color: #14242c;
+}
+
+/* Dark contexts: the kit's .ss-lines sections, the header, the footer. */
+.ss-lines,
+.ss-header,
+.ss-footer {
+  --text-muted: var(--page-muted);
+  --line: var(--page-line);
+}
+
+/* Light surfaces reset the pair (the proof card, the form card). Point and
+   card lists sit on the dark page and keep the page's light ink. */
+.ss-tool,
+.ss-contact-form {
+  --text: #14242c;
+  --text-muted: #46565f;
+  --line: #5c7380;
+}
+
+/* ---- Skip link --------------------------------------------------------- */
+
+.ss-skip {
+  position: fixed;
+  top: 10px;
+  left: -120vw;
+  z-index: 60;
+  background: var(--accent, #1f6f5b);
+  color: #f4f7f4;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.ss-skip:focus-visible {
+  left: 10px;
+  outline: 2px solid #c4a35a;
+  outline-offset: 3px;
+}
+
+/* ---- Header ------------------------------------------------------------ */
+
+.ss-header {
+  background: #0e2430;
+}
+.ss-header-row {
+  align-items: center;
+}
+.ss-header .ss-brand {
+  color: #f4f7f4;
+  font-weight: 600;
+  gap: 10px;
+  min-height: 44px;
+}
+.ss-header .ss-brand-name {
+  font-family: var(--heading);
+  font-weight: 560;
+  font-size: 1.12rem;
+  letter-spacing: 0.01em;
+}
+.ss-header .ss-brand svg,
+.ss-header .ss-brand img {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+.ss-header-nav {
+  align-items: center;
+}
+.ss-header-nav a {
+  color: #e7eef0;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 2px;
+  border-bottom: 2px solid transparent;
+}
+.ss-header-nav a:hover {
+  color: #c4a35a;
+}
+.ss-header-nav a[aria-current="page"] {
+  color: #f4f7f4;
+  border-bottom-color: #c4a35a;
+}
+.ss-header-nav a:focus-visible,
+.ss-header .ss-brand:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #c4a35a;
+  outline-offset: 3px;
+}
+.ss-header .ss-header-menu {
+  color: #e7eef0;
+  font-weight: 600;
+  border: 2px solid var(--page-line);
+  border-radius: 8px;
+  padding: 8px 14px;
+  background: transparent;
+}
+.ss-header .ss-header-menu:hover {
+  border-color: #c4a35a;
+  color: #c4a35a;
+}
+.ss-header .ss-header-menu[open],
+.ss-header .ss-header-menu summary:hover {
+  color: #c4a35a;
+}
+.ss-header .ss-header-drawer {
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  min-width: 220px;
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 8px;
+  box-shadow: 0 14px 34px rgba(2, 10, 14, 0.55);
+  z-index: 40;
+}
+.ss-header .ss-header-drawer a {
+  color: #e7eef0;
+  text-decoration: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 8px;
+}
+.ss-header-drawer a:hover {
+  background: #14303c;
+  color: #c4a35a;
+}
+.ss-header-drawer a[aria-current="page"] {
+  color: #c4a35a;
+}
+
+/* ---- Hero: the tool first ---------------------------------------------- */
+
+.ss-hero h1 {
+  color: #f4f7f4;
+}
+.ss-hero-intro {
+  color: var(--page-muted);
+  max-inline-size: 62ch;
+}
+.ss-hero-intro a,
+.ss-section a,
+.ss-closing a:not([class]),
+.ss-footer a,
+.ss-legal-back a,
+.ss-contact-back a {
+  color: #e7eef0;
+  text-decoration: underline;
+  text-decoration-color: #c4a35a;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.ss-hero-intro a:hover,
+.ss-section a:hover,
+.ss-footer a:hover,
+.ss-legal-back a:hover,
+.ss-contact-back a:hover {
+  color: #c4a35a;
+}
+
+/* ---- The tool: the proof card ------------------------------------------ */
+
+.ss-tool {
+  --text-muted: #46565f;
+  --line: #5c7380;
+}
+.ss-tool-body {
+  display: grid;
+  gap: 14px;
+}
+.ss-tool .ss-field-label {
+  color: #14242c;
+  font-weight: 600;
+}
+.ss-tool .ss-field-value {
+  color: #46565f;
+  font-variant-numeric: tabular-nums;
+}
+.ss-hint {
+  color: #46565f;
+  margin: 0;
+}
+input.ss-hint,
+.ss-hint[data-error] {
+  color: #8f2d2d;
+}
+.ss-tool input::placeholder {
+  color: #7c8d95;
+}
+
+/* The one primary action. The recipe styles the button's states; the tool's
+   button fills its column so the path ends on it. */
+.ss-action {
+  margin-top: 2px;
+}
+.ss-action .ss-primary {
+  width: 100%;
+}
+
+/* More options fold */
+.ss-tool-more {
+  border: 0;
+}
+.ss-tool-more summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: #1f6f5b;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #c4a35a;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.ss-tool-more summary::-webkit-details-marker {
+  display: none;
+}
+.ss-tool-more summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-inline-end: 2px solid #1f6f5b;
+  border-bottom: 2px solid #1f6f5b;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 140ms ease;
+}
+.ss-tool-more[open] summary::after {
+  transform: rotate(-135deg) translateY(-2px);
+}
+.ss-tool-more summary:hover {
+  color: #185a4a;
+}
+.ss-tool-more > .ss-tool-part {
+  margin-top: 10px;
+}
+
+/* Quiet link (secondary actions, sample load) */
+.ss-quiet-link {
+  background: none;
+  border: 0;
+  padding: 8px 0;
+  min-height: 44px;
+  color: #1f6f5b;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #c4a35a;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.ss-quiet-link:hover {
+  color: #185a4a;
+}
+
+/* The result: the two proof cards */
+.ss-proofs {
+  display: grid;
+  gap: 14px;
+  margin: 6px 0 0;
+}
+@media (min-width: 640px) {
+  .ss-proofs {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.ss-proof {
+  background: #f4f7f4;
+  border: 1px solid #5c7380;
+  border-radius: 10px;
+  padding: 18px 20px;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  animation: ss-arrive 240ms ease-out both;
+}
+.ss-proof:nth-child(2) {
+  animation-delay: 60ms;
+}
+@keyframes ss-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.ss-proof-tag {
+  margin: 0;
+  color: #46565f;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+.ss-proof-number {
+  margin: 0;
+  font-family: var(--heading);
+  font-weight: 560;
+  font-size: 3.4rem;
+  line-height: 1;
+  color: #1f6f5b;
+  font-variant-numeric: lining-nums;
+}
+.ss-proof-name {
+  margin: 0;
+  font-family: var(--heading);
+  font-weight: 560;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: #14242c;
+}
+.ss-proof-keywords,
+.ss-proof-reading {
+  margin: 0;
+  color: #46565f;
+}
+.ss-proof-desc {
+  margin: 0;
+  color: #14242c;
+}
+.ss-proof-path {
+  margin: 4px 0 0;
+  display: grid;
+  gap: 4px;
+}
+.ss-proof-path-label {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.86rem;
+  color: #14242c;
+}
+.ss-proof-path-steps {
+  margin: 0;
+  color: #2d3f47;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.ss-date-echo,
+.ss-agree,
+.ss-deck-note {
+  margin: 10px 0 0;
+  color: #46565f;
+}
+.ss-date-echo {
+  font-variant-numeric: tabular-nums;
+}
+.ss-idle-note {
+  margin: 6px 0 0;
+  color: #46565f;
+}
+
+/* The worked sample, inside the card, below the result area: a plain area,
+   not another box — the proof card it contains is the one drawn box. */
+.ss-sample {
+  margin-top: 18px;
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+.ss-sample-title {
+  margin: 0;
+  color: #14242c;
+  font-weight: 600;
+}
+.ss-sample-intro {
+  margin: 0;
+  color: #46565f;
+}
+
+/* ---- Sections on the dark page ----------------------------------------- */
+
+.ss-section h2,
+.ss-section h3 {
+  color: #f4f7f4;
+}
+.ss-lead {
+  color: var(--page-muted);
+  max-inline-size: 62ch;
+}
+.ss-points > li,
+.ss-cards > li {
+  box-shadow: none;
+}
+.ss-points > li .ss-point span {
+  color: var(--page-muted);
+}
+.ss-points > li::marker {
+  color: #c4a35a;
+}
+
+/* FAQ rows */
+.ss-faq-item {
+  border-color: var(--page-line);
+}
+.ss-faq-item summary {
+  color: #f4f7f4;
+  font-weight: 600;
+  min-height: 48px;
+  align-items: center;
+}
+.ss-faq-item summary:hover {
+  color: #c4a35a;
+}
+.ss-faq-answer {
+  color: var(--page-muted);
+}
+
+/* Closing band: one tone step, the page's one action back to the tool */
+.ss-section.ss-band,
+.ss-closing.ss-band {
+  background: var(--panel);
+  border-radius: 16px;
+  box-shadow: none;
+}
+.ss-closing-action .ss-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* ---- Footer ------------------------------------------------------------ */
+
+.ss-footer {
+  background: var(--panel);
+  color: var(--page-muted);
+}
+.ss-footer .ss-footer-group h2 {
+  color: #f4f7f4;
+  font-family: var(--font);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.ss-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+.ss-footer-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+.ss-footer .ss-footer-small {
+  color: var(--page-soft);
+}
+
+/* ---- Contact page ------------------------------------------------------ */
+
+.ss-contact-grid {
+  display: grid;
+  gap: 32px;
+}
+@media (min-width: 860px) {
+  .ss-contact-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+    align-items: start;
+  }
+}
+.ss-contact-intro h1 {
+  color: #f4f7f4;
+  margin-top: 0;
+}
+.ss-contact-lede {
+  color: var(--page-muted);
+  max-inline-size: 56ch;
+}
+.ss-contact-back {
+  color: var(--page-muted);
+}
+.ss-contact-form {
+  /* The pale proof sheet again: the sheet's own ink tokens travel with it,
+     so nothing inside reads the dark page's light ink on pale paper. */
+  --surface: #f4f7f4;
+  --text: #14242c;
+  --text-muted: #46565f;
+  background: var(--surface);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: grid;
+  gap: 14px;
+}
+.ss-contact-form .ss-field {
+  display: grid;
+  gap: 6px;
+}
+.ss-contact-form .ss-field-label {
+  font-weight: 600;
+  color: #14242c;
+}
+.ss-contact-form .ss-field-control {
+  width: 100%;
+}
+textarea.ss-field-control {
+  border: 2px solid #5c7380;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  padding: 10px 12px;
+  font: inherit;
+  min-height: 44px;
+}
+textarea.ss-field-control:hover {
+  border-color: #1f6f5b;
+}
+textarea.ss-field-control:focus-visible {
+  border-color: #1f6f5b;
+  outline: 2px solid #c4a35a;
+  outline-offset: 2px;
+}
+.ss-contact-form .ss-action {
+  margin-top: 0;
+}
+.ss-contact-status {
+  margin: 0;
+  min-height: 1.4em;
+  color: #46565f;
+}
+.ss-contact-status.ss-status-ok {
+  color: #1f6f5b;
+  font-weight: 600;
+}
+.ss-contact-status.ss-status-bad {
+  color: #8f2d2d;
+  font-weight: 600;
+}
+
+/* ---- Legal pages -------------------------------------------------------- */
+
+.ss-legal-body {
+  max-inline-size: 72ch;
+}
+.ss-legal-body h1 {
+  color: #f4f7f4;
+}
+.ss-legal-updated {
+  color: var(--page-soft);
+  margin-bottom: 20px;
+}
+.ss-legal-hero {
+  color: var(--page-muted);
+  font-size: 1.12rem;
+}
+.ss-legal-section {
+  margin-top: 36px;
+}
+.ss-legal-section h2 {
+  color: #f4f7f4;
+  margin-bottom: 10px;
+}
+.ss-legal-section p {
+  color: var(--page-muted);
+}
+.ss-legal-item {
+  margin-top: 18px;
+}
+.ss-legal-item h3 {
+  color: #f4f7f4;
+  font-size: 1.08rem;
+  margin-bottom: 6px;
+}
+.ss-legal-item p {
+  color: var(--page-muted);
+}
+.ss-legal-back {
+  margin-top: 44px;
+  color: var(--page-muted);
+}
+
+/* ---- Motion ------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+  .ss-skip {
+    transform: none;
+  }
+  .ss-skip:focus-visible {
+    transform: none;
+  }
 }

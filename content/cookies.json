@@ -1,27 +1,25 @@
 {
-  "title": "Cookie Notice",
-  "description": "Arcana Calculator uses no advertising or tracking cookies — only what the pages need to work, and how to clear them.",
-  "h1": "Cookie Notice",
-  "heroText": "This site sets no advertising or tracking cookies.",
+  "title": "Cookie Policy — Arcana Calculator",
+  "description": "Cookie Policy for Arcana Calculator: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Arcana Calculator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-used",
-      "title": "What is stored",
-      "body": "The pages use only what they need to work, in your browser. No third-party analytics, advertising or tracking cookies are placed, and there are no accounts, so no login cookies exist either."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "withdrawal",
-      "title": "Withdrawing consent",
-      "body": "There is nothing to opt out of, but you can clear this site's cookies at any time in your browser settings; the calculator will keep working, since it runs without them."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Cookie Notice",
-    "publisher": {
-      "@id": "https://site.example/#organization"
-    }
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-24"
   }
 }
