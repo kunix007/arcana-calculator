@@ -96,7 +96,9 @@ summary {
    card lists sit on the dark page and keep the page's light ink. */
 .ss-tool,
 .ss-contact-form {
-  --text: #14242c;
+  /* The white bench: dark proof-sheet ink. The page's default ink is light
+     (var(--ink-light) in the recipe), so each ground re-pairs its ink here. */
+  --text: var(--ink-dark);
   --text-muted: #46565f;
   --line: #5c7380;
 }
@@ -687,3 +689,138 @@ textarea.ss-field-control:focus-visible {
     transform: none;
   }
 }
+
+/* ---- Date wells and the destiny-matrix octagram ------------------------- */
+
+.ss-wells {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.ss-wells + .ss-wells {
+  margin-top: 14px;
+}
+.ss-date-group {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.ss-date-group + .ss-date-group {
+  margin-top: 14px;
+}
+.ss-date-group-legend {
+  font-family: var(--heading);
+  font-weight: 600;
+  color: #14333a;
+  padding: 0 0 8px;
+}
+
+.ss-tool-error-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.ss-result-heading {
+  font-family: var(--heading);
+  font-weight: 560;
+  color: #14333a;
+  font-size: 1.18rem;
+  margin: 20px 0 10px;
+}
+.ss-chart-intro,
+.ss-tool-note {
+  color: #405a66;
+  margin: 10px 0 0;
+}
+
+.ss-matrix-chart {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  margin: 18px auto 4px;
+}
+
+.ss-matrix-lines {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.ss-matrix-line {
+  display: grid;
+  grid-template-columns: minmax(120px, 160px) 1fr;
+  gap: 10px;
+  align-items: baseline;
+}
+.ss-matrix-line-label {
+  font-weight: 600;
+  color: #14333a;
+}
+.ss-matrix-line-values {
+  color: #33505c;
+}
+.ss-matrix-line-value {
+  white-space: nowrap;
+}
+@media (max-width: 560px) {
+  .ss-matrix-line {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .ss-matrix-line-value {
+    white-space: normal;
+    display: inline-block;
+    margin-right: 10px;
+  }
+}
+
+.ss-matrix-table,
+.ss-compat-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.97rem;
+}
+.ss-matrix-table th,
+.ss-matrix-table td,
+.ss-compat-table th,
+.ss-compat-table td {
+  text-align: left;
+  padding: 7px 10px;
+  border-bottom: 1px solid #dde6ea;
+  vertical-align: top;
+}
+.ss-matrix-table thead th,
+.ss-compat-table thead th {
+  font-family: var(--heading);
+  font-weight: 600;
+  color: #14333a;
+  border-bottom: 2px solid #c3d2d9;
+}
+.ss-matrix-table tbody th,
+.ss-compat-table tbody th {
+  font-weight: 600;
+  color: #14333a;
+}
+.ss-matrix-table td,
+.ss-compat-table td {
+  color: #33505c;
+}
+.ss-matrix-table-number {
+  font-variant-numeric: tabular-nums;
+}
+.ss-compat-together {
+  font-weight: 600;
+  color: #14333a !important;
+}
+.ss-visually-hidden-hidden {
+  border: 0;
+  padding: 0;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+/* Ink tokens travel with their ground: the recipe declares --text as
+   var(--ink-light) (readable on the dark page) and the bench blocks above
+   re-pair it to var(--ink-dark) where the white surface paints. */

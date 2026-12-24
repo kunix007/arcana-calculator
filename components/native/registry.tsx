@@ -7,6 +7,10 @@ import type { PageContent } from "../../lib/content";
 import HomePage from "./HomePage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
+import DestinyMatrixPage from "./DestinyMatrixPage";
+import CompatibilityPage from "./CompatibilityPage";
+import DisclaimerPage from "./DisclaimerPage";
+import KarmicTailPage from "./KarmicTailPage";
 import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
 
@@ -24,6 +28,10 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/destiny-matrix-calculator/": DestinyMatrixPage,
+  "/destiny-matrix-compatibility/": CompatibilityPage,
+  "/disclaimer/": DisclaimerPage,
+  "/karmic-tail-calculator/": KarmicTailPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
 };

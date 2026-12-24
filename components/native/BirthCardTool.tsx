@@ -3,14 +3,14 @@
 // The birth card calculator: the site's one tool. Runs entirely in the browser
 // (lib/birth-cards.ts, no network). The DOM contract lives in the tool spec:
 // root section data-capability="birth-card-pair" data-operation="tool-spec"
-// data-state, input#bd data-tool-input="birthdate", button.ss-primary
+// data-state, three wells data-tool-input="month|day|year", button.ss-primary
 // data-jtbd-action, output #out data-tool-output. The primary button keeps one
 // shape and hue through its states: not ready = aria-disabled with a label
 // naming what is missing; ready = the verb; the result lands directly below.
+// Errors are shown under their own field, never in a distant notice.
 import { useRef, useState } from "react";
 import {
   computeBirthCards,
-  parseBirthDate,
   SAMPLE_DATE,
   SAMPLE_PAIR,
   SPLIT_EXAMPLE,
@@ -49,19 +49,61 @@ function MethodCard({
   );
 }
 
+type Fields = { month: string; day: string; year: string };
+type FieldErrors = { month: string | null; day: string | null; year: string | null };
+
+const EMPTY_ERRORS: FieldErrors = { month: null, day: null, year: null };
+
+function pad2(n: number) {
+  return String(n).padStart(2, "0");
+}
+
+/** Per-field validation; the calendar check only runs once month and year read. */
+function validate(fields: Fields, strings: UiStrings, minYear: number): FieldErrors {
+  const errors: FieldErrors = { ...EMPTY_ERRORS };
+  const m = Number(fields.month.trim());
+  const d = Number(fields.day.trim());
+  const year = fields.year.trim();
+  if (!/^\d{1,2}$/.test(fields.month.trim()) || m < 1 || m > 12) errors.month = strings.errMonth;
+  if (!/^\d{1,2}$/.test(fields.day.trim()) || d < 1 || d > 31) errors.day = strings.errDay;
+  if (!/^\d{4}$/.test(year)) errors.year = strings.errYear;
+  if (!errors.year && Number(year) < minYear) errors.year = strings.errYearMatrix;
+  if (!errors.month && !errors.year && !errors.day) {
+    const probe = new Date(Date.UTC(Number(year), m - 1, d));
+    if (probe.getUTCMonth() !== m - 1 || probe.getUTCDate() !== d) errors.day = strings.errDayInMonth;
+  }
+  return errors;
+}
+
 export function BirthCardTool({ strings }: { strings: UiStrings }) {
-  const [birthdate, setBirthdate] = useState("");
+  const [fields, setFields] = useState<Fields>({ month: "12", day: "31", year: "1991" });
   const [name, setName] = useState("");
   const [place, setPlace] = useState("");
   const [phase, setPhase] = useState<"idle" | "error" | "success">("idle");
-  const [reason, setReason] = useState("bad_date");
+  const [reason, setReason] = useState<string | undefined>(undefined);
+  const [errors, setErrors] = useState<FieldErrors>(EMPTY_ERRORS);
   const [result, setResult] = useState<BirthCardPair | null>(null);
   const [runs, setRuns] = useState(0);
-  const inputRef = useRef<HTMLInputElement>(null);
-  const ready = parseBirthDate(birthdate) !== null;
+  const monthRef = useRef<HTMLInputElement>(null);
+  // Not-ready means the visitor has not given all three parts yet. Once all
+  // three fields are filled the button is live: pressing it with an invalid
+  // value answers with the per-field error instead of refusing the press.
+  const hasEmpty = !fields.month.trim() || !fields.day.trim() || !fields.year.trim();
+  const ready = !hasEmpty;
 
-  function run(value: string) {
-    const pair = computeBirthCards(value);
+  function onSubmit(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const found = validate(fields, strings, 1);
+    setErrors(found);
+    if (found.month || found.day || found.year) {
+      setPhase("error");
+      setReason(found.month ? "bad_month" : found.day ? "bad_day" : "bad_year");
+      track("task_error", { reason: found.month ? "bad_month" : found.day ? "bad_day" : "bad_year" });
+      (monthRef.current?.form?.querySelector<HTMLElement>("[aria-invalid='true']") ?? monthRef.current)?.focus();
+      return;
+    }
+    const iso = `${fields.year.trim()}-${pad2(Number(fields.month))}-${pad2(Number(fields.day))}`;
+    const pair = computeBirthCards(iso);
     if (!pair) {
       setPhase("error");
       setReason("bad_date");
@@ -75,17 +117,20 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
     track("task_complete");
   }
 
-  function onSubmit(event: React.FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    if (!ready) {
-      setPhase("error");
-      setReason("empty_date");
-      track("task_error", { reason: "empty_date" });
-      inputRef.current?.focus();
-      return;
+  function setField(part: keyof Fields, value: string) {
+    setFields((prev) => ({ ...prev, [part]: value.replace(/\D/g, "") }));
+    setErrors((prev) => ({ ...prev, [part]: null }));
+    if (phase === "error") {
+      setPhase("idle");
+      setReason(undefined);
     }
-    run(birthdate);
   }
+
+  const wells: Array<{ id: string; part: keyof Fields; label: string; placeholder: string; max: number; autoComplete: string }> = [
+    { id: "bd-month", part: "month", label: strings.monthLabel, placeholder: strings.monthPlaceholder, max: 2, autoComplete: "bday-month" },
+    { id: "bd-day", part: "day", label: strings.dayLabel, placeholder: strings.dayPlaceholder, max: 2, autoComplete: "bday-day" },
+    { id: "bd-year", part: "year", label: strings.yearLabel, placeholder: strings.yearPlaceholder, max: 4, autoComplete: "bday-year" },
+  ];
 
   return (
     <section
@@ -98,30 +143,33 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
       aria-label={strings.toolAria}
     >
       <form onSubmit={onSubmit} noValidate>
-        <div className="ss-field ss-field-birth">
-          <label className="ss-field-label" htmlFor="bd">{strings.birthdateLabel}</label>
-          <input
-            ref={inputRef}
-            className="ss-field-control"
-            id="bd"
-            data-tool-input="birthdate"
-            name="birthdate"
-            type="text"
-            inputMode="numeric"
-            autoComplete="bday"
-            placeholder={strings.birthdatePlaceholder}
-            value={birthdate}
-            aria-invalid={phase === "error" || undefined}
-            onChange={(event) => {
-              setBirthdate(event.target.value);
-              if (phase === "error") {
-                setPhase("idle");
-                setResult(null);
-              }
-            }}
-          />
+        <div className="ss-wells">
+          {wells.map((well) => (
+            <div className="ss-field ss-well" key={well.id}>
+              <label className="ss-field-label" htmlFor={well.id}>{well.label}</label>
+              <input
+                ref={well.part === "month" ? monthRef : undefined}
+                className="ss-field-control"
+                id={well.id}
+                data-tool-input={well.part}
+                name={well.part}
+                type="text"
+                inputMode="numeric"
+                maxLength={well.max}
+                autoComplete={well.autoComplete}
+                placeholder={well.placeholder}
+                value={fields[well.part]}
+                aria-invalid={errors[well.part] ? true : undefined}
+                aria-describedby={errors[well.part] ? `${well.id}-error` : undefined}
+                onChange={(event) => setField(well.part, event.target.value)}
+              />
+              {errors[well.part] ? (
+                <p className="ss-field-error" id={`${well.id}-error`}>{errors[well.part]}</p>
+              ) : null}
+            </div>
+          ))}
         </div>
-        <p className="ss-field-value">{strings.birthdateHint}</p>
+        <p className="ss-field-value">{strings.wellsHint}</p>
         <details className="ss-tool-more">
           <summary>{strings.moreOptions}</summary>
           <div className="ss-fields" data-columns="2">
@@ -152,28 +200,36 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
             </div>
           </div>
         </details>
-        <div className="ss-action">
+        <div className="ss-action capability-actions">
           <button
             className="ss-primary primary"
             id="btn"
             type="submit"
+            data-tool-action="run"
             data-jtbd-action="reveal-birth-cards"
             aria-disabled={!ready || undefined}
           >
             {ready ? strings.primaryReady : strings.primaryNotReady}
           </button>
           {!ready && (
-            <p className="ss-hint">{phase === "error" ? strings.birthdateError : strings.notReadyHint}</p>
+            <p className="ss-hint">{strings.notReadyHint}</p>
           )}
         </div>
         <div className="ss-proofs" id="out" data-tool-output aria-live="polite">
-          {result ? (
+          {phase === "error" ? (
+            <div className="ss-tool-error" role="status">
+              {(Object.values(errors).filter(Boolean) as string[]).map((message) => (
+                <p key={message}>{message}</p>
+              ))}
+            </div>
+          ) : result ? (
             <>
               <p className="ss-date-echo">{result.dateEcho}</p>
               <div className="ss-proof-grid">
                 <MethodCard tag={strings.methodATag} desc={strings.methodADesc} card={result.a} strings={strings} />
                 <MethodCard tag={strings.methodBTag} desc={strings.methodBDesc} card={result.b} strings={strings} />
               </div>
+              <p className="ss-why">{strings.whyBothMethods}</p>
               <p className="ss-agree">
                 {result.agree ? strings.methodsAgree : strings.methodsSplit} {SPLIT_EXAMPLE}
               </p>
@@ -184,6 +240,7 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
       </form>
       {SAMPLE_PAIR ? (
         <aside className="ss-sample" data-shipsite-sample>
+          <p className="ss-sample-tag">{strings.sampleTag}</p>
           <h3 className="ss-sample-title">{strings.sampleTitle}</h3>
           <p className="ss-sample-intro">{strings.sampleIntro}</p>
           <div className="ss-proof-grid ss-proof-grid-sample">
@@ -194,10 +251,12 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
             type="button"
             className="ss-quiet-link ss-sample-run"
             data-shipsite-example
-            aria-label={strings.trySample + " (born 31 December 1991)"}
             onClick={() => {
-              setBirthdate(SAMPLE_DATE);
-              inputRef.current?.focus();
+              const [sy, sm, sd] = SAMPLE_DATE.split("-");
+              setFields({ month: String(Number(sm)), day: String(Number(sd)), year: sy });
+              setErrors(EMPTY_ERRORS);
+              setPhase("idle");
+              monthRef.current?.focus();
             }}
           >
             {strings.trySample}

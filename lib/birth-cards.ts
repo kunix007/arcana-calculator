@@ -1,10 +1,13 @@
-// The birth-card pair engine: Method A (every digit summed, reduced into the
-// range 1–22) and Method B (month+day reduced first, the year on its own, then
-// the two added). The reduction rules and the two methods' printed paths are
-// the owner's decision of 2026-12-24: for 1991-12-31 Method B must read
-// 12+31=43, 4+3=7; 1+9+9+1=20; 7+20=27, 2+7=9 — the parts reduce into 1–22,
-// so the year's 20 stays 20. Card names and keywords come from the site's own
-// Major Arcana dataset; the one-line readings are this site's.
+// The birth-card pair engine. Method A — the birth-card convention: the
+// month, the day and the last two digits of the year added as one sum
+// (12+31+91=134 for 31 December 1991), reduced into 1–22. Method B reads the
+// year apart: month+day reduced first, the four-digit year reduced on its own,
+// then the two added. The reduction rules and the two methods' printed paths
+// are the owner's decision of 2026-12-24: for 1991-12-31 Method B must read
+// 12+31=43, 4+3=7; 1+9+9+1=20; 7+20=27, 2+7=9, the two methods split 8 and 9
+// on this date, and the acceptance sample checks both card names. Card names
+// and keywords come from the site's own Major Arcana dataset; the one-line
+// readings are this site's.
 import { data } from "./datasets/major-arcana-cards";
 
 export type BirthCard = {
@@ -94,11 +97,16 @@ function cardOf(n: number, path: string): BirthCard {
   return { number: n, name: info.name, keywords: info.keywords, reading: READINGS[n] ?? "", path };
 }
 
-/** Method A: every digit of the date added together, then reduced into 1–22. */
+/** Name, keywords and the site's one-line reading for an arcana number (22 = The Fool). */
+export function arcana(n: number): { name: string; keywords: string; reading: string } {
+  const card = cardOf(n, "");
+  return { name: card.name, keywords: card.keywords, reading: card.reading };
+}
+
+/** Method A: month, day and the last two digits of the year added as one sum, reduced into 1–22. */
 export function methodA({ y, m, d }: ParsedDate): BirthCard {
-  const digits = `${y}${pad2(m)}${pad2(d)}`;
-  let sum = digits.split("").reduce((s, ch) => s + Number(ch), 0);
-  let path = `${digits.split("").join("+")}=${sum}`;
+  let sum = m + d + (y % 100);
+  let path = `${pad2(m)}+${pad2(d)}+${pad2(y % 100)}=${sum}`;
   let n = sum;
   while (n > 22) {
     const s = digitSum(n);

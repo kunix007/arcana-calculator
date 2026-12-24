@@ -30,6 +30,11 @@
       "id": "your-choices",
       "title": "Your choices and how to reach us",
       "body": "You can clear anything stored in your own browser at any time through your browser settings. If a message you sent needs deleting, or you have a privacy question this page does not answer, [write to us through the contact page](/contact/) and say what you would like done. We will answer as soon as the owner is able."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as whether a calculation succeeded), never the birth date you entered and never anything you type until you send it through the contact form."
     }
   ],
   "schema": {

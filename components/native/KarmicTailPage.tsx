@@ -1,0 +1,65 @@
+// The karmic tail calculator page: the tool is the first screen (HeroTool:
+// h1, tool, intro under it), then the approved sections in content order, the
+// FAQ, and the closing action back to the tool.
+import { Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { siteConfig } from "@/lib/site-config";
+import { KarmicTailTool } from "@/components/native/KarmicTailTool";
+import { uiStringsFor } from "@/lib/ui-strings";
+import type { NativeRouteProps } from "@/components/native/registry";
+
+const SELF = "/karmic-tail-calculator/";
+
+export default function KarmicTailPage({ content }: NativeRouteProps) {
+  const t = uiStringsFor();
+  const sections = content.sections ?? [];
+  const withBody = sections.filter((s) => (s.steps?.length ?? 0) > 0 || (s.items?.length ?? 0) > 0);
+  const closings = sections.filter((s) => (s.steps?.length ?? 0) === 0 && (s.items?.length ?? 0) === 0);
+  const ctas = content.ctas ?? [];
+  const primary = ctas[0];
+  const secondary = ctas[1];
+  const hrefFor = (cta?: { label?: string; href?: string }) =>
+    cta?.href && cta.href !== SELF ? cta.href : "#tool";
+
+  return (
+    <>
+      <SiteHeader config={siteConfig} />
+      <main id="main">
+        <HeroTool title={content.h1} intro={content.heroText}>
+          <KarmicTailTool strings={t} />
+        </HeroTool>
+        {withBody.map((section) => (
+          <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+            {section.steps?.length ? (
+              <Points items={section.steps.map((s) => ({ title: s.title, text: s.body }))} ordered />
+            ) : (
+              <Points items={(section.items ?? []).map((s) => ({ title: s.title, text: s.body }))} />
+            )}
+          </Section>
+        ))}
+        {content.faq?.length ? <Faq items={content.faq} /> : null}
+        {closings.map((section) => (
+          <Closing
+            key={section.id}
+            id={section.id}
+            title={section.title}
+            line={section.body}
+            action={
+              <>
+                <a className="ss-primary primary" href={primary ? hrefFor(primary) : "#tool"}>
+                  {primary?.label ?? t.tailReady}
+                </a>
+                {secondary ? (
+                  <a className="ss-quiet-link" href={hrefFor(secondary)}>
+                    {secondary.label}
+                  </a>
+                ) : null}
+              </>
+            }
+          />
+        ))}
+      </main>
+      <SiteFooter config={siteConfig} />
+    </>
+  );
+}
