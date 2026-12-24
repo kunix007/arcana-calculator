@@ -19,23 +19,23 @@
     {
       "id": "chart-guide",
       "title": "What the chart shows",
-      "body": "The matrix of destiny chart is an eight-pointed map of arcana numbers built from your date alone. Its lines group the positions into readable themes.",
+      "body": "The matrix of destiny chart is an eight-pointed map of arcana numbers built from your date alone. The calculator draws the whole octagram from the day, month and year you enter, lists your main lines under it — each as three numbers with the card names beside them — and finishes with every one of the 22 positions in a single list you can check against the arithmetic.",
       "items": [
         {
           "title": "The four corners",
           "body": "Your day, month and year reduced to arcana numbers, plus their sum. These four anchor the chart and reappear inside every other line."
         },
         {
-          "title": "Personality line",
-          "body": "The horizontal row across the middle: how you come across before you say a word, and the talents that feel natural to use."
+          "title": "Talent line",
+          "body": "The three positions the result labels Talent line: the abilities that feel natural to use and the way you come across before you say a word."
         },
         {
           "title": "Love line",
-          "body": "The line running toward relationships: what you bring to a partnership and what you look for in one."
+          "body": "The line running toward relationships: what you bring to a partnership and what you look for in one, drawn from the bottom corner's ray to the shared bridge number."
         },
         {
           "title": "Money line",
-          "body": "The line running toward work and income: where effort pays off most easily for you."
+          "body": "The line running toward work and income: where effort pays off most easily for you, read from the bridge up to the year corner's near ray."
         },
         {
           "title": "Karmic tail",
@@ -72,16 +72,16 @@
     },
     {
       "id": "example",
-      "title": "A worked example: 17 March 1988",
-      "body": "The same arithmetic your result screen shows, worked by hand.",
+      "title": "A worked example: 16 October 1995",
+      "body": "The same date the calculator's own example runs, worked by hand.",
       "steps": [
         {
           "title": "The corners",
-          "body": "Day 17 stays arcana 17, The Star. Month 3 is The Empress. The year digits 1+9+8+8 give 26, which reduces to 8, Strength. Their sum, 17+3+8=28, reduces to 10, The Wheel of Fortune."
+          "body": "Day 16 stays arcana 16, The Tower. Month 10 stays 10, Wheel of Fortune. The year digits 1+9+9+5 give 24, which reduces to 6, The Lovers. Their sum, 16+10+6=32, reduces to 5, The Hierophant."
         },
         {
           "title": "One line filled",
-          "body": "The near ray on the work side sums its corner and the centre: 8+11=19, The Sun. Every remaining position, down to the karmic tail, follows the same sum-and-reduce rule, and the finished chart shows all 22 at once."
+          "body": "The near ray on the work side sums its corner and the centre: 6+10=16, The Tower. Every remaining position, down to the karmic tail 15-20-5, follows the same sum-and-reduce rule, and the finished chart shows all 22 at once."
         }
       ]
     },

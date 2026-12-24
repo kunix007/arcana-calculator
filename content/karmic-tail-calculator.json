@@ -19,11 +19,11 @@
     {
       "id": "what-is",
       "title": "What the karmic tail means",
-      "body": "In a destiny matrix chart, the karmic tail is the row of three numbers sitting at the bottom-left diagonal. Practitioners read it as patterns carried into adult life, most often around money, habit and close relationships.",
+      "body": "In a destiny matrix chart, the karmic tail is the row of three numbers the calculator lists at the base of the chart: the two ray positions leading to the base corner, and the base corner itself. Practitioners read it as patterns carried into adult life, most often around money, habit and close relationships.",
       "items": [
         {
           "title": "Where it sits",
-          "body": "The tail is the diagonal that ends at the bottom corner of the chart, opposite the personality line at the top."
+          "body": "The tail runs along the ray that points at the chart's base corner — the reduced sum of your day, month and year values — ending at the bottom of the chart, opposite the month corner at the top."
         },
         {
           "title": "What it is read for",
@@ -46,11 +46,11 @@
         },
         {
           "title": "Add adjacent values",
-          "body": "The three tail positions are built from sums of the reduced day, month and year values, each sum itself reduced to 22 or below the same way."
+          "body": "The base corner is the reduced sum of the three corner values. The two positions leading to it are the reduced sums of that corner with the centre, and of the corner with the first tail number — every sum reduced the same way."
         },
         {
           "title": "Read each position",
-          "body": "Each of the three numbers is shown with its major arcana name and a one-line meaning, so you can compare all three at a glance."
+          "body": "Each of the three numbers is shown with the arithmetic that made it, its major arcana name and a one-line meaning, so you can compare all three at a glance and check the sums yourself."
         }
       ]
     },

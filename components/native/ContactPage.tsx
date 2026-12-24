@@ -1,6 +1,6 @@
-// The contact page: the form sits where the eye lands (right under one line
-// of introduction), then what to write about, then what the site cannot help
-// with. The way back into the tool closes the page.
+// The contact page: the form sits where the eye lands, first screen, with the
+// "what to write about" guidance beside it; then what to include, then what the
+// site cannot help with. The approved closing action returns to the calculator.
 import { inline, Points, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { siteConfig } from "@/lib/site-config";
@@ -10,22 +10,31 @@ import type { NativeRouteProps } from "@/components/native/registry";
 
 export default function ContactPage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
+  const sections = content.sections ?? [];
+  const hero = sections[0]; // "what-to-write": the first screen's guidance
+  const rest = sections.slice(1);
+  const backCta = content.ctas?.[0];
   return (
     <>
       <SiteHeader config={siteConfig} />
       <main id="main" className="ss-contact">
-        <article className="ss-container">
-        <div className="ss-contact-grid">
-          <div className="ss-contact-intro">
-            <h1>{content.h1}</h1>
-            <p className="ss-contact-lede">{inline(content.heroText)}</p>
-            <p className="ss-contact-back">
-              {t.contactBackText} <a href="/">{t.contactBackAction}</a>.
-            </p>
-          </div>
-          <ContactForm strings={t} />
-        </div>
-        {(content.sections ?? []).map((section) =>
+        {hero ? (
+          <section className="ss-section ss-contact-hero" aria-labelledby="contact-title">
+            <div className="ss-container ss-contact-grid">
+              <div className="ss-contact-intro">
+                <h1 id="contact-title">{content.h1}</h1>
+                <p className="ss-contact-lede">{inline(content.heroText)}</p>
+              </div>
+              <ContactForm strings={t} />
+              <div className="ss-contact-guidance">
+                <Points
+                  items={hero.items?.map((s) => ({ title: s.title, text: s.body })) ?? []}
+                />
+              </div>
+            </div>
+          </section>
+        ) : null}
+        {rest.map((section) =>
           section.items?.length ? (
             <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
               <Points items={section.items.map((s) => ({ title: s.title, text: s.body }))} />
@@ -34,7 +43,15 @@ export default function ContactPage({ content }: NativeRouteProps) {
             <Section key={section.id} id={section.id} title={section.title} lead={section.body} />
           ),
         )}
-        </article>
+        {backCta ? (
+          <section className="ss-section" aria-label={backCta.label}>
+            <div className="ss-container">
+              <p className="ss-contact-back">
+                <a href={backCta.href}>{backCta.label}</a>.
+              </p>
+            </div>
+          </section>
+        ) : null}
       </main>
       <SiteFooter config={siteConfig} />
     </>

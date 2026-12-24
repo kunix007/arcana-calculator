@@ -14,11 +14,11 @@
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "Most messages fall into one of these kinds. Pick whichever fits and include the details listed.",
+      "body": "The form below has a message box and an email field, and the status line under the button tells you whether the message was stored. Most messages fall into one of these three kinds; pick whichever fits and put the details straight into the message.",
       "items": [
         {
           "title": "A result that looks wrong",
-          "body": "Give the exact birth date you entered and the result you expected, so the arithmetic can be checked step by step against the published rule."
+          "body": "Give the exact birth date you entered and the numbers and card names the site showed, so the arithmetic can be re-run step by step against the published reduction rule."
         },
         {
           "title": "A missing feature or a mistake in the text",
@@ -26,14 +26,14 @@
         },
         {
           "title": "Privacy or deletion requests",
-          "body": "Because calculations run in your browser, no birth dates are stored on any server. If you believe data about you exists anyway, describe it and it will be removed."
+          "body": "Calculations run in your browser, so no birth dates are stored on any server. If you believe data about you exists anyway, describe it in the message and it will be removed."
         }
       ]
     },
     {
       "id": "what-to-include",
       "title": "What to include",
-      "body": "A working email address in the form so a reply can reach you, and the page address or the input you used. Messages about a result without the birth date entered cannot be checked."
+      "body": "A working email address in the form's email field, because replies go there and nowhere else, and the page address or the exact input you used. A message about a wrong result without the birth date entered cannot be checked, and one about a wording problem without the page address cannot be found."
     },
     {
       "id": "not-covered",

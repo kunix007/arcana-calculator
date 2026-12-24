@@ -553,10 +553,15 @@ input.ss-hint,
 .ss-contact-grid {
   display: grid;
   gap: 32px;
+  grid-template-areas: "intro" "form" "guidance";
 }
+.ss-contact-intro { grid-area: intro; }
+.ss-contact-grid > .ss-contact-form { grid-area: form; }
+.ss-contact-guidance { grid-area: guidance; }
 @media (min-width: 860px) {
   .ss-contact-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 26rem);
+    grid-template-areas: "intro form" "guidance form";
     align-items: start;
   }
 }
@@ -636,10 +641,11 @@ textarea.ss-field-control:focus-visible {
 }
 .ss-legal-body h1 {
   color: #f4f7f4;
+  font-size: var(--step-3);
 }
 .ss-legal-updated {
   color: var(--page-soft);
-  margin-bottom: 20px;
+  margin-top: 28px;
 }
 .ss-legal-hero {
   color: var(--page-muted);
@@ -824,3 +830,23 @@ textarea.ss-field-control:focus-visible {
 /* Ink tokens travel with their ground: the recipe declares --text as
    var(--ink-light) (readable on the dark page) and the bench blocks above
    re-pair it to var(--ink-dark) where the white surface paints. */
+
+/* The legal pages' reading column: one centred measure in the feature
+   column — the design checklist's "a column centred in the container when
+   nothing goes beside it". (A 24 December hardening pinned every section
+   container to the left edge; it left the right half of the desktop page
+   empty, against the approved drawings, and was removed — the frame's own
+   centring is the design.) */
+.ss-legal-body {
+  justify-self: center;
+  margin-inline: auto;
+}
+
+.ss-legal.ss-lines {
+  grid-template-columns: var(--ss-lines);
+}
+
+.ss-legal-cta,
+.ss-contact-cta {
+  margin-block: var(--space-m, 1rem) 0;
+}

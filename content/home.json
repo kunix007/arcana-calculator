@@ -19,15 +19,15 @@
     {
       "id": "birth-card-pair",
       "title": "Your two birth cards",
-      "body": "From one birth date, the tool computes a pair of Major Arcana cards with two published methods, and shows both results side by side.",
+      "body": "From one birth date the calculator returns a pair of Major Arcana cards, computed by two published methods and shown side by side, with every addition step printed under the names.",
       "items": [
         {
           "title": "Two algorithms, both shown",
-          "body": "Algorithm A adds every digit of the birth date and reduces to a number from 1 to 22. Algorithm B reduces the month plus day and the year separately, the method the tarot school Labyrinthos publishes for [calculating your tarot birth card](https://labyrinthos.co/pages/calculate-your-tarot-birth-card). Both cards are yours; some sites print only one, which is why the same birthday can return a different card elsewhere."
+          "body": "Method A sums the date as written and reduces the sum: for 31 December 1991 it adds 12+31+91 = 134, then 1+3+4 = 8, Strength. Method B reduces month and day together and the year separately, the way the tarot school Labyrinthos publishes for [calculating your tarot birth card](https://labyrinthos.co/pages/calculate-your-tarot-birth-card): 12+31 = 43, 4+3 = 7; 1+9+9+1 = 20; 7+20 = 27, then 2+7 = 9, The Hermit. Both cards are yours; a site that prints only one is why the same birthday can return a different card elsewhere."
         },
         {
           "title": "Number, name and keywords",
-          "body": "Each card comes back with its arcana number, its Rider Waite Smith name, three keywords and a short reading, plus the exact addition steps so you can check the arithmetic yourself."
+          "body": "Each card comes back with its arcana number, its Rider Waite Smith name, three keywords and a short reading, and the exact sums are printed beneath so you can check the arithmetic by hand. The highest arcana, 22, is read as The Fool."
         },
         {
           "title": "Why the pair can differ",
@@ -42,15 +42,15 @@
       "steps": [
         {
           "title": "Enter your birth date",
-          "body": "Day, month and year. No name, no birth time, no email address."
+          "body": "Day, month and year, as three number fields. They arrive prefilled with 31 December 1991 so the worked example runs as it stands, and an impossible date such as February 30 is caught with a message beside the field, not a blank result."
         },
         {
-          "title": "The browser does the math",
-          "body": "The digits are summed and reduced to arcana numbers from 1 to 22 by a fixed rule, the same birth date numerology printed in the steps beside your result."
+          "title": "Press Show my cards",
+          "body": "The button stays inert until all three fields hold a valid date, then the browser does the math at once: no upload, no waiting, and the same birth date numerology is printed in the steps beside your result."
         },
         {
           "title": "Read your pair and go deeper",
-          "body": "Your birth cards appear on the first screen; from there, the same date opens the full destiny matrix, the karmic tail or a couple compatibility chart."
+          "body": "Your birth cards appear below the button; from there, the same date opens the full destiny matrix, the karmic tail or a couple compatibility chart."
         }
       ]
     },
