@@ -1,0 +1,42 @@
+{
+  "title": "Terms of Use",
+  "description": "The terms of using Arcana Calculator: personal use, no warranties, no predictions, and the site's independence from the brands it names.",
+  "h1": "Terms of Use",
+  "heroText": "Plain terms for a free self-reflection tool.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site for your own personal, lawful purposes. Do not scrape it at scale, resell it, or present its results as your own professional service."
+    },
+    {
+      "id": "warranty-boundary",
+      "title": "What the results are",
+      "body": "The site provides the calculator as-is, with no warranty. A birth card is a symbolic framework for self-reflection, not a statement of fact about you and not a prediction of events. Decisions you make remain yours."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the extent the law allows, the site's owner is not liable for any loss arising from use of the site or reliance on a reading."
+    },
+    {
+      "id": "termination",
+      "title": "Changes and availability",
+      "body": "The site is offered free and may change or close at any time. If a page disappears, the other pages' terms still describe what was provided."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Arcana Calculator is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to arcanacalculator.com, any tarot deck publisher, or any brand named on these pages; those names are used descriptively only."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "publisher": {
+      "@id": "https://site.example/#organization"
+    }
+  }
+}

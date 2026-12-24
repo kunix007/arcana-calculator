@@ -1,0 +1,501 @@
+{
+  "title": "Arcana Calculator — Free Tarot Birth Card Calculator",
+  "description": "Enter your birth date and instantly see your tarot birth card, with two calculation methods side by side, readable meanings and verifiable steps. Free, no sign-up.",
+  "brandName": "Arcana Calculator",
+  "domain": "arcana-calculator.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Arcana Calculator – Free Tarot Birth Card Calculator",
+    "description": "Free arcana calculator: enter a birth date and get your two tarot birth cards with numbers, keywords and a plain reading. Both methods shown, runs in your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Calculator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "2fa07559ddecffafa2618c320b8ffacae677759379393a358f4e6ce3a5e96222",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:d96e11693b79e8c7fba65fbf8ef4a390a6cc0e9f9f3cd04f28d2c522ab6942c4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Arcana Calculator",
+    "description": "Write to Arcana Calculator through the message form: report a wrong result, suggest a feature, or ask a privacy question.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "96a444e25c379cd25f45ad8829b23097295aa0c161b59d5dde6c42534cf95f94",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:7f52bc7e159a73a90f7db53389688ae0cb1097ba573302d18b5ae4240f45b416",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy",
+    "description": "How Arcana Calculator handles your data: calculations stay in your browser, contact messages are kept only to reply, no accounts and no tracking cookies.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:fb974672d10dd071c429b02bb5b6536fb21f50f2d5eda77c93bd43a4b07324f5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use",
+    "description": "The terms of using Arcana Calculator: personal use, no warranties, no predictions, and the site's independence from the brands it names.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:ec86cf8c33609dabfd5955ed2f8db7acc25ebc59505f425d608d609a9a7f35cb",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Notice",
+    "description": "Arcana Calculator uses no advertising or tracking cookies — only what the pages need to work, and how to clear them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:76bb9e3ff3eaca4d5bf370ee5af7288f70ec9a44496642bcca85d39caedc8699",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-24"
+  }
+],
+  "nav": [
+  {
+    "label": "Calculator",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#0e2430",
+  "surface": "#f4f7f4",
+  "text": "#14242c",
+  "accent": "#1f6f5b",
+  "font": "Source Sans 3, Segoe UI, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "one calculation sheet under a single title line",
+  "navigationModel": "mark and name left, Calculator and Contact grouped, legal pa",
+  "heroComposition": "title then tool, nothing between them",
+  "radiusFamily": "8px controls, 12px sheet",
+  "buttonGeometry": "flat 48px rectangles",
+  "surfaceTreatment": "pale sheet on night field, depth by lightness only",
+  "backgroundTexture": "none",
+  "dataDisplay": "two proof columns, number then name then digit path",
+  "iconLanguage": "no icon set; the digit path is the mark",
+  "sectionSequence": [
+    "tool",
+    "how-it-works",
+    "methods-compared",
+    "faq",
+    "start"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.25,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#0e2430",
+    "surface": "#f4f7f4",
+    "text": "#14242c",
+    "accent": "#1f6f5b",
+    "secondary": "#c4a35a",
+    "gradient": {
+      "angle": 180,
+      "from": "#102d35",
+      "to": "#133b3d"
+    },
+    "font": "Source Sans 3, Segoe UI, sans-serif",
+    "headingFont": "Fraunces, Georgia, serif"
+  },
+  "variantDefaults": {
+    "tool": "one pale sheet, date and one button, result only after a dat",
+    "hero": "one compact title line, nothing above the tool"
+  },
+  "aestheticDirection": "midnight proof bench",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.3
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Two cards, one date, the sums shown.",
+    "lede": "Enter a birth date and read both methods with the digit path beside each card."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "source": "opening",
+        "label": "Arcana Calculator",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "source": "how-it-works",
+        "capability": "birth-card-pair"
+      },
+      {
+        "type": "steps",
+        "source": "how-it-works"
+      },
+      {
+        "type": "prose",
+        "source": "methods-compared"
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "start",
+        "label": "Calculate my birth cards"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "source": "what-we-cannot-help"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "opening",
+          "label": "Arcana Calculator",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "source": "how-it-works",
+          "capability": "birth-card-pair"
+        },
+        {
+          "type": "steps",
+          "source": "how-it-works"
+        },
+        {
+          "type": "prose",
+          "source": "methods-compared"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "start",
+          "label": "Calculate my birth cards"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "birth-card-pair",
+    "title": "Birth card pair",
+    "jtbd": "From a birth date, compute the birth-card pair with algorithm A (all digits to 1-22) and algorithm B (month+day and year reduced separately); show both cards' number, name, keywords, interpretation and steps, plus why they can differ.",
+    "inputs": [
+      {
+        "id": "birthdate",
+        "kind": "text",
+        "label": "Birth date",
+        "placeholder": "YYYY-MM-DD",
+        "required": true
+      },
+      {
+        "id": "name",
+        "kind": "text",
+        "label": "Name"
+      },
+      {
+        "id": "place",
+        "kind": "text",
+        "label": "Place of birth"
+      }
+    ],
+    "output": {
+      "label": "Both birth cards",
+      "description": "Method A and Method B side by side, each with number, name, keywords, a short reading and the digit path, plus one line on why they can differ."
+    },
+    "acceptance": [
+      {
+        "id": "hierophant-match",
+        "given": {
+          "birthdate": "1990-07-15"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Method A"
+          },
+          {
+            "kind": "contains",
+            "value": "5"
+          },
+          {
+            "kind": "contains",
+            "value": "The Hierophant"
+          },
+          {
+            "kind": "contains",
+            "value": "1+9+9+0+0+7+1+5=32"
+          }
+        ]
+      },
+      {
+        "id": "methods-differ",
+        "given": {
+          "birthdate": "1991-12-31"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "8"
+          },
+          {
+            "kind": "contains",
+            "value": "Strength"
+          },
+          {
+            "kind": "contains",
+            "value": "9"
+          },
+          {
+            "kind": "contains",
+            "value": "The Hermit"
+          },
+          {
+            "kind": "contains",
+            "value": "12+31=43, 4+3=7; 1+9+9+1=20; 7+20=27, 2+7=9"
+          }
+        ]
+      },
+      {
+        "id": "fool-twenty-two",
+        "given": {
+          "birthdate": "1999-12-31"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "The Fool"
+          },
+          {
+            "kind": "contains",
+            "value": "22"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The date is reduced in the browser and is not sent or stored."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["From a birth date, compute the birth-card pair with algorithm A (all digits to 1-22) and algorithm B (month+day and year reduced separately); show both cards' number, name, keywords, interpretation and steps, plus why they can differ."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "4a1c02715d30921492bd37e1c2b9ca8af209759ccfd005d4eb819244aa866294",
+  "assetPlan": [],
+  "recipeCss": ":root{--background:#0e2430;--surface:#f4f7f4;--text:#14242c;--accent:#1f6f5b;--secondary:#c4a35a;--on-accent:#f4f7f4;}html,body{background:var(--background);color:#e7eef0;font-family:var(--font);}h1,h2{font-family:Fraunces,Georgia,serif;font-weight:560;}.ss-tool{background:var(--surface);color:var(--text);border-radius:12px;padding:28px;}.ss-primary{background:var(--accent);color:var(--on-accent);min-height:48px;border-radius:8px;border:0;}.ss-primary:hover{background:#185a4a;}.ss-primary:active{background:#12483c;transform:translateY(2px);}.ss-primary:focus-visible{outline:2px solid #c4a35a;outline-offset:3px;}.ss-primary[aria-disabled=true]{opacity:.55;cursor:not-allowed;}.ss-primary:disabled{opacity:.55;cursor:not-allowed;}input,select{min-height:48px;border:2px solid #5c7380;border-radius:8px;background:#fff;color:var(--text);}input:hover,select:hover{border-color:#1f6f5b;}input:focus-visible,select:focus-visible{border-color:#1f6f5b;outline:2px solid #c4a35a;outline-offset:2px;}input[aria-invalid=true]{border-color:#8f2d2d;}.field-error{color:#8f2d2d;}a:focus-visible{outline:2px solid #c4a35a;outline-offset:3px;}@media (prefers-reduced-motion:reduce){*{transition:none!important;transform:none!important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "birth-card-pair"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Calculator",
+        "href": "/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Arcana Calculator is an independent site. It is not affiliated with any tarot publisher or with arcanacalculator.com. Cards are a symbolic frame, not a prediction."
+}

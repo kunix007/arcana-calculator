@@ -1,0 +1,310 @@
+{
+ "collection": "major-arcana-cards",
+ "observedAt": "2026-12-24T15:55:09.368Z",
+ "recordCount": 33,
+ "records": [
+  {
+   "name": "The Fool",
+   "fields": {
+    "arcana-number": "0",
+    "arcana-group": "Major Arcana",
+    "deck": "Rider–Waite–Smith",
+    "illustrator": "Pamela Colman Smith",
+    "upright-meaning": "A beginning in which you still have permission to change your mind",
+    "key-symbols": "A ledge in daylight, a rose, a dog in motion, a small embroidered traveling bag on a staff, light from behind the traveler, and a printed zero",
+    "waite-interpretation": "A spirit seeking experience, regarding the drop without fear",
+    "reversed-patterns": "Jumping before reading the terms, treating a trial as a verdict, borrowing someone else's risk tolerance, losing the route back",
+    "related-cards": "The Magician, The High Priestess, The Tower",
+    "birth-card-note": "When birth-date arithmetic finishes at 22, the calculator displays The Fool, numbered 0",
+    "unwritten-step": "Smith stops the moment before the traveler moves beyond the ledge; the landing is never shown"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards/major-arcana-0"
+  },
+  {
+   "name": "The Magician",
+   "fields": {
+    "arcana-number": "1",
+    "arcana-group": "Major Arcana",
+    "keywords": "Willpower, creation, resourcefulness"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The High Priestess",
+   "fields": {
+    "arcana-number": "2",
+    "arcana-group": "Major Arcana",
+    "keywords": "Intuition, mystery, inner wisdom"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Empress",
+   "fields": {
+    "arcana-number": "3",
+    "arcana-group": "Major Arcana",
+    "keywords": "Fertility, nurturing, abundance"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Emperor",
+   "fields": {
+    "arcana-number": "4",
+    "arcana-group": "Major Arcana",
+    "keywords": "Authority, stability, structure"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Hierophant",
+   "fields": {
+    "arcana-number": "5",
+    "arcana-group": "Major Arcana",
+    "keywords": "Tradition, learning, spiritual guidance"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Lovers",
+   "fields": {
+    "arcana-number": "6",
+    "arcana-group": "Major Arcana",
+    "keywords": "Choices, love, harmony, connection"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Chariot",
+   "fields": {
+    "arcana-number": "7",
+    "arcana-group": "Major Arcana",
+    "keywords": "Determination, control, victory"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Strength",
+   "fields": {
+    "arcana-number": "8",
+    "arcana-group": "Major Arcana",
+    "keywords": "Courage, patience, inner strength"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Hermit",
+   "fields": {
+    "arcana-number": "9",
+    "arcana-group": "Major Arcana",
+    "keywords": "Introspection, solitude, seeking truth"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Wheel of Fortune",
+   "fields": {
+    "arcana-number": "10",
+    "arcana-group": "Major Arcana",
+    "keywords": "Change, cycles, destiny"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Justice",
+   "fields": {
+    "arcana-number": "11",
+    "arcana-group": "Major Arcana",
+    "keywords": "Fairness, truth, accountability"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Hanged Man",
+   "fields": {
+    "arcana-number": "12",
+    "arcana-group": "Major Arcana",
+    "keywords": "Letting go, new perspective, sacrifice"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Death",
+   "fields": {
+    "arcana-number": "13",
+    "arcana-group": "Major Arcana",
+    "keywords": "Transformation, endings, rebirth"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Temperance",
+   "fields": {
+    "arcana-number": "14",
+    "arcana-group": "Major Arcana",
+    "keywords": "Balance, harmony, moderation"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Devil",
+   "fields": {
+    "arcana-number": "15",
+    "arcana-group": "Major Arcana",
+    "keywords": "Addiction, temptation, limitations"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Tower",
+   "fields": {
+    "arcana-number": "16",
+    "arcana-group": "Major Arcana",
+    "keywords": "Sudden change, upheaval, revelation"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Star",
+   "fields": {
+    "arcana-number": "17",
+    "arcana-group": "Major Arcana",
+    "keywords": "Hope, inspiration, healing"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Moon",
+   "fields": {
+    "arcana-number": "18",
+    "arcana-group": "Major Arcana",
+    "keywords": "Illusion, intuition, uncertainty"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The Sun",
+   "fields": {
+    "arcana-number": "19",
+    "arcana-group": "Major Arcana",
+    "keywords": "Success, joy, vitality"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Judgement",
+   "fields": {
+    "arcana-number": "20",
+    "arcana-group": "Major Arcana",
+    "keywords": "Reflection, awakening, renewal"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "The World",
+   "fields": {
+    "arcana-number": "21",
+    "arcana-group": "Major Arcana",
+    "keywords": "Completion, fulfillment, wholeness"
+   },
+   "sourceUrl": "https://arcanacalculator.com/arcana-cards"
+  },
+  {
+   "name": "Number of cards",
+   "fields": {
+    "major-arcana": "22",
+    "minor-arcana": "56"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Card structure",
+   "fields": {
+    "major-arcana": "Individual archetypes",
+    "minor-arcana": "Four suits: Cups, Wands, Swords, and Pentacles"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Symbolic focus",
+   "fields": {
+    "major-arcana": "Broad life themes and personal development",
+    "minor-arcana": "Emotions, actions, decisions, and practical experiences"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Examples",
+   "fields": {
+    "major-arcana": "The Fool, The Hermit, The World",
+    "minor-arcana": "Ace of Cups, Three of Swords, King of Pentacles"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Used for this Arcana Calculator’s primary result",
+   "fields": {
+    "major-arcana": "Yes",
+    "minor-arcana": "No"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Jan 1, 1990 01/01/1990",
+   "fields": {
+    "digit-sum": "Digit Sum 21",
+    "default-method": "Default Method 21 — The World",
+    "numerology-method": "Numerology Method 3 — The Empress"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Jan 2, 1990 01/02/1990",
+   "fields": {
+    "digit-sum": "Digit Sum 22",
+    "default-method": "Default Method 22/0 — The Fool",
+    "numerology-method": "Numerology Method 22/0 — The Fool"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Jan 3, 1990 01/03/1990",
+   "fields": {
+    "digit-sum": "Digit Sum 23",
+    "default-method": "Default Method 5 — The Hierophant",
+    "numerology-method": "Numerology Method 5 — The Hierophant"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Mar 15, 1990 03/15/1990",
+   "fields": {
+    "digit-sum": "Digit Sum 28",
+    "default-method": "Default Method 10 — Wheel of Fortune",
+    "numerology-method": "Numerology Method 1 — The Magician"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Jul 24, 1992 07/24/1992",
+   "fields": {
+    "digit-sum": "Digit Sum 34",
+    "default-method": "Default Method 7 — The Chariot",
+    "numerology-method": "Numerology Method 7 — The Chariot"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  },
+  {
+   "name": "Why Do Arcana Calculators Give Different Results?",
+   "fields": {
+    "calculation-method": "Major Arcana digit sum (default)",
+    "calculation-method-2": "Numerology root (optional)",
+    "reduction-process": "Reduction process 28 → 2 + 8 = 10",
+    "reduction-process-2": "Reduction process 28 → 10 → 1 + 0 = 1",
+    "arcana-result": "Arcana result 10 — Wheel of Fortune",
+    "arcana-result-2": "Arcana result 1 — The Magician"
+   },
+   "sourceUrl": "https://arcanacalculator.com/"
+  }
+ ]
+}

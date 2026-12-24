@@ -1,0 +1,41 @@
+{
+  "title": "Contact Arcana Calculator",
+  "description": "Write to Arcana Calculator through the message form: report a wrong result, suggest a feature, or ask a privacy question.",
+  "h1": "Contact",
+  "heroText": "The message form below goes straight to the site's owner, who reads every message and usually replies within a few days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these. Include the details listed, and the reply can actually fix or answer something.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the birth date you entered and the card you expected. The calculation steps on your result screen are a big help."
+        },
+        {
+          "title": "A missing feature or idea",
+          "body": "Say what you were trying to do. Suggestions shape what gets built next."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Describe what you asked the site to do and when. See what is and is not kept in the privacy policy first."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Personal readings beyond what the calculator shows, paid plans or billing (there are none — everything here is free), and medical, legal or financial advice. A card reading is a symbolic framework, not any of those."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Arcana Calculator",
+    "publisher": {
+      "@id": "https://site.example/#organization"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Arcana Calculator",
+  "short_name": "Arcana Calculator",
+  "description": "Enter your birth date and instantly see your tarot birth card, with two calculation methods side by side, readable meanings and verifiable steps. Free, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e2430",
+  "theme_color": "#0e2430",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

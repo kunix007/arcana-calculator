@@ -1,0 +1,32 @@
+{
+  "title": "Privacy Policy",
+  "description": "How Arcana Calculator handles your data: calculations stay in your browser, contact messages are kept only to reply, no accounts and no tracking cookies.",
+  "h1": "Privacy Policy",
+  "heroText": "Short version: your birth date never leaves your browser, and the site keeps no accounts.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-tool-handles",
+      "title": "What the tool handles",
+      "body": "The birth card calculation runs entirely in your browser. The birth date you enter is not uploaded, stored or shared, and it is gone when you close or reload the page."
+    },
+    {
+      "id": "messages",
+      "title": "Messages you send us",
+      "body": "If you write through the contact form, the site receives your message and the reply address you give, and keeps them only to answer you. Nothing else is collected: no accounts exist, no analytics identifiers are stored, and there are no advertising or tracking cookies."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "You can ask what is held about you or ask for a message to be deleted by writing through the contact form, and it will be done."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "publisher": {
+      "@id": "https://site.example/#organization"
+    }
+  }
+}

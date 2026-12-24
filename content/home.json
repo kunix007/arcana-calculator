@@ -1,0 +1,115 @@
+{
+  "title": "Arcana Calculator – Free Tarot Birth Card Calculator",
+  "description": "Free arcana calculator: enter a birth date and get your two tarot birth cards with numbers, keywords and a plain reading. Both methods shown, runs in your browser.",
+  "h1": "Arcana Calculator",
+  "heroText": "This free arcana calculator turns a birth date into your tarot birth cards in a second: two Major Arcana cards with their numbers, names, keywords and a plain-English reading. It runs entirely in your browser — no account, no sign-up, nothing sent to a server.",
+  "ctas": [
+    {
+      "label": "Calculate my birth cards",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Your reading happens right on this page. The tool works in your browser, so the result appears in a second and nothing about you is sent anywhere or kept.",
+      "steps": [
+        {
+          "title": "Enter your birth date",
+          "body": "Pick the day, month and year you were born. No name or location is asked for, and the form works the same on a phone as on a laptop."
+        },
+        {
+          "title": "Read your cards",
+          "body": "You get two Major Arcana cards — a birth card pair such as The Tower and The Chariot — each with its number from 1 to 22, its name, its keywords, and a short interpretation written in plain English."
+        },
+        {
+          "title": "Check the working",
+          "body": "Each card's arithmetic is laid out beside it, so you can see how your birth date became that card, and run the same reading for a friend's birthday in a few taps."
+        },
+        {
+          "title": "Compare the two methods",
+          "body": "The result screen shows both calculation methods at once, so a difference between them is explained rather than hidden."
+        }
+      ]
+    },
+    {
+      "id": "methods-compared",
+      "title": "Two methods, side by side",
+      "body": "There is more than one way to turn a birth date into a card, and this page shows both instead of picking one for you.",
+      "items": [
+        {
+          "title": "Method A: sum every digit",
+          "body": "All the digits of your birth date are added together and reduced into the range 1 to 22, which maps straight onto the 22 Major Arcana cards of a standard tarot deck."
+        },
+        {
+          "title": "Method B: reduce the parts separately",
+          "body": "The month plus day is reduced first, and the year is reduced on its own. Because the two numbers are built separately, this method often returns a different card for the same birthday."
+        },
+        {
+          "title": "Why the cards can differ",
+          "body": "The two methods are different arithmetic, not different truths. Most birth dates end up with a matching pair under both; when they split, the two results are read as two sides of one theme."
+        },
+        {
+          "title": "Other systems, other results",
+          "body": "Wider symbolic systems disagree in the same way: the Destiny Matrix tool on [arcanacalculator.com](https://arcanacalculator.com/destiny-matrix-calculator), read 24 Dec 2026, works from a name as well as a birth date, while its birth-card pages start from the same [Major Arcana deck](https://arcanacalculator.com/) of 22 cards."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Find your birth cards",
+      "body": "Scroll back to the calculator, enter your birth date, and read your cards in under a minute."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a birth card pair?",
+      "answer": "A pair of Major Arcana cards assigned to your birth date. Readers treat the two cards as two life themes rather than a fortune: one often describes a strength you lean on, the other a lesson that keeps returning. Reading them together is what separates a birth card reading from drawing a single card from the deck."
+    },
+    {
+      "question": "Does my birth date get sent anywhere?",
+      "answer": "No. The calculator works in your browser and no account exists on this site, so your birthday is never uploaded or kept. What that means in practice, and the one thing the site does receive (messages you send on purpose), is set out in the [privacy policy](/privacy/), which also covers [how cookies are handled](/cookies/)."
+    },
+    {
+      "question": "Can a birth card predict my future?",
+      "answer": "No, and the site does not claim it. The cards give you a symbolic framework for thinking about strengths and recurring themes in your life; they do not forecast events. That boundary, and what the site takes responsibility for, is written out in the [Terms of Use](/terms/)."
+    },
+    {
+      "question": "Something looks wrong with my result — what should I do?",
+      "answer": "First compare the two methods on the result screen, since a different card between them is normal and expected. If the arithmetic itself looks wrong, or an interpretation seems off, write through the [contact page](/contact/) with the birth date you entered and the result you expected, and it will be checked."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Arcana Calculator",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Any",
+        "description": "Free tarot birth card calculator: enter a birth date and get your two Major Arcana birth cards with numbers, keywords and interpretations, both calculation methods shown.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "Arcana Calculator",
+        "url": "https://site.example/",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Arcana Calculator",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}
