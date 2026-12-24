@@ -22,6 +22,7 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-24 · Verify every write_file/edit_file with run_command (cat + git status --porcelain) before trusting it: turn 10's rewrite of components/native/LegalPage.tsx never reached the runner's disk while read_file kept showing the  — why: Turn 20: git hash-object matched HEAD's old LegalPage while read_file showed the t10 rewrite; only sed on the runner proved the loss. (from run_accabb58-6c8)
 - 2026-12-24 · 首页绘制稿里方法 B 纸条写了两条互相否定的路径；1991-12-31 只保留 12+31=43，4+3=7；1+9+9+1=20；7+20=27，2+7=9。 — why: 公开归约与站点记忆要求这一条；草稿自相矛盾会被工程师照抄。 (from run_362279e9-a30-design)
 - 2026-12-24 · Kit Points items take `text`, not `body` — the page code must map content section bodies into item text, or titles render with empty bodies silently. — why: Home and contact sections rendered headings with no body text until the body→text mapping was added (confirmed in quick_check t10). (from run_6fa057ed-a6c)
 - 2026-12-24 · worker.mjs sets Cache-Control: no-store on every text/html response; only /_next/static/* gets public,max-age=31536000,immutable. — why: The assets layer answers an asset miss with no Content-Type; with nosniff, a stale cached HTML then loads scripts that no longer exist and Firefox blocks them (MIME ""). Found while fixing verify_live console errors. (from run_6fa057ed-a6c)

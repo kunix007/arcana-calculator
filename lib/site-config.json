@@ -900,7 +900,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -974,5 +973,8 @@
       ]
     }
   ],
-  "footerNote": "Arcana Calculator is an independent site. Results are for entertainment and reflection, not advice. Birth dates stay in your browser."
+  "footerNote": "Arcana Calculator is an independent site. Results are for entertainment and reflection, not advice. Birth dates stay in your browser.",
+  "analyticsTags": {
+    "ga4": "G-LTZ7T370B4"
+  }
 }

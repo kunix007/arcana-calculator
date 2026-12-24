@@ -468,6 +468,175 @@ input.ss-hint,
   max-inline-size: 52ch;
 }
 
+/* One desktop screen (P4): the worked sample sits beside the tool instead of
+   below it, so the inputs, the start button, the result and the sample share
+   one 1440x900 screen. The form keeps its column; the sample keeps the second;
+   result cards and notes step down the type scale so the whole run loop
+   (input → start → result → sample) stays inside one viewport. */
+@media (min-width: 1100px) {
+  .ss-tool:has(> .ss-sample),
+  .ss-hero-tool .ss-tool:has(> .ss-sample) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+    column-gap: 24px;
+    align-items: start;
+    padding-block: 16px;
+  }
+  .ss-tool:has(> .ss-sample) > form {
+    grid-column: 1;
+    min-inline-size: 0;
+  }
+  .ss-tool:has(> .ss-sample) > .ss-sample {
+    grid-column: 2;
+    grid-row: 1;
+    margin-top: 0;
+    gap: 4px;
+  }
+  /* The sample's two proof cards stack in the narrow column. */
+  .ss-proof-grid-sample {
+    grid-template-columns: 1fr;
+  }
+  /* The date wells keep one row of three in the narrower form column. */
+  .ss-tool .ss-wells > .ss-field {
+    grid-column: auto;
+  }
+  /* Result cards and notes: the scale that keeps the loop one screen tall. */
+  .ss-tool .ss-proof {
+    padding: 12px 14px;
+    gap: 5px;
+  }
+  .ss-tool .ss-proof-number {
+    font-size: 1.9rem;
+  }
+  .ss-tool .ss-proof-name {
+    font-size: 1.25rem;
+  }
+  .ss-tool .ss-proof-keywords,
+  .ss-tool .ss-proof-reading,
+  .ss-tool .ss-proof-desc,
+  .ss-tool .ss-proof-path-steps {
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+  .ss-tool .ss-date-echo,
+  .ss-tool .ss-why,
+  .ss-tool .ss-agree,
+  .ss-tool .ss-deck-note {
+    font-size: 0.85rem;
+    line-height: 1.35;
+    margin-top: 8px;
+  }
+  .ss-tool .ss-proofs {
+    margin-top: 2px;
+  }
+  .ss-tool .ss-sample-intro {
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+  /* Shared result headings and notes keep the same compact scale on the
+     chart and table tools, so their loops stay one screen tall too. */
+  .ss-tool .ss-result-heading {
+    font-size: 1.05rem;
+    margin: 10px 0 6px;
+  }
+  .ss-tool .ss-chart-intro,
+  .ss-tool .ss-tool-note {
+    font-size: 0.85rem;
+    line-height: 1.35;
+    margin-top: 6px;
+  }
+  .ss-tool .ss-compat-table {
+    font-size: 0.85rem;
+  }
+  .ss-tool .ss-compat-table th,
+  .ss-tool .ss-compat-table td {
+    padding: 5px 8px;
+  }
+  /* Compatibility: the two partner date groups share one row, so the result
+     begins higher and the whole run loop stays inside one 1440x900 screen. */
+  .ss-tool .ss-tool-body:has(> .ss-date-group + .ss-date-group) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: start;
+  }
+  .ss-tool .ss-tool-body:has(> .ss-date-group + .ss-date-group) > .ss-date-group + .ss-date-group {
+    margin-top: 0;
+  }
+  .ss-tool .ss-tool-body:has(> .ss-date-group + .ss-date-group) > .ss-action,
+  .ss-tool .ss-tool-body:has(> .ss-date-group + .ss-date-group) > .ss-proofs {
+    grid-column: 1 / -1;
+  }
+  /* The comparison table keeps a capped region that scrolls inside itself. */
+  .ss-tool .ss-scroll:has(> .ss-compat-table) {
+    overflow-y: auto;
+    max-block-size: 300px;
+  }
+  /* Destiny matrix: chart and line list share one row; the 34-row positions
+     table keeps a capped region that scrolls inside itself, so the whole run
+     loop (input → start → result) stays inside one 1440x900 screen. */
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) {
+    display: grid;
+    grid-template-columns: minmax(0, 250px) minmax(0, 1fr);
+    column-gap: 28px;
+    row-gap: 8px;
+    align-items: start;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > .ss-date-echo {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    margin-top: 0;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > .ss-matrix-chart {
+    grid-column: 1;
+    grid-row: 2;
+    max-inline-size: 250px;
+    margin: 0;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > .ss-chart-intro {
+    grid-column: 1;
+    grid-row: 3;
+    margin-top: 2px;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > h3:nth-of-type(1) {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > .ss-matrix-lines {
+    grid-column: 2;
+    grid-row: 3;
+    gap: 5px;
+    margin-top: 0;
+    font-size: 0.85rem;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > h3:nth-of-type(2),
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > .ss-scroll,
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > .ss-tool-note {
+    grid-column: 1 / -1;
+  }
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) > h3:nth-of-type(2) {
+    margin: 2px 0 0;
+  }
+  .ss-tool .ss-scroll:has(> .ss-matrix-table) {
+    overflow-y: auto;
+    max-block-size: 220px;
+  }
+  .ss-tool .ss-matrix-table {
+    font-size: 0.82rem;
+  }
+  .ss-tool .ss-matrix-table th,
+  .ss-tool .ss-matrix-table td {
+    padding: 4px 8px;
+  }
+  /* The result region itself keeps one screen's height, so the loop's last
+     pixel stays on the 1440x900 viewport; the deep positions table scrolls
+     inside the result the visitor is already looking at. */
+  .ss-tool .ss-proofs:has(> .ss-matrix-chart) {
+    max-block-size: 528px;
+    overflow-y: auto;
+  }
+}
+
 /* ---- Sections on the dark page ----------------------------------------- */
 
 .ss-section h2,
