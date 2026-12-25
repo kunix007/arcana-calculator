@@ -12,53 +12,109 @@
   ],
   "sections": [
     {
-      "id": "what-is",
-      "title": "What the karmic tail means",
-      "body": "In a destiny matrix chart, the karmic tail is the row of three numbers the calculator lists at the base of the chart: the two ray positions leading to the base corner, and the base corner itself. Practitioners read it as patterns carried into adult life, most often around money, habit and close relationships.",
+      "id": "where-in-chart",
+      "title": "Where the karmic tail sits in the destiny matrix chart",
+      "body": "The karmic tail destiny matrix position is the short ray at the bottom of the chart: it starts at the base corner, passes through the near position that corner forms with the centre, and ends at the far position between the two. The karmic tail calculator names all three numbers, so you always know which is the near one, which is the far one and which is the corner itself. The table below lays out the whole chart for 14 July 1995.",
+      "table": {
+        "caption": "The chart of 14 July 1995 and where the karmic tail sits",
+        "columns": ["Position", "Built from", "14 July 1995", "Arcana"],
+        "rows": [
+          { "cells": ["A — base line, left", "the day", "14", "Temperance"] },
+          { "cells": ["B — top", "the month", "7", "The Chariot"] },
+          { "cells": ["C — base line, right", "the year's digits: 1+9+9+5=24, 2+4=6", "6", "The Lovers"] },
+          { "cells": ["D — bottom corner", "A+B+C = 14+7+6 = 27, 2+7 = 9", "9", "The Hermit"] },
+          { "cells": ["E — centre", "A+B+C+D = 36, 3+6 = 9", "9", "The Hermit"] },
+          { "cells": ["Karmic tail", "D+E, then D+near; it ends at D", "18-9-9", "Moon, Hermit, Hermit"] }
+        ]
+      }
+    },
+    {
+      "id": "three-numbers",
+      "title": "What each of the three karmic tail numbers means",
+      "body": "Each of the three karmic tail numbers carries its own part of the karmic tail meaning: a pattern carried into adult life, read through the [22 cards of the tarot's major arcana](https://en.wikipedia.org/wiki/Major_Arcana) the whole matrix uses. It is a mirror for reflection, not a prediction — your choices matter more than any chart.",
       "items": [
         {
-          "title": "Where it sits",
-          "body": "The tail runs along the ray that points at the chart's base corner — the reduced sum of your day, month and year values — ending at the bottom of the chart, opposite the month corner at the top."
+          "title": "The near number — how the pattern shows up",
+          "body": "The first position is the base corner plus the centre (here 9+9 = 18, The Moon). It describes how the pattern enters everyday life: moods, spending, reflexes under pressure."
         },
         {
-          "title": "What it is read for",
-          "body": "Repeating situations people feel stuck in: spending, conflict habits, the way they react under pressure."
+          "title": "The far number — where it drifts",
+          "body": "The second position adds the corner again (9+18 = 27, 2+7 = 9, The Hermit). It is the direction the pattern drifts toward when it repeats unchecked."
         },
         {
-          "title": "What it is not",
-          "body": "It is a reflective numerology reading, not a prediction. Your choices matter more than any chart."
+          "title": "The base number — the root habit",
+          "body": "The third number is the base corner itself (9, The Hermit): the habit underneath the other two, and the one they keep returning to."
         }
       ]
     },
     {
-      "id": "method",
-      "title": "How the three numbers are calculated",
-      "body": "The calculator works the tail out the same way a full matrix of destiny chart is built, from the day, month and year of birth reduced to arcana numbers between 1 and 22.",
-      "steps": [
-        {
-          "title": "Reduce day, month and year",
-          "body": "Each part of the birth date is reduced to a number from 1 to 22. A value already in that range stays as it is, so 15 stays 15; 24 becomes 2+4 = 6; 1994 becomes 1+9+9+4 = 23, and 23 becomes 2+3 = 5."
-        },
-        {
-          "title": "Add adjacent values",
-          "body": "The base corner is the reduced sum of the three corner values. The two positions leading to it are the reduced sums of that corner with the centre, and of the corner with the first tail number — every sum reduced the same way."
-        },
-        {
-          "title": "Read each position",
-          "body": "Each of the three numbers is shown with the arithmetic that made it, its major arcana name and a one-line meaning, so you can compare all three at a glance and check the sums yourself."
-        }
-      ]
+      "id": "worked-example",
+      "title": "Worked by hand: 14 July 1995",
+      "body": "Everything this karmic tail calculator shows can be checked with pencil and paper. Take 14 July 1995: reduce the three date parts, add them into the base corner, add the base corner into the centre, then build the tail outward from the corner. The sums below are the exact arithmetic the calculator prints beside each result, so the karmic tail comes out 18-9-9 either way you compute it.",
+      "table": {
+        "caption": "Hand calculation for 14 July 1995 — the tail is 18-9-9",
+        "columns": ["Step", "Arithmetic", "Number"],
+        "rows": [
+          { "cells": ["Day corner A", "14 — already between 1 and 22, it stays", "14"] },
+          { "cells": ["Month corner B", "7 — stays", "7"] },
+          { "cells": ["Year corner C", "1+9+9+5 = 24, 2+4 = 6", "6"] },
+          { "cells": ["Base corner D", "14+7+6 = 27, 2+7 = 9", "9"] },
+          { "cells": ["Centre E", "14+7+6+9 = 36, 3+6 = 9", "9"] },
+          { "cells": ["Tail, near", "D+E = 9+9 = 18", "18"] },
+          { "cells": ["Tail, far", "D+near = 9+18 = 27, 2+7 = 9", "9"] },
+          { "cells": ["Tail, base", "the corner D itself", "9"] }
+        ]
+      }
+    },
+    {
+      "id": "talent-love-lines",
+      "title": "The karmic tail with the talent line and love line",
+      "body": "The tail is one of four three-number lines the full chart reads, and the lines borrow from each other because they are all built from the same corners and centre. In this chart The Moon (18) is both the head of the karmic tail and the head of the love line, which is why readers connect the two for this date: the same felt pattern shows up in closeness and in the carried habit behind it.",
+      "table": {
+        "caption": "The four three-number lines of 14 July 1995",
+        "columns": ["Line", "Numbers", "Arcana", "Read for"],
+        "rows": [
+          { "cells": ["Talent line", "7-5-16", "Chariot, Hierophant, Tower", "abilities and the effort they need"] },
+          { "cells": ["Love line", "18-6-6", "Moon, Lovers, Lovers", "how closeness is felt and kept"] },
+          { "cells": ["Money line", "6-21-15", "Lovers, World, Devil", "income habits and material ties"] },
+          { "cells": ["Karmic tail", "18-9-9", "Moon, Hermit, Hermit", "the carried pattern behind them all"] }
+        ]
+      }
+    },
+    {
+      "id": "site-differences",
+      "title": "Why karmic tail numbers differ between sites",
+      "body": "Ask two sites for the same birthday and the karmic tail numbers can disagree — not because one is broken, but because the tradition descends from [numerology](https://en.wikipedia.org/wiki/Numerology) through several schools that reduce sums differently. What matters is that a site states its method and sticks to it: this karmic tail calculator prints every sum it computed beside each number, so the arithmetic is checkable rather than claimed.",
+      "table": {
+        "caption": "Where destiny matrix sites diverge",
+        "columns": ["Choice", "Common variants", "Effect on the tail"],
+        "rows": [
+          { "cells": ["Reducing above 22", "keep 1-22 (used here); fold 22 to 0; cut everything to one digit", "a corner like 18 becomes The Moon on one site and 9 on another"] },
+          { "cells": ["Which sums build the tail", "corner+centre (used here); day+month; the year alone", "the first tail number differs for the same date"] },
+          { "cells": ["How many numbers", "three positions (used here); a single reduced code; two numbers", "a 9-12-3 tail on one site may be one digit on another"] },
+          { "cells": ["The year", "digit-sum then reduce (used here); the raw four-digit sum", "corner C shifts, and every line built after it"] }
+        ]
+      }
     },
     {
       "id": "faq",
-      "title": "Karmic tail questions",
-      "body": "Short answers to what readers ask after their first result. Anything the calculation itself explains is covered in the method above."
+      "title": "Karmic tail FAQ",
+      "body": "Short answers to what readers ask after their first result. Anything the calculation itself explains is covered in the sections above."
+    },
+    {
+      "id": "closing",
+      "title": "Find your karmic tail numbers",
+      "body": "Enter any birth date in the karmic tail calculator at the top of the page and each of the three numbers arrives with its arcana name, its meaning and the arithmetic that produced it."
     }
   ],
   "faq": [
     {
       "question": "Is the karmic tail the same on every destiny matrix site?",
       "answer": "The three-position structure is standard, but some sites reduce numbers above 22 differently or start from different sums, so two sites can disagree. Arcana Calculator shows every number it computed so you can check the arithmetic yourself."
+    },
+    {
+      "question": "Where can I read the karmic tail meaning in plain words?",
+      "answer": "Each result names the arcana and gives a one-line karmic tail meaning for the position it sits in, and the section above lists what each of the three numbers reads for."
     },
     {
       "question": "Do I need the full chart to read my karmic tail?",
@@ -100,6 +156,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The three-position structure is standard, but some sites reduce numbers above 22 differently or start from different sums, so two sites can disagree."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I read the karmic tail meaning in plain words?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each result names the arcana and gives a one-line karmic tail meaning for the position it sits in."
             }
           },
           {

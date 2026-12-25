@@ -13,8 +13,8 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How the comparison works",
-      "body": "Each birth date is reduced into its own matrix of destiny chart the same way the single calculator does it. Enter both dates and the comparison lays the two charts out as one shared chart: the partners' positions side by side and the pair's lines computed from the two charts together.",
+      "title": "How the pair chart is computed: two charts compared",
+      "body": "A destiny matrix compatibility calculator works on two birth dates, not one. Each date is reduced into its own matrix of destiny chart the same way the single calculator does it — every position an arcana from the [22 major arcana](https://en.wikipedia.org/wiki/Major_Arcana) — and the comparison then lays the two charts out as one shared chart: each partner's positions side by side, and the pair's own lines computed from the two charts together.",
       "steps": [
         {
           "title": "Two charts, one screen",
@@ -35,12 +35,82 @@
       ]
     },
     {
+      "id": "worked-example",
+      "title": "A real worked example: the full result for two birthdays",
+      "body": "The pair below is the same one the calculator on this page offers as its editable sample: 22 December 1964 and 5 April 1983. Each partner's corners reduce from their own date, and the together column adds the two charts position by position before reducing the sum. Every figure is the engine's own output — type the two dates in and the same numbers come back.",
+      "table": {
+        "caption": "Two full charts and the pair's shared lines — 22 Dec 1964 + 5 Apr 1983",
+        "columns": ["Position", "22 Dec 1964", "5 Apr 1983", "Together"],
+        "rows": [
+          { "cells": ["A — base line, left", "22 · The Fool", "5 · The Hierophant", "9 · The Hermit"] },
+          { "cells": ["B — top", "12 · The Hanged Man", "4 · The Emperor", "16 · The Tower"] },
+          { "cells": ["C — base line, right", "20 · Judgement", "21 · The World", "5 · The Hierophant"] },
+          { "cells": ["D — bottom corner", "9 · The Hermit", "3 · The Empress", "12 · The Hanged Man"] },
+          { "cells": ["E — centre", "9 · The Hermit", "6 · The Lovers", "15 · The Devil"] },
+          { "cells": ["Karmic tail", "18-9-9", "9-12-3", "9-21-12"] },
+          { "cells": ["Love line", "18-11-11", "9-9-18", "9-20-11"] },
+          { "cells": ["Money line", "11-22-11", "18-9-9", "11-4-20"] }
+        ]
+      }
+    },
+    {
+      "id": "worth-comparing",
+      "title": "Which positions are worth comparing",
+      "body": "A matrix of destiny compatibility reading does not need every position; four comparisons carry most of the meaning. Work through them in this order and stop when one is enough for the conversation you are having.",
+      "items": [
+        {
+          "title": "The centres (E)",
+          "body": "Each partner's centre sums their whole chart. Matching centres mean both people want the same kind of life even when their styles differ — in the example, The Hermit (9) meets The Lovers (6): the same closeness sought from opposite temperaments."
+        },
+        {
+          "title": "The base corners (D)",
+          "body": "The bottom corners describe each person's settled habit. Different base numbers usually explain most of the day-to-day friction, so read them before anything finer."
+        },
+        {
+          "title": "The love lines",
+          "body": "Set the two partners' love lines beside the pair's own (18-11-11 and 9-9-18 becoming 9-20-11 in the example). The pair's love line is the number most compatibility readings quote."
+        },
+        {
+          "title": "The money lines and the karmic tail",
+          "body": "For flatmates, business partners or couples merging finances, the pair's money line (11-4-20 here) and the shared karmic tail code 9-21-12 describe how the two of you handle obligations together."
+        }
+      ]
+    },
+    {
+      "id": "reading-alignment",
+      "title": "How to read a high or low alignment",
+      "body": "Numbers that match are not simply good, and numbers that differ are not simply bad — destiny matrix compatibility describes style, not score, because the tradition it comes from is [numerology](https://en.wikipedia.org/wiki/Numerology), not statistics. Read the pattern this way:",
+      "items": [
+        {
+          "title": "Many matching numbers",
+          "body": "Repeated arcana describe a strength the pair leans on — and the trap both share, since a habit two people repeat fails the same way for both."
+        },
+        {
+          "title": "Few matching numbers",
+          "body": "Different numbers mean two different toolkits, which usually reads as complementary: one partner's Hermit pause can balance the other's Tower-speed start."
+        },
+        {
+          "title": "One glaring clash",
+          "body": "When a single position differs sharply — the Devil (15) meeting The Lovers (6) in the two centres of the example — that theme is what the pair argues about first. Name it; don't score it."
+        }
+      ]
+    },
+    {
       "id": "faq",
-      "title": "Compatibility questions",
+      "title": "Compatibility FAQ",
       "body": "Short answers to what couples and friends ask after seeing the two charts side by side. The comparison steps above cover how the numbers are built."
+    },
+    {
+      "id": "closing",
+      "title": "Compare two birthdays now",
+      "body": "Scroll back to the destiny matrix compatibility calculator, enter both birth dates, and the pair's corners and shared lines come back with every number named and explained."
     }
   ],
   "faq": [
+    {
+      "question": "What does the destiny matrix compatibility calculator do with our dates?",
+      "answer": "It keeps both dates in your browser, reduces each into its own chart, adds the two charts position by position, and reads the pair's shared lines — the calculation never leaves the page."
+    },
     {
       "question": "Do both people need their full charts for this?",
       "answer": "No. Only two birth dates are needed. Each partner's chart is computed on the spot, and you can still open either person's [full destiny matrix chart](/destiny-matrix-calculator/) afterwards if you want every position."
@@ -83,6 +153,14 @@
       {
         "@type": "FAQPage",
         "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does the destiny matrix compatibility calculator do with our dates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It keeps both dates in your browser, reduces each into its own chart, adds the two charts position by position, and reads the pair's shared lines."
+            }
+          },
           {
             "@type": "Question",
             "name": "Do both people need their full charts for this?",
