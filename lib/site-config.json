@@ -974,7 +974,9 @@
     }
   ],
   "footerNote": "Arcana Calculator is an independent site. Results are for entertainment and reflection, not advice. Birth dates stay in your browser.",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-LTZ7T370B4"
-  }
+  },
+  "googleSiteVerification": "NP1_vJ2RnB1EUxMzxu7sg2ynEGaJBvg-jHcO17IKlyo"
 }
