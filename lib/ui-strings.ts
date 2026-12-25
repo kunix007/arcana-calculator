@@ -183,9 +183,9 @@ const en: UiStrings = {
   deckNote: "This calculator numbers the deck 1 to 22; when the arithmetic finishes at 22 it shows The Fool, numbered 0 in most decks.",
   sampleTag: "Worked example",
   sampleTitle: "Born 31 December 1991",
-  sampleIntro: "A real calculation from this page's engine: Method A lands on Strength, Method B on The Hermit — the two split on this date.",
+  sampleIntro: "A real calculation from this page's engine: Method A lands on Strength, Method B on The Hermit.",
   trySample: "Run this example",
-  sampleCredit: "Worked example computed on this page by Arcana Calculator's own engine; no outside material is loaded for it.",
+  sampleCredit: "Worked example computed on this page by Arcana Calculator's own engine.",
 
   matrixAria: "Destiny matrix calculator",
   matrixReady: "Build my chart",

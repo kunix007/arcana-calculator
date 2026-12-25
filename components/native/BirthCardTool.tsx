@@ -25,11 +25,14 @@ function MethodCard({
   desc,
   card,
   strings,
+  compact = false,
 }: {
   tag: string;
   desc: string;
   card: BirthCard;
   strings: UiStrings;
+  /** The worked example's cards: name and checkable path only, no keywords or reading. */
+  compact?: boolean;
 }) {
   return (
     <div className="ss-proof">
@@ -38,8 +41,8 @@ function MethodCard({
         <span className="ss-proof-number">{card.number}</span>
         <strong className="ss-proof-name">{card.name}</strong>
       </p>
-      {card.keywords ? <p className="ss-proof-keywords">{card.keywords}</p> : null}
-      {card.reading ? <p className="ss-proof-reading">{card.reading}</p> : null}
+      {!compact && card.keywords ? <p className="ss-proof-keywords">{card.keywords}</p> : null}
+      {!compact && card.reading ? <p className="ss-proof-reading">{card.reading}</p> : null}
       {desc ? <p className="ss-proof-desc">{desc}</p> : null}
       <p className="ss-proof-path">
         <span className="ss-proof-path-label">{strings.pathLabel}</span>{" "}
@@ -133,6 +136,7 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
   ];
 
   return (
+    <>
     <section
       id="tool"
       className="ss-tool"
@@ -238,14 +242,15 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
           ) : null}
         </div>
       </form>
+    </section>
       {SAMPLE_PAIR ? (
         <aside className="ss-sample" data-shipsite-sample>
           <p className="ss-sample-tag">{strings.sampleTag}</p>
           <h3 className="ss-sample-title">{strings.sampleTitle}</h3>
           <p className="ss-sample-intro">{strings.sampleIntro}</p>
           <div className="ss-proof-grid ss-proof-grid-sample">
-            <MethodCard tag={strings.methodATag} desc="" card={SAMPLE_PAIR.a} strings={strings} />
-            <MethodCard tag={strings.methodBTag} desc="" card={SAMPLE_PAIR.b} strings={strings} />
+            <MethodCard tag={strings.methodATag} desc="" card={SAMPLE_PAIR.a} strings={strings} compact />
+            <MethodCard tag={strings.methodBTag} desc="" card={SAMPLE_PAIR.b} strings={strings} compact />
           </div>
           <button
             type="button"
@@ -264,6 +269,6 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
           <p className="ss-sample-credit" data-shipsite-example-credit>{strings.sampleCredit}</p>
         </aside>
       ) : null}
-    </section>
+    </>
   );
 }

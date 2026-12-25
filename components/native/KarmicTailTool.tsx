@@ -105,6 +105,7 @@ export function KarmicTailTool({ strings }: { strings: UiStrings }) {
 
   return (
     <section
+      id="tool"
       className="ss-tool"
       data-capability="karmic-tail"
       data-operation="karmic.tail"

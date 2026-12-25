@@ -5,14 +5,9 @@
   "heroText": "Enter a birth date and the calculator reads out your karmic tail: three numbers at the base of your matrix of destiny chart, each shown with its arcana name and a one-line meaning. It runs in your browser and no sign-up is needed.",
   "ctas": [
     {
-      "label": "Calculate my karmic tail",
-      "href": "/karmic-tail-calculator/",
+      "label": "Find my karmic tail",
+      "href": "#tool",
       "primary": true
-    },
-    {
-      "label": "See the full chart",
-      "href": "/destiny-matrix-calculator/",
-      "primary": false
     }
   ],
   "sections": [

@@ -5,8 +5,8 @@
   "heroText": "Type a birth date and Arcana Calculator gives you your tarot birth card pair instantly, then takes you one click deeper into the full destiny matrix. It is completely free, runs entirely in your browser, and your birthday never leaves your device. [Calculate the full chart](/destiny-matrix-calculator/)",
   "ctas": [
     {
-      "label": "Get my full destiny matrix chart",
-      "href": "/destiny-matrix-calculator/",
+      "label": "Show my cards",
+      "href": "#tool",
       "primary": true
     },
     {

@@ -5,14 +5,9 @@
   "heroText": "Enter a birth date and this destiny matrix calculator fills all 22 positions of your chart: the personality line, love line, money line, the four corner arcana and the karmic tail. Each position shows its number, its card name and a one-line meaning. Everything is computed in your browser and nothing is uploaded.",
   "ctas": [
     {
-      "label": "Calculate my karmic tail",
-      "href": "/karmic-tail-calculator/",
+      "label": "Build my chart",
+      "href": "#tool",
       "primary": true
-    },
-    {
-      "label": "Compare two charts",
-      "href": "/destiny-matrix-compatibility/",
-      "primary": false
     }
   ],
   "sections": [

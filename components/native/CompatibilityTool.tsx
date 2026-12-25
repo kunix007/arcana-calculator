@@ -208,7 +208,9 @@ export function CompatibilityTool({ strings }: { strings: UiStrings }) {
   const sampleOk = SAMPLE_A_MATRIX && SAMPLE_B_MATRIX && SAMPLE_COUPLE;
 
   return (
+    <>
     <section
+      id="tool"
       className="ss-tool"
       data-capability="compatibility"
       data-operation="couple.chart"
@@ -269,14 +271,14 @@ export function CompatibilityTool({ strings }: { strings: UiStrings }) {
           ) : null}
         </div>
       </form>
+    </section>
       {sampleOk ? (
         <aside className="ss-sample" data-shipsite-sample>
           <p className="ss-sample-tag">{strings.sampleTag}</p>
           <h3 className="ss-sample-title">22 December 1964 + 5 April 1983</h3>
           <p className="ss-sample-intro">
             A real calculation from this page's engine: the shared karmic tail is
-            {" "}{SAMPLE_COUPLE.tailCode}, with the shared love line
-            {" "}{SAMPLE_COUPLE.loveLine.join("-")} and money line {SAMPLE_COUPLE.moneyLine.join("-")}.
+            {" "}{SAMPLE_COUPLE.tailCode}.
           </p>
           <button
             type="button"
@@ -298,7 +300,7 @@ export function CompatibilityTool({ strings }: { strings: UiStrings }) {
           </p>
         </aside>
       ) : null}
-    </section>
+    </>
   );
 }
 

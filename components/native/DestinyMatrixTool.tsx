@@ -343,6 +343,7 @@ export function DestinyMatrixTool({ strings }: { strings: UiStrings }) {
 
   return (
     <section
+      id="tool"
       className="ss-tool"
       data-capability="destiny-matrix"
       data-operation="matrix.chart"

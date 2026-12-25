@@ -452,50 +452,36 @@ input.ss-hint,
   gap: 6px;
   justify-items: start;
 }
+/* The sample sits on the page's dark ground (below the tool card), so it
+   carries the page's own light ink; the theme's dark-ground tokens, not the
+   card's dark ink. */
 .ss-sample-title {
   margin: 0;
-  color: #14242c;
+  color: var(--ink-light);
   font-weight: 600;
 }
 .ss-sample-intro {
   margin: 0;
-  color: #46565f;
+  color: var(--text-muted);
 }
 .ss-sample-credit {
   margin: 2px 0 0;
-  color: #46565f;
+  color: var(--text-muted);
   font-size: 13px;
   max-inline-size: 52ch;
 }
+.ss-sample .ss-quiet-link {
+  color: var(--ink-light);
+}
+.ss-sample .ss-quiet-link:hover {
+  color: #ffffff;
+}
 
-/* One desktop screen (P4): the worked sample sits beside the tool instead of
-   below it, so the inputs, the start button, the result and the sample share
-   one 1440x900 screen. The form keeps its column; the sample keeps the second;
-   result cards and notes step down the type scale so the whole run loop
-   (input → start → result → sample) stays inside one viewport. */
+/* One desktop screen (P4): the worked sample sits below the tool (it is a demo,
+   not a customer step, and the first screen keeps the inputs, the start and
+   the result), while result cards and notes step down the type scale so the
+   run loop (input → start → result) stays inside one viewport. */
 @media (min-width: 1100px) {
-  .ss-tool:has(> .ss-sample),
-  .ss-hero-tool .ss-tool:has(> .ss-sample) {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
-    column-gap: 24px;
-    align-items: start;
-    padding-block: 16px;
-  }
-  .ss-tool:has(> .ss-sample) > form {
-    grid-column: 1;
-    min-inline-size: 0;
-  }
-  .ss-tool:has(> .ss-sample) > .ss-sample {
-    grid-column: 2;
-    grid-row: 1;
-    margin-top: 0;
-    gap: 4px;
-  }
-  /* The sample's two proof cards stack in the narrow column. */
-  .ss-proof-grid-sample {
-    grid-template-columns: 1fr;
-  }
   /* The date wells keep one row of three in the narrower form column. */
   .ss-tool .ss-wells > .ss-field {
     grid-column: auto;

@@ -5,14 +5,9 @@
   "heroText": "Enter two birth dates and the calculator places each partner's core positions side by side, then computes the arcana numbers of the lines the two charts share, each with its name and a one-line meaning. Free and no sign-up.",
   "ctas": [
     {
-      "label": "Check our compatibility",
-      "href": "/destiny-matrix-compatibility/",
+      "label": "Compare our dates",
+      "href": "#tool",
       "primary": true
-    },
-    {
-      "label": "Read one chart first",
-      "href": "/destiny-matrix-calculator/",
-      "primary": false
     }
   ],
   "sections": [
