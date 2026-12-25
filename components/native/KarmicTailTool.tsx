@@ -8,6 +8,7 @@ import { destinyMatrixFor, sumPath } from "@/lib/destiny-matrix";
 import type { DestinyMatrix } from "@/lib/destiny-matrix";
 import { arcana } from "@/lib/birth-cards";
 import type { UiStrings } from "@/lib/ui-strings";
+import { ResultActions } from "@/components/native/ResultActions";
 
 type Fields = { month: string; day: string; year: string };
 type Errors = Partial<Record<keyof Fields, string>>;
@@ -224,6 +225,9 @@ export function KarmicTailTool({ strings }: { strings: UiStrings }) {
                 <TailCard tag={strings.tailMidLabel} n={result.tail[1]} path={sumPath(result.points.D, result.tail[0])} strings={strings} />
                 <TailCard tag={strings.tailBaseLabel} n={result.tail[2]} path={sumPath(result.points.A, result.points.B, result.points.C)} strings={strings} />
               </div>
+              <ResultActions
+                text={`${strings.tailDatePrefix} ${dateEcho}. ${strings.tailResultIntro} ${result.tail.join("-")}`}
+              />
             </>
           ) : null}
         </div>

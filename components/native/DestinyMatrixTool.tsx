@@ -9,6 +9,7 @@ import { destinyMatrixFor, sumPath } from "@/lib/destiny-matrix";
 import type { DestinyMatrix, MatrixPoints } from "@/lib/destiny-matrix";
 import { arcana } from "@/lib/birth-cards";
 import type { UiStrings } from "@/lib/ui-strings";
+import { ResultActions } from "@/components/native/ResultActions";
 
 type Fields = { month: string; day: string; year: string };
 type Errors = Partial<Record<keyof Fields, string>>;
@@ -421,6 +422,9 @@ export function DestinyMatrixTool({ strings }: { strings: UiStrings }) {
               <p className="ss-tool-note">
                 {strings.lineTail}: {sumPath(result.points.A, result.points.B, result.points.C)} — {result.tail[0]}-{result.tail[1]}-{result.tail[2]}
               </p>
+              <ResultActions
+                text={`${strings.matrixDatePrefix} ${dateEcho}. ${strings.lineTail}: ${result.tail[0]}-${result.tail[1]}-${result.tail[2]}`}
+              />
             </>
           ) : null}
         </div>

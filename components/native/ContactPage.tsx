@@ -19,7 +19,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
       <SiteHeader config={siteConfig} />
       <main id="main" className="ss-contact">
         {hero ? (
-          <section className="ss-section ss-contact-hero" aria-labelledby="contact-title">
+          <section id={hero.id} className="ss-section ss-contact-hero" aria-labelledby="contact-title">
             <div className="ss-container ss-contact-grid">
               <div className="ss-contact-intro">
                 <h1 id="contact-title">{content.h1}</h1>

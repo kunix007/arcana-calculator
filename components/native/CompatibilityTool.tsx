@@ -9,6 +9,7 @@ import { coupleMatrixFor, destinyMatrixFor } from "@/lib/destiny-matrix";
 import type { DestinyMatrix, CoupleMatrix } from "@/lib/destiny-matrix";
 import { arcana } from "@/lib/birth-cards";
 import type { UiStrings } from "@/lib/ui-strings";
+import { ResultActions } from "@/components/native/ResultActions";
 
 type Fields = { month: string; day: string; year: string };
 type Errors = Partial<Record<string, string>>;
@@ -267,6 +268,9 @@ export function CompatibilityTool({ strings }: { strings: UiStrings }) {
               <p className="ss-tool-note">
                 {strings.lineTail}: {result.together.tailCode}
               </p>
+              <ResultActions
+                text={`${echoA} + ${echoB}. ${strings.sharedIntro} ${strings.lineTail}: ${result.together.tailCode}`}
+              />
             </>
           ) : null}
         </div>

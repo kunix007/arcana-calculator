@@ -8,6 +8,11 @@ import { BirthCardTool } from "@/components/native/BirthCardTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
 
+// The strategy commits the home page to a visible freshness marker; the date
+// is the route's lastModified in lib/site-config.json.
+const updated = "2026-12-24";
+const updatedLabel = "24 December 2026";
+
 export default function HomePage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
   const sections = content.sections ?? [];
@@ -49,6 +54,12 @@ export default function HomePage({ content }: NativeRouteProps) {
           />
         ))}
       </main>
+      {/* The SEO strategy commits the home page to a visible freshness marker. */}
+      {updated ? (
+        <p className="ss-legal-updated ss-container ss-home-updated">
+          Last updated: <time dateTime={updated}>{updatedLabel}</time>
+        </p>
+      ) : null}
       <SiteFooter config={siteConfig} />
     </>
   );

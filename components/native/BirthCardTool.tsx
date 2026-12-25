@@ -18,6 +18,7 @@ import {
   type BirthCardPair,
 } from "@/lib/birth-cards";
 import { track } from "@/lib/shipsite-events";
+import { ResultActions } from "@/components/native/ResultActions";
 import type { UiStrings } from "@/lib/ui-strings";
 
 function MethodCard({
@@ -238,6 +239,9 @@ export function BirthCardTool({ strings }: { strings: UiStrings }) {
                 {result.agree ? strings.methodsAgree : strings.methodsSplit} {SPLIT_EXAMPLE}
               </p>
               <p className="ss-deck-note">{strings.deckNote}</p>
+              <ResultActions
+                text={`${result.dateEcho}. ${strings.whyBothMethods} ${result.agree ? strings.methodsAgree : strings.methodsSplit} ${SPLIT_EXAMPLE}`}
+              />
             </>
           ) : null}
         </div>
