@@ -476,6 +476,18 @@ input.ss-hint,
 .ss-sample .ss-quiet-link:hover {
   color: #ffffff;
 }
+/* Inside the light tool card (destiny matrix, karmic tail) the sample sits on
+   the card's light surface, so it re-pairs to the card's own dark ink — the
+   same pairing the card's text uses — instead of the dark band's light ink. */
+.ss-tool .ss-sample-title {
+  color: #14242c;
+}
+.ss-tool .ss-sample .ss-quiet-link {
+  color: #1f6f5b;
+}
+.ss-tool .ss-sample .ss-quiet-link:hover {
+  color: #185a4a;
+}
 
 /* One desktop screen (P4): the worked sample sits below the tool (it is a demo,
    not a customer step, and the first screen keeps the inputs, the start and
