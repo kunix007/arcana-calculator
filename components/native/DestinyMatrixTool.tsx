@@ -342,6 +342,7 @@ export function DestinyMatrixTool({ strings }: { strings: UiStrings }) {
   const sample = SAMPLE;
 
   return (
+    <>
     <section
       id="tool"
       className="ss-tool"
@@ -424,6 +425,7 @@ export function DestinyMatrixTool({ strings }: { strings: UiStrings }) {
           ) : null}
         </div>
       </form>
+    </section>
       {sample ? (
         <aside className="ss-sample" data-shipsite-sample>
           <p className="ss-sample-tag">{strings.sampleTag}</p>
@@ -452,7 +454,7 @@ export function DestinyMatrixTool({ strings }: { strings: UiStrings }) {
           </p>
         </aside>
       ) : null}
-    </section>
+    </>
   );
 }
 
