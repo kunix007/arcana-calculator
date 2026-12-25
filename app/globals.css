@@ -281,12 +281,15 @@ input.ss-hint,
 }
 
 /* The one primary action. The recipe styles the button's states; the tool's
-   button fills its column so the path ends on it. */
+   button fills its narrow column so the path ends on it, and keeps a button's
+   width once the column grows: at 1440px a full-column control reads as a
+   banner, not a button (the hero-tool kit centres the capped control). */
 .ss-action {
   margin-top: 2px;
 }
 .ss-action .ss-primary {
   width: 100%;
+  max-inline-size: 20rem;
 }
 
 /* More options fold */
