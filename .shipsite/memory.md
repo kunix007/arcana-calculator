@@ -19,7 +19,7 @@ _(none yet)_
 - 2026-12-24 · 生辰牌结果必须并排显示方法 A 与方法 B，牌名下写出可核验的数字归约路径，不能只给插画牌。 — why: 竞品 Labyrinthos 只给插画牌，访客无法核对；公开公式在 ev_026。 (from run_4d119b14-bc6-design)
 
 ## Open issues
-_(none yet)_
+- 2026-12-25 · Compatibility page first-screen "decisions ≤6" advisory (A12) conflicts with the frozen tool-spec: six required date inputs + start = 7 controls minimum; left as-is on purpose. — why: tool-specs.json compatibility inputs (month-a…year-b, all required) and acceptance pair-sample play all six; done-criterion D04 depends on that press. Hiding an input behind a closed More options breaks the fill; emptying partner B disables the start (P17) or  (from run_90ba9e0d-368)
 
 ## Lessons
 - 2026-12-24 · Verify every write_file/edit_file with run_command (cat + git status --porcelain) before trusting it: turn 10's rewrite of components/native/LegalPage.tsx never reached the runner's disk while read_file kept showing the  — why: Turn 20: git hash-object matched HEAD's old LegalPage while read_file showed the t10 rewrite; only sed on the runner proved the loss. (from run_accabb58-6c8)
