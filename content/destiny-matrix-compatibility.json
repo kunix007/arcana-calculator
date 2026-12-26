@@ -36,22 +36,8 @@
     },
     {
       "id": "worked-example",
-      "title": "A real worked example: the full result for two birthdays",
-      "body": "The pair below is the same one the calculator on this page offers as its editable sample: 22 December 1964 and 5 April 1983. Each partner's corners reduce from their own date, and the together column adds the two charts position by position before reducing the sum. Every figure is the engine's own output — type the two dates in and the same numbers come back.",
-      "table": {
-        "caption": "Two full charts and the pair's shared lines — 22 Dec 1964 + 5 Apr 1983",
-        "columns": ["Position", "22 Dec 1964", "5 Apr 1983", "Together"],
-        "rows": [
-          { "cells": ["A — base line, left", "22 · The Fool", "5 · The Hierophant", "9 · The Hermit"] },
-          { "cells": ["B — top", "12 · The Hanged Man", "4 · The Emperor", "16 · The Tower"] },
-          { "cells": ["C — base line, right", "20 · Judgement", "21 · The World", "5 · The Hierophant"] },
-          { "cells": ["D — bottom corner", "9 · The Hermit", "3 · The Empress", "12 · The Hanged Man"] },
-          { "cells": ["E — centre", "9 · The Hermit", "6 · The Lovers", "15 · The Devil"] },
-          { "cells": ["Karmic tail", "18-9-9", "9-12-3", "9-21-12"] },
-          { "cells": ["Love line", "18-11-11", "9-9-18", "9-20-11"] },
-          { "cells": ["Money line", "11-22-11", "18-9-9", "11-4-20"] }
-        ]
-      }
+      "title": "A real worked example: the sample pair",
+      "body": "The calculator's editable sample is a real pair: 22 December 1964 and 5 April 1983. Each partner's corners reduce from their own date, and the together column adds the two charts position by position before reducing the sum. Press Compare our dates and the same figures come back, each with its name and a one-line meaning beside it; the single-chart arithmetic behind every figure is worked by hand, step by step, in the [arcana calculation methods](/methodology/) guide."
     },
     {
       "id": "worth-comparing",

@@ -8,22 +8,8 @@ import { CompatibilityTool } from "@/components/native/CompatibilityTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SectionTable } from "@/components/native/SectionTable";
 import type { NativeRouteProps } from "@/components/native/registry";
-import type { PageTable } from "@/lib/content";
 
 const SELF = "/destiny-matrix-compatibility/";
-
-// A landing point under "How the pair chart is computed": the three stages the
-// section's steps walk through, in one glance — not a repeat of the worked
-// example's numbers, which have their own table below.
-const COMPARE_TABLE: PageTable = {
-  caption: "From two single charts to one shared chart",
-  columns: ["Stage", "What you see"],
-  rows: [
-    { cells: ["Each date reduced", "Every core position an arcana, from the same reduction the single calculator runs"] },
-    { cells: ["Core positions", "Three columns side by side: first date, second date, together"] },
-    { cells: ["Shared lines", "A love line, a money line and a karmic tail on one combined set of corners"] },
-  ],
-};
 
 export default function CompatibilityPage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
@@ -52,7 +38,7 @@ export default function CompatibilityPage({ content }: NativeRouteProps) {
             {section.items?.length ? (
               <Points items={section.items.map((s) => ({ title: s.title, text: s.body }))} />
             ) : null}
-            {section.table ? <SectionTable table={section.table} /> : section.id === "how-it-works" ? <SectionTable table={COMPARE_TABLE} /> : null}
+            {section.table ? <SectionTable table={section.table} /> : null}
           </Section>
         ))}
         {faqSection ? (
