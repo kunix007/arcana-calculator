@@ -261,6 +261,9 @@ summary:focus-visible {
 /* ---- Hero: the tool first ---------------------------------------------- */
 
 .ss-hero h1 {
+  /* Display title: the kit's hero default is step-3; the design floor wants
+     the h1 on the text-display step so it reads as a headline over 18px copy. */
+  font-size: var(--text-display);
   color: #f4f7f4;
 }
 .ss-hero-intro {
