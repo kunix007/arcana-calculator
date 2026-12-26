@@ -58,6 +58,27 @@ body {
   font-family: var(--font);
 }
 
+/* One headline measure and one reading measure across the page (post-launch
+   finding 3): headings share the kit's lead width, flowing text the site's
+   one measure, so right edges stop jumping from block to block. */
+h1,
+h2,
+h3 {
+  max-inline-size: var(--ss-lead, 880px);
+}
+
+/* The kit's centered reading sections below a tool hero widen their h2 to the
+   1024px section column (frame.css sets max-inline-size: 100%); keep those h2s
+   on the page's one headline measure too. One more :has() than the kit rule
+   so it wins the cascade without !important. */
+main > .ss-hero:has(.ss-tool) ~ .ss-section:not(.ss-band, .ss-closing) > .ss-container:not(:has(
+  .ss-cards, .ss-body[data-aside], .ss-tool, .ss-closing-action, img, video,
+  .ss-grid, .ss-sidebar, .ss-switcher, .ss-cluster, .ss-repel,
+  > .ss-body > .ss-flow > :not(p, .ss-set, .ss-figure, .ss-scroll)
+)):has(> .ss-head > h2 + .ss-lead) > .ss-head > h2 {
+  max-inline-size: var(--ss-lead, 880px);
+}
+
 h1,
 h2,
 h3 {
@@ -136,6 +157,7 @@ summary {
    squeezed "14 July 1995" onto three lines in 66px (post-launch finding). */
 .ss-scroll table th {
   min-inline-size: max-content;
+  white-space: nowrap; /* cells ignore min-width:max-content in auto layout */
 }
 
 /* ---- Header ------------------------------------------------------------ */
@@ -243,7 +265,7 @@ summary:focus-visible {
 }
 .ss-hero-intro {
   color: var(--page-muted);
-  max-inline-size: 62ch;
+  max-inline-size: var(--ss-measure);
 }
 .ss-hero-intro a,
 .ss-section a,
@@ -660,11 +682,11 @@ input.ss-hint,
   color: #f4f7f4;
 }
 .ss-flow > :where(p, ul, ol, dl, blockquote) {
-  max-inline-size: 62ch;
+  max-inline-size: var(--ss-measure);
 }
 .ss-lead {
   color: var(--page-muted);
-  max-inline-size: 44ch;
+  max-inline-size: min(var(--ss-lead, 880px), 100%);
 }
 .ss-points > li,
 .ss-cards > li {
@@ -759,7 +781,7 @@ input.ss-hint,
 }
 .ss-contact-lede {
   color: var(--page-muted);
-  max-inline-size: 56ch;
+  max-inline-size: var(--ss-measure);
 }
 .ss-contact-back {
   color: var(--page-muted);
@@ -1044,4 +1066,21 @@ textarea.ss-field-control:focus-visible {
    starts at (x=568 at 1440px). The kit's 1fr/2fr trio split put it 14px right. */
 .ss-points[data-trio] > li > .ss-point {
   grid-template-columns: minmax(0, 310fr) minmax(0, 665fr);
+}
+
+/* The first screen's tool stays the page's subject: these four date tools have
+   no upload area to grow into their frame, so the frame itself keeps a
+   first-screen floor (instrument-share, 2026-12-26) and the small form centres
+   in it. */
+.ss-hero-tool .ss-tool {
+  min-block-size: min(26rem, 100svh - 14rem);
+}
+
+/* Three points at a container between 36rem and 56rem leave the last one alone
+   in a second row; letting it span the row keeps the list tidy at every width
+   (contact, 2026-12-26). */
+@container (min-width: 36rem) and (max-width: 55.99rem) {
+  .ss-points[data-columns="3"] > li:last-child {
+    grid-column: 1 / -1;
+  }
 }

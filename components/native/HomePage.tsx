@@ -7,11 +7,26 @@ import { siteConfig } from "@/lib/site-config";
 import { BirthCardTool } from "@/components/native/BirthCardTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
+import { SectionTable } from "@/components/native/SectionTable";
+import type { PageTable } from "@/lib/content";
 
 // The strategy commits the home page to a visible freshness marker; the date
 // is the route's lastModified in lib/site-config.json.
 const updated = "2026-12-24";
 const updatedLabel = "24 December 2026";
+
+// A landing point under "Your two birth cards": the sample the page copy and
+// the tool both use, both reductions shown as the page promises (Method A
+// sums month + day + two-digit year; Method B reduces month+day, then the
+// year, then the two together). Hand-checked against the engine.
+const METHODS_TABLE: PageTable = {
+  caption: "The same birthday through both methods: 31 December 1991",
+  columns: ["Step", "Method A", "Method B"],
+  rows: [
+    { cells: ["Reduction path", "12 + 31 + 91 = 134 → 1 + 3 + 4 = 8", "12 + 31 = 43 → 4 + 3 = 7; 1 + 9 + 9 + 1 = 20; 7 + 20 = 27 → 2 + 7 = 9"] },
+    { cells: ["Birth card", "8 — Strength", "9 — The Hermit"] },
+  ],
+};
 
 export default function HomePage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
@@ -37,6 +52,7 @@ export default function HomePage({ content }: NativeRouteProps) {
             ) : (
               <Points items={(section.items ?? []).map((s) => ({ title: s.title, text: s.body }))} />
             )}
+            {section.id === "birth-card-pair" ? <SectionTable table={METHODS_TABLE} /> : null}
           </Section>
         ))}
         {content.faq?.length ? <Faq items={content.faq} /> : null}

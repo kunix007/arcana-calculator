@@ -7,8 +7,25 @@ import { siteConfig } from "@/lib/site-config";
 import { DestinyMatrixTool } from "@/components/native/DestinyMatrixTool";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { NativeRouteProps } from "@/components/native/registry";
+import { SectionTable } from "@/components/native/SectionTable";
+import type { PageTable } from "@/lib/content";
 
 const SELF = "/destiny-matrix-calculator/";
+
+// A landing point under "What the chart shows": the chart's main lines, each
+// as the section's own points describe them, so a scanning visitor sees the
+// structure before reading it.
+const CHART_TABLE: PageTable = {
+  caption: "The chart's main lines at a glance",
+  columns: ["Line", "What it reads"],
+  rows: [
+    { cells: ["Four corners", "The day, month and year values reduced, plus their sum — the anchors"] },
+    { cells: ["Talent line", "Three numbers: natural abilities and first impressions"] },
+    { cells: ["Love line", "From the bottom corner's ray to the bridge: partnership"] },
+    { cells: ["Money line", "From the bridge to the year corner: work and income"] },
+    { cells: ["Karmic tail", "Three numbers at the bottom edge: the recurring pattern"] },
+  ],
+};
 
 export default function DestinyMatrixPage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
@@ -35,6 +52,7 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
             ) : (
               <Points items={(section.items ?? []).map((s) => ({ title: s.title, text: s.body }))} />
             )}
+            {section.id === "chart-guide" ? <SectionTable table={CHART_TABLE} /> : null}
           </Section>
         ))}
         {content.faq?.length ? <Faq items={content.faq} /> : null}

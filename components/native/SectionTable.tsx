@@ -4,7 +4,11 @@
 import type { PageTable } from "@/lib/content";
 
 export function SectionTable({ table }: { table: PageTable }) {
+  // Section's kit wrapper only scrolls direct table children; a section table
+  // renders here inside .ss-body, so it brings its own .ss-scroll — wide
+  // tables scroll instead of overflowing the prose measure.
   return (
+    <div className="ss-scroll">
     <table>
       {table.caption ? <caption>{table.caption}</caption> : null}
       <thead>
@@ -32,5 +36,6 @@ export function SectionTable({ table }: { table: PageTable }) {
         ))}
       </tbody>
     </table>
+    </div>
   );
 }
