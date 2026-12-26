@@ -266,6 +266,17 @@
       "copyContractRef": "copy:d067ee77ed9464d1f37e30f41f83897f34b58188a61aa18aa31a33cf6469944a",
       "verdict": "not_applicable",
       "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "role": "guide",
+      "title": "Arcana Calculation Methods: How the Numbers Are Worked Out",
+      "description": "How arcana numbers are calculated: the 22 major arcana, destiny matrix positions, birth card and karmic tail methods, with worked examples you can verify.",
+      "index": true,
+      "navLabel": "Methodology",
+      "lastModified": "2026-12-26",
+      "canonical": "/methodology/"
     }
   ],
   "nav": [
@@ -301,6 +312,10 @@
         {
           "label": "Compatibility",
           "href": "/destiny-matrix-compatibility/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
         }
       ]
     }
@@ -944,6 +959,10 @@
         {
           "label": "Compatibility",
           "href": "/destiny-matrix-compatibility/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
         }
       ]
     },

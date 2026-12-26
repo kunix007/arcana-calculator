@@ -1,0 +1,129 @@
+{
+  "title": "Arcana Calculation Methods: How the Numbers Are Worked Out",
+  "description": "How arcana numbers are calculated: the 22 major arcana, destiny matrix positions, birth card and karmic tail methods, with worked examples you can verify.",
+  "h1": "Arcana Calculation Methods",
+  "heroText": "Every arcana number in these charts is a value from 1 to 22, each carrying its Rider–Waite–Smith name, from 1 The Magician to 22 The Fool. This page walks through each method the calculators use — the two birth card methods, the destiny matrix positions and the karmic tail — and works the site's sample date, 31 December 1991, by hand at every step, so you can check any result the tools give you against the arithmetic itself.",
+  "ctas": [
+    {
+      "label": "Try the destiny matrix calculator",
+      "href": "/destiny-matrix-calculator/",
+      "primary": true
+    },
+    {
+      "label": "Birth card tool",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "numbering",
+      "title": "Numbers 1 to 22, and the names they carry",
+      "body": "Every arcana calculation on this site produces a number between 1 and 22, and each number carries one fixed name from the Rider–Waite–Smith deck: 1 The Magician, 2 The High Priestess, 3 The Empress, 4 The Emperor, 5 The Hierophant, 6 The Lovers, 7 The Chariot, 8 Strength, 9 The Hermit, 10 Wheel of Fortune, 11 Justice, 12 The Hanged Man, 13 Death, 14 Temperance, 15 The Devil, 16 The Tower, 17 The Star, 18 The Moon, 19 The Sun, 20 Judgement, 21 The World, 22 The Fool. The arithmetic never produces anything outside this range, and a number is never renamed or treated as zero: a position that lands on 9 is read as The Hermit, a position on 16 as The Tower. Everything else on this page is about how those numbers are made."
+    },
+    {
+      "id": "open-spec",
+      "title": "Every sum is shown, every result can be checked",
+      "body": "Every chart on this site is computed from the public 22-arcana specification, and the computation runs entirely in your browser. The calculators print the intermediate sum beside each position as they build it, so any result can be re-done on paper with the steps below. The tools are free and need no sign-up. The worked examples on this page are checked against the live calculators on the exact dates they use, so what you read here is what the tools print.",
+      "items": [
+        {
+          "title": "How to check a result",
+          "body": "Take any position on a finished chart, find the sums printed with it, and redo the additions by hand. If a printed total is above 22, reduce it with the rule in the next section. Your hand result should match the card shown; if it ever does not, that is a bug worth reporting, not a matter of interpretation."
+        }
+      ]
+    },
+    {
+      "id": "reduction-rule",
+      "title": "How digit sums reduce — and where they stop",
+      "body": "One reduction rule drives every method on this site: add the digits of any total above 22, and a total of 22 or less stays exactly as it is. Where you stop matters as much as where you start, because the 22-arcana system deliberately keeps full numbers that single-digit numerology would flatten.",
+      "items": [
+        {
+          "title": "When a number reduces",
+          "body": "A day of 31 becomes 3+1 = 4, The Emperor. A year whose digits sum to 26 becomes 8, Strength. A corner total of 36 becomes 9, The Hermit. Any total above 22 gets one pass of digit-adding; if the result is still above 22, the same rule applies again."
+        },
+        {
+          "title": "When it does not",
+          "body": "A day of 17 stays 17, The Star. A month of 12 stays 12, The Hanged Man. A year of 1991 sums to 20 and stays 20, Judgement. This is the dividing line between this system and single-digit numerology: The Tower (16) is never flattened to 7, and Justice (11) is never flattened to 2, because in the 22-arcana system the full number carries its own meaning."
+        }
+      ]
+    },
+    {
+      "id": "birth-cards",
+      "title": "Method 1 and 2: the birth cards",
+      "body": "The [birth card tool on the homepage](/) publishes two methods side by side. Both use digit sums and the same reduction rule; they differ only in what gets summed, and seeing both is part of the point.",
+      "items": [
+        {
+          "title": "Method 1: the whole-date sum",
+          "body": "Add every digit of the full birth date into one total — day, month and year together — then reduce that total to 22 or less. Nothing is reduced until the very end, so the whole date is one continuous sum."
+        },
+        {
+          "title": "Method 2: the part-by-part sum",
+          "body": "Reduce the day, the month and the year to arcana numbers first, exactly as the destiny matrix does, then add those three numbers and reduce the result the same way."
+        },
+        {
+          "title": "Worked example: 31 December 1991",
+          "body": "Whole-date: 3+1+1+2+1+9+9+1 = 27, which reduces to 2+7 = 9, The Hermit. Part-by-part: the day 31 reduces to 4, the month 12 stays 12, the year digits 1+9+9+1 give 20; then 4+12+20 = 36, which reduces to 3+6 = 9, The Hermit. On this date the two methods agree. They do not always — the FAQ below explains why a difference is a methodological difference, not an error."
+        },
+        {
+          "title": "Check it yourself",
+          "body": "Enter your own date in the [homepage birth card tool](/) and both methods will print their sums beside the cards, so you can reproduce the working above line by line."
+        }
+      ]
+    },
+    {
+      "id": "destiny-matrix",
+      "title": "Method 3: the destiny matrix positions",
+      "body": "The [destiny matrix calculator](/destiny-matrix-calculator/) builds all 22 positions from the day, month and year alone, in a fixed order: corners first, then the diagonals and the centre, then the horizontal lines.",
+      "items": [
+        {
+          "title": "The corners",
+          "body": "Reduce the day, the month and the year to arcana numbers. The fourth corner is the reduced sum of those three, and it anchors the chart."
+        },
+        {
+          "title": "Diagonals and centre",
+          "body": "Each diagonal point is the reduced sum of the two corners that surround it, and the centre point is the reduced sum of the two diagonals."
+        },
+        {
+          "title": "Worked example: 31 December 1991",
+          "body": "Corners: day 31 → 3+1 = 4, The Emperor; month 12 stays 12, The Hanged Man; year 1+9+9+1 = 20, Judgement; fourth corner 4+12+20 = 36 → 3+6 = 9, The Hermit. Diagonals: top 4+12 = 16, The Tower; bottom 20+9 = 29 → 2+9 = 11, Justice. Centre: 16+11 = 27 → 2+7 = 9, The Hermit. Every remaining line position follows the same sum-and-reduce rule, and the finished chart prints the sums for all 22."
+        },
+        {
+          "title": "Check it yourself",
+          "body": "Reproduce this chart with your own date in the [destiny matrix calculator](/destiny-matrix-calculator/) — the printed sums match the working above exactly."
+        }
+      ]
+    },
+    {
+      "id": "karmic-tail",
+      "title": "Method 4: the karmic tail",
+      "body": "The karmic tail is the three-position pattern at the bottom edge of the destiny matrix. It is built from numbers the main chart has already made, which is why the [karmic tail calculator](/karmic-tail-calculator/) can show just those three positions on their own page without changing the arithmetic.",
+      "items": [
+        {
+          "title": "How the three positions are built",
+          "body": "Each outer tail position is the reduced sum of the bottom corner above it and the bottom diagonal point: the left tail adds the bottom-left corner, the right tail adds the bottom-right corner. The middle position is the two outer tails summed and reduced once more."
+        },
+        {
+          "title": "Worked example: 31 December 1991",
+          "body": "From the chart above, the bottom-left corner is 20 and the bottom-right corner is 9, with the bottom diagonal at 11. Left tail: 20+11 = 31 → 3+1 = 4, The Emperor. Right tail: 9+11 = 20, which stays 20, Judgement. Middle: 4+20 = 24 → 2+4 = 6, The Lovers. The tail reads 4 · 6 · 20."
+        },
+        {
+          "title": "Check it yourself",
+          "body": "Enter your own date in the [karmic tail calculator](/karmic-tail-calculator/) and the three positions will print with their sums, so you can compare against the same three positions on your full chart."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why can the two birth card methods give different cards?",
+      "answer": "Because they reduce in a different order. Both use the same digit-sum arithmetic, but the whole-date method reduces nothing until the end while the part-by-part method reduces day, month and year first. When one method lands on a number of 22 or less where the other is still above it, they stop at different cards — for example, on 20 September 1909 the whole-date sum gives 3, The Empress, while the part-by-part sum gives 12, The Hanged Man. When the two differ, the homepage tool shows both cards; neither result is a mistake, they answer slightly differently phrased questions about the same date."
+    },
+    {
+      "question": "Are my birth date and results stored?",
+      "answer": "No. All of the arithmetic happens in your browser, so nothing about your date or your chart is stored, logged or sent to a server. Leave the page and the reading is gone."
+    },
+    {
+      "question": "Is a chart a prediction?",
+      "answer": "No. Birth cards, destiny matrix positions and the karmic tail are entertainment and self-reflection: a map of recurring themes built from arithmetic on a birth date, not a forecast of events. Read the numbers as prompts, not verdicts."
+    }
+  ]
+}

@@ -38,6 +38,10 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
           </Section>
         ))}
         {content.faq?.length ? <Faq items={content.faq} /> : null}
+        <p className="ss-legal-back">
+          Want to check the arithmetic behind every number?{" "}
+          <a href="/methodology/">Arcana calculation methods</a> works the whole sum by hand.
+        </p>
         {closings.map((section) => (
           <Closing
             key={section.id}

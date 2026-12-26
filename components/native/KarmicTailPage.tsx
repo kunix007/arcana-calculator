@@ -48,6 +48,10 @@ export default function KarmicTailPage({ content }: NativeRouteProps) {
         ) : content.faq?.length ? (
           <Faq items={content.faq} />
         ) : null}
+        <p className="ss-legal-back">
+          Want to check the arithmetic behind every number?{" "}
+          <a href="/methodology/">Arcana calculation methods</a> works the whole sum by hand.
+        </p>
         {closing ? (
           <Closing
             id={closing.id}

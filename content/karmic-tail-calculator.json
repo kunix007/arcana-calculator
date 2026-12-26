@@ -84,7 +84,7 @@
     {
       "id": "site-differences",
       "title": "Why karmic tail numbers differ between sites",
-      "body": "Ask two sites for the same birthday and the karmic tail numbers can disagree — not because one is broken, but because the tradition descends from [numerology](https://en.wikipedia.org/wiki/Numerology) through several schools that reduce sums differently. What matters is that a site states its method and sticks to it: this karmic tail calculator prints every sum it computed beside each number, so the arithmetic is checkable rather than claimed.",
+      "body": "Ask two sites for the same birthday and the karmic tail numbers can disagree — not because one is broken, but because the tradition descends from [numerology](https://en.wikipedia.org/wiki/Numerology) through several schools that reduce sums differently. What matters is that a site states its method and sticks to it: this karmic tail calculator prints every sum it computed beside each number, so the arithmetic is checkable rather than claimed. Every method this site uses, including the karmic tail reduction, is written out step by step in the [arcana calculation methods](/methodology/) guide.",
       "table": {
         "caption": "Where destiny matrix sites diverge",
         "columns": ["Choice", "Common variants", "Effect on the tail"],

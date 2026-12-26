@@ -41,7 +41,7 @@
     {
       "id": "method",
       "title": "How the 22 positions are calculated",
-      "body": "One rule fills the whole chart: sum the digits, and any total above 22 is reduced again by adding its digits. A total of 22 or less stays as it is.",
+      "body": "One rule fills the whole chart: sum the digits, and any total above 22 is reduced again by adding its digits. A total of 22 or less stays as it is. Each reduction, worked number by number with examples you can check, is shown in the [arcana calculation methods](/methodology/) guide.",
       "steps": [
         {
           "title": "Reduce day, month, year",
