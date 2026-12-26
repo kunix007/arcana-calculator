@@ -46,7 +46,7 @@
         },
         {
           "title": "Press Show my cards",
-          "body": "The button stays inert until all three fields hold a valid date, then the browser does the math at once: no upload, no waiting, and the same birth date numerology is printed in the steps beside your result."
+          "body": "The button stays inert until all three fields hold a valid date, then the result is on the screen at once, with the same birth date numerology printed in the steps beside it. The reduction arithmetic runs entirely in your browser, so the date you type never leaves your device, and nothing about your reading is stored or sent to a server."
         },
         {
           "title": "Read your pair and go deeper",
@@ -90,7 +90,7 @@
     },
     {
       "question": "Which tarot deck do the card names follow?",
-      "answer": "The Rider Waite Smith deck, the standard English-language reference: card 6 is The Lovers, card 13 is Death, card 21 is The World. Numbering stays fixed no matter which artistic deck a card is illustrated in."
+      "answer": "The Rider Waite Smith deck, the standard English-language reference for the [tarot's major arcana](https://en.wikipedia.org/wiki/Major_Arcana): card 6 is The Lovers, card 13 is Death, card 21 is The World. Numbering stays fixed no matter which artistic deck a card is illustrated in."
     },
     {
       "question": "Is my result a prediction of my future?",

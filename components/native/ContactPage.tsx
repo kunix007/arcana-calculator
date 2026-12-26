@@ -44,7 +44,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
           ),
         )}
         {backCta ? (
-          <section className="ss-section" aria-label={backCta.label}>
+          <section className="ss-section ss-lines" aria-label={backCta.label}>
             <div className="ss-container">
               <p className="ss-contact-back">
                 <a href={backCta.href}>{backCta.label}</a>.

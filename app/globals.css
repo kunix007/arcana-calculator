@@ -31,6 +31,7 @@
 }
 
 :root {
+  --ss-measure: 72ch;
   --font: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   --heading: "Fraunces", Georgia, "Times New Roman", serif;
   /* Dark-context tokens (header, hero, sections, footer). */
@@ -658,9 +659,12 @@ input.ss-hint,
 .ss-section h3 {
   color: #f4f7f4;
 }
+.ss-flow > :where(p, ul, ol, dl, blockquote) {
+  max-inline-size: 62ch;
+}
 .ss-lead {
   color: var(--page-muted);
-  max-inline-size: 62ch;
+  max-inline-size: 44ch;
 }
 .ss-points > li,
 .ss-cards > li {

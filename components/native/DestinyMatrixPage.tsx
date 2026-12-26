@@ -62,6 +62,9 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
             }
           />
         ))}
+        <p className="ss-legal-updated ss-container ss-home-updated">
+          Last updated: <time dateTime="2026-12-24">24 December 2026</time>
+        </p>
       </main>
       <SiteFooter config={siteConfig} />
     </>

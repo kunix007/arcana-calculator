@@ -119,7 +119,7 @@
     },
     {
       "question": "Are my birth date and results stored?",
-      "answer": "No. All of the arithmetic happens in your browser, so nothing about your date or your chart is stored, logged or sent to a server. Leave the page and the reading is gone."
+      "answer": "No. Nowhere. The reduction arithmetic runs entirely in your browser, so the date you type never leaves your device, and nothing about your reading is stored or sent to a server. Leave the page and the reading is gone."
     },
     {
       "question": "Is a chart a prediction?",

@@ -14,7 +14,7 @@
     {
       "id": "what-is",
       "title": "Where the karmic tail sits in the destiny matrix chart",
-      "body": "The karmic tail destiny matrix position is the short ray at the bottom of the chart: it starts at the base corner, passes through the near position that corner forms with the centre, and ends at the far position between the two. The karmic tail calculator names all three numbers, so you always know which is the near one, which is the far one and which is the corner itself. The table below lays out the whole chart for 14 July 1995.",
+      "body": "The karmic tail destiny matrix position is the short ray at the bottom of the chart: it starts at the base corner, passes through the near position that corner forms with the centre, and ends at the far position between the two. The table below lays out the whole chart for 14 July 1995.",
       "table": {
         "caption": "The chart of 14 July 1995 and where the karmic tail sits",
         "columns": ["Position", "Built from", "14 July 1995", "Arcana"],
@@ -84,17 +84,7 @@
     {
       "id": "site-differences",
       "title": "Why karmic tail numbers differ between sites",
-      "body": "Ask two sites for the same birthday and the karmic tail numbers can disagree — not because one is broken, but because the tradition descends from [numerology](https://en.wikipedia.org/wiki/Numerology) through several schools that reduce sums differently. What matters is that a site states its method and sticks to it: this karmic tail calculator prints every sum it computed beside each number, so the arithmetic is checkable rather than claimed. Every method this site uses, including the karmic tail reduction, is written out step by step in the [arcana calculation methods](/methodology/) guide.",
-      "table": {
-        "caption": "Where destiny matrix sites diverge",
-        "columns": ["Choice", "Common variants", "Effect on the tail"],
-        "rows": [
-          { "cells": ["Reducing above 22", "keep 1-22 (used here); fold 22 to 0; cut everything to one digit", "a corner like 18 becomes The Moon on one site and 9 on another"] },
-          { "cells": ["Which sums build the tail", "corner+centre (used here); day+month; the year alone", "the first tail number differs for the same date"] },
-          { "cells": ["How many numbers", "three positions (used here); a single reduced code; two numbers", "a 9-12-3 tail on one site may be one digit on another"] },
-          { "cells": ["The year", "digit-sum then reduce (used here); the raw four-digit sum", "corner C shifts, and every line built after it"] }
-        ]
-      }
+      "body": "Ask two sites for the same birthday and the karmic tail numbers can disagree — not because one is broken, but because the tradition descends from [numerology](https://en.wikipedia.org/wiki/Numerology) through several schools that reduce sums differently. What matters is that a site states its method and sticks to it: this karmic tail calculator prints every sum it computed beside each number, so the arithmetic is checkable rather than claimed. Every method this site uses, including the karmic tail reduction, is written out step by step in the [arcana calculation methods](/methodology/) guide."
     },
     {
       "id": "faq",
