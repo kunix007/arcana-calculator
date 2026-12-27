@@ -277,6 +277,17 @@
       "navLabel": "Methodology",
       "lastModified": "2026-12-26",
       "canonical": "/methodology/"
+    },
+    {
+      "path": "/how-to-calculate-your-destiny-matrix/",
+      "contentKey": "how-to-calculate-your-destiny-matrix",
+      "role": "guide",
+      "title": "How to Calculate Your Destiny Matrix (Step by Step)",
+      "description": "Calculate your destiny matrix by hand, step by step: formulas for each position, a fully worked example, common mistakes, and how to check your numbers.",
+      "index": true,
+      "navLabel": "How to Calculate",
+      "lastModified": "2026-12-27",
+      "canonical": "/how-to-calculate-your-destiny-matrix/"
     }
   ],
   "nav": [
@@ -316,6 +327,10 @@
         {
           "label": "Methodology",
           "href": "/methodology/"
+        },
+        {
+          "label": "How to Calculate",
+          "href": "/how-to-calculate-your-destiny-matrix/"
         }
       ]
     }
@@ -959,6 +974,10 @@
         {
           "label": "Compatibility",
           "href": "/destiny-matrix-compatibility/"
+        },
+        {
+          "label": "How to Calculate",
+          "href": "/how-to-calculate-your-destiny-matrix/"
         },
         {
           "label": "Methodology",

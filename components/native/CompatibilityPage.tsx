@@ -41,6 +41,11 @@ export default function CompatibilityPage({ content }: NativeRouteProps) {
             {section.table ? <SectionTable table={section.table} /> : null}
           </Section>
         ))}
+        <p className="ss-legal-back">
+          New to the arithmetic behind each chart?{" "}
+          <a href="/how-to-calculate-your-destiny-matrix/">How to calculate your destiny matrix</a>{" "}
+          works one birth date line by line — the sums this page compares follow the same rules.
+        </p>
         {faqSection ? (
           <Section id="faq" title={faqSection.title} lead={faqSection.body}>
             {content.faq?.length ? <Faq items={content.faq} /> : null}

@@ -40,6 +40,20 @@ export function SiteHeader({
       {item.label}
     </a>
   ));
+  const group = config.navGroups?.[0]
+    ? {
+        label: config.navGroups[0].label,
+        links: config.navGroups[0].items.map((item) => (
+          <a
+            key={item.href}
+            href={item.href}
+            aria-current={sameRoute(item.href, pathname) ? "page" : undefined}
+          >
+            {item.label}
+          </a>
+        )),
+      }
+    : undefined;
   return (
     <>
       <a className="ss-skip" href="#main">{t.skipToContent}</a>
@@ -56,6 +70,7 @@ export function SiteHeader({
           />
         }
         links={links}
+        group={group}
         menuLabel={t.menu}
       />
     </>
