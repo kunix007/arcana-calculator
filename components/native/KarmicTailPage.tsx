@@ -71,6 +71,10 @@ export default function KarmicTailPage({ content }: NativeRouteProps) {
             }
           />
         ) : null}
+        {/* The SEO strategy commits this page to a visible freshness marker. */}
+        <p className="ss-legal-updated ss-home-updated">
+          Last updated: <time dateTime="2026-12-24">24 December 2026</time>
+        </p>
       </main>
       <SiteFooter config={siteConfig} />
     </>

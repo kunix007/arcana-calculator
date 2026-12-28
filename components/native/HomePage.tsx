@@ -69,13 +69,13 @@ export default function HomePage({ content }: NativeRouteProps) {
             }
           />
         ))}
+        {/* The SEO strategy commits the home page to a visible freshness marker. */}
+        {updated ? (
+          <p className="ss-legal-updated ss-home-updated">
+            Last updated: <time dateTime={updated}>{updatedLabel}</time>
+          </p>
+        ) : null}
       </main>
-      {/* The SEO strategy commits the home page to a visible freshness marker. */}
-      {updated ? (
-        <p className="ss-legal-updated ss-container ss-home-updated">
-          Last updated: <time dateTime={updated}>{updatedLabel}</time>
-        </p>
-      ) : null}
       <SiteFooter config={siteConfig} />
     </>
   );
