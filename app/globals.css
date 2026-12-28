@@ -31,7 +31,9 @@
 }
 
 :root {
-  --ss-measure: 72ch;
+  /* Reading rhythm: 45–75 characters a line on body copy (post-launch
+     finding). 72ch measured ~77; 68ch keeps every page inside the range. */
+  --ss-measure: 68ch;
   --font: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
   --heading: "Fraunces", Georgia, "Times New Roman", serif;
   /* Dark-context tokens (header, hero, sections, footer). */
@@ -887,7 +889,15 @@ textarea.ss-field-control:focus-visible {
 }
 .ss-legal-back {
   margin-top: 44px;
+  max-inline-size: var(--ss-measure);
   color: var(--page-muted);
+}
+/* Same-token section rhythm (post-launch finding): a back-link paragraph
+   between two sections is part of the flow, so it keeps no margin of its own
+   and never re-opens the kit's collapsed section padding — otherwise the pair
+   around it gets ~3x the one --ss-section token every other pair uses. */
+main > .ss-section + .ss-legal-back {
+  margin-top: 0;
 }
 
 /* ---- Motion ------------------------------------------------------------ */
