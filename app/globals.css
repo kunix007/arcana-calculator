@@ -728,6 +728,24 @@ input.ss-hint,
   border-radius: 16px;
   box-shadow: none;
 }
+/* One --ss-section between every pair of same-level sections (post-launch
+   spacing finding): a band section is a section like any other, so it takes
+   no outer --ss-section padding of its own — the panel keeps its air inside
+   the paint, the facing neighbour yields its own token, and every pair of
+   sections sits one token apart, band or not. */
+main > .ss-section.ss-band {
+  padding-block: 0;
+}
+main > .ss-section.ss-band > .ss-container {
+  padding: calc(var(--ss-section) - var(--ss-gutter)) var(--ss-section);
+  margin-block: var(--ss-gutter);
+}
+main > .ss-section:has(+ .ss-section.ss-band) {
+  padding-block-end: 0;
+}
+main > .ss-section.ss-band + .ss-section {
+  padding-block-start: 0;
+}
 .ss-closing-action .ss-primary {
   display: inline-flex;
   align-items: center;
