@@ -58,7 +58,9 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
         {content.faq?.length ? <Faq items={content.faq} /> : null}
         <p className="ss-legal-back">
           Want to check the arithmetic behind every number?{" "}
-          <a href="/methodology/">Arcana calculation methods</a> works the whole sum by hand.
+          <a href="/methodology/">Arcana calculation methods</a> works the whole sum by hand, and{" "}
+          <a href="/how-to-calculate-your-destiny-matrix/">how to calculate your destiny matrix</a>{" "}
+          walks one birth date line by line.
         </p>
         {closings.map((section) => (
           <Closing

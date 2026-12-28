@@ -1,0 +1,136 @@
+{
+  "title": "How to Calculate Your Destiny Matrix (Step by Step)",
+  "description": "Calculate your destiny matrix by hand, step by step: formulas for each position, a fully worked example, common mistakes, and how to check your numbers.",
+  "h1": "How to Calculate Your Destiny Matrix",
+  "heroText": "You can calculate your destiny matrix by hand from three numbers — your birth day, month and year — using one reduction rule and a fixed place on the chart for every value. This page walks through each step, works the site's own example date of 31 December 1991 line by line so you can check the arithmetic yourself, and shows how to verify every number against the live calculator.",
+  "ctas": [
+    {
+      "label": "Open the destiny matrix calculator",
+      "href": "/destiny-matrix-calculator/",
+      "primary": true
+    },
+    {
+      "label": "Read the full method",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "source",
+      "title": "Where the formulas come from",
+      "body": "The primary source for everything on this page is the site's methodology page, which publishes the complete method: the 22-arcana numbering table, from 1 The Magician to 22 The Fool with their Rider–Waite–Smith names, and the formula for each position of the chart. The formulas come from the public 22-arcana specification that page documents, together with its digit-reduction table. One distinction runs through the whole page: the methodology page records documented intent, while every claim here about what the calculator does — what its button accepts, what it refuses, what it prints — is verified behaviour observed on the live tool. When the two ever disagree, that is a bug to report, not a matter of interpretation."
+    },
+    {
+      "id": "inputs",
+      "title": "Three inputs, everything else derived",
+      "body": "Separate what you supply from what the method makes. The only inputs are three numbers: the day, the month and the year of birth. Nothing else — no time of day, no place. Every arcana number on the finished chart is derived from those three and then decoded, meaning each result is a number from 1 to 22 mapped to its fixed card name. The consequence is strict: an incomplete or unknown date produces no derived result. On the destiny matrix calculator this is visible behaviour — the calculate button stays inert until all three fields are filled, and an invalid date yields no chart. If you are missing part of your date, there is nothing to calculate, and no substitute value should ever be guessed."
+    },
+    {
+      "id": "steps",
+      "title": "The method, step by step",
+      "body": "The whole chart is built with additions and one reduction rule, in a fixed order. The units at every step are arcana numbers from 1 to 22 — not single digits, not zodiac signs.",
+      "items": [
+        {
+          "title": "Step 1: write the date as three numbers",
+          "body": "Write the day, the month and the year side by side as plain numbers. For the example date that is 31, 12 and 1991."
+        },
+        {
+          "title": "Step 2: learn the one reduction rule",
+          "body": "Add the digits of any total above 22, and a total of 22 or less stays exactly as it is. If a digit sum is still above 22, apply the same rule again. Where you stop matters: this is what keeps the full arcana range intact."
+        },
+        {
+          "title": "Step 3: fill the four corners",
+          "body": "Reduce the day, the month and the year to arcana numbers. The fourth corner is the reduced sum of those three, and it anchors the chart."
+        },
+        {
+          "title": "Step 4: fill the diagonals and the centre",
+          "body": "Each diagonal point is the reduced sum of the two corners that surround it, and the centre point is the reduced sum of the two diagonals. The remaining line positions follow the same sum-and-reduce pattern from their neighbours."
+        },
+        {
+          "title": "Step 5: decode each number to its arcana",
+          "body": "Every value now sits between 1 and 22. Read each one as its card from the numbering table — 4 is The Emperor, 16 is The Tower, and so on. A finished chart is twenty-two decoded numbers, nothing more."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A fully worked example: 31 December 1991",
+      "body": "This is the date the destiny matrix calculator prefills, so you can compare every line below against what the tool prints. Each addition is shown in full.",
+      "items": [
+        {
+          "title": "The corners",
+          "body": "Day: 31 → 3+1 = 4, The Emperor. Month: 12 stays 12, The Hanged Man. Year: 1+9+9+1 = 20, Judgement. Fourth corner: 4+12+20 = 36, above 22, so 3+6 = 9, The Hermit."
+        },
+        {
+          "title": "The diagonals and the centre",
+          "body": "Top diagonal: 4+12 = 16, The Tower. Bottom diagonal: 20+9 = 29, above 22, so 2+9 = 11, Justice. Centre: 16+11 = 27, above 22, so 2+7 = 9, The Hermit."
+        },
+        {
+          "title": "Decode and check",
+          "body": "The chart so far reads 4 · 12 · 20 · 9 on the corners, 16 and 11 on the diagonals, 9 at the centre. Every total landed between 1 and 22, as it must. Open the calculator, enter the same date, and the sums printed beside each position should match this working exactly."
+        }
+      ]
+    },
+    {
+      "id": "positions",
+      "title": "Portrait, comfort zone and karmic tail",
+      "body": "Three named readings matter most to beginners, and all three come from numbers the chart has already made — no new arithmetic is invented for them.",
+      "items": [
+        {
+          "title": "Portrait: the day corner",
+          "body": "The portrait is the top-left corner, built from the day of birth alone. For 31 December 1991: 3+1 = 4, The Emperor."
+        },
+        {
+          "title": "Comfort zone: the bottom diagonal",
+          "body": "The comfort zone is the bottom diagonal, the reduced sum of the two corners beneath the centre — the year corner and the fourth corner. For the example: 20+9 = 29 → 2+9 = 11, Justice."
+        },
+        {
+          "title": "Karmic tail: three positions from the bottom edge",
+          "body": "Each outer tail position is the reduced sum of the bottom corner above it and the bottom diagonal; the middle position is the two outer tails summed and reduced once more. From the example: left 20+11 = 31 → 3+1 = 4, The Emperor; right 9+11 = 20, Judgement; middle 4+20 = 24 → 2+4 = 6, The Lovers. The tail reads 4 · 6 · 20, and the karmic tail calculator prints exactly these three positions with their sums, so the tail is the easiest place to cross-check a hand calculation."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Four mistakes that break a manual calculation",
+      "body": "Almost every wrong hand result comes from one of these. Each has a specific fix.",
+      "items": [
+        {
+          "title": "Reducing past the valid arcana range",
+          "body": "The rule stops at 22. A total of 16 stays 16, The Tower — it is never flattened to 7. If any of your numbers lands outside 1 to 22, the reduction was applied where it should not have been, or skipped where it was due."
+        },
+        {
+          "title": "Summing the wrong digits for a position",
+          "body": "Each position takes its inputs from named neighbours: corners from the date, diagonals from two corners, the centre from the two diagonals. Summing raw date digits where the formula wants already-reduced corner values is the most common slip — write the corner numbers down before you build anything on top of them."
+        },
+        {
+          "title": "Mixing the two birth card methods",
+          "body": "The homepage birth card tool publishes two methods side by side: the whole-date sum, which reduces nothing until the end, and the part-by-part sum, which reduces day, month and year first. They can give different cards, and that is a methodological difference, not an error — but a single calculation must follow one method from start to finish."
+        },
+        {
+          "title": "Trusting a derived number from a missing input",
+          "body": "If one of the three inputs is absent or uncertain, every derived number downstream of it is void. No chart is better than an invented chart: leave the date out rather than guess a month or pad a year."
+        }
+      ]
+    },
+    {
+      "id": "verification",
+      "title": "Check your numbers against the tool",
+      "body": "The destiny matrix calculator is the reference implementation of everything above, and checking your work takes one step: enter your date and compare each printed sum against your paper working, position by position. The behaviour to rely on is verified: the example date comes prefilled, and an invalid date produces no chart. You can audit the tool the same way before trusting it — enter one valid date and read the chart, then an invalid one and confirm the previous output clears with nothing derived, then a second valid date and confirm the new chart fully replaces the old. The form works by keyboard alone, on desktop and on mobile. Once your own chart checks out, the natural next step is comparing two people's charts on the destiny matrix compatibility page, which runs the same audited arithmetic across both dates."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will my hand calculation match the calculator's result?",
+      "answer": "Yes, if the arithmetic is right. The calculator runs the same formulas documented on the methodology page, the same reduction rule, and in the same order — it prints the intermediate sum beside each position precisely so the working can be compared line by line. The calculation is deterministic: the same date always yields the same chart, on paper and in the tool. If a position on your page disagrees with the position on the chart, one of the two made an arithmetic slip — check your sums against the printed ones, because a mismatch is an error to find, never a matter of interpretation."
+    },
+    {
+      "question": "What should I do with an incomplete or uncertain birth date?",
+      "answer": "Stop, rather than estimate. The chart is built from the day, the month and the year alone — no birth time — but all three are required: the calculator's button stays inert until every field is filled, and a partial date produces no chart, by design. There is no substitute value, default month, or placeholder year anywhere in the method, because every position on the chart is derived from those three numbers and an invented input corrupts all twenty-two results at once. If a record is ambiguous, resolve it from an official document first; only then does a hand calculation, and the tool behind it, have something valid to work from."
+    },
+    {
+      "question": "Why does this method keep numbers up to 22 when other guides reduce everything to a single digit?",
+      "answer": "Because in the 22-arcana system the full number carries its own meaning, and flattening it erases real distinctions. A position on 16 is The Tower; reduced to a single digit it would become 7, The Chariot — a different card with a different reading, and nothing in the arithmetic justifies the swap. The same applies across the teens: Justice on 11, Death on 13, the Moon on 18. Single-digit methods collapse eleven distinct arcana into nine numbers and lose the distinctions between them. The reduction rule used here stops at 22 for exactly this reason: any total of 22 or less is already a valid arcana and stays as it is."
+    }
+  ]
+}

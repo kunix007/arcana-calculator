@@ -19,6 +19,7 @@ _(none yet)_
 - 2026-12-24 · 生辰牌结果必须并排显示方法 A 与方法 B，牌名下写出可核验的数字归约路径，不能只给插画牌。 — why: 竞品 Labyrinthos 只给插画牌，访客无法核对；公开公式在 ev_026。 (from run_4d119b14-bc6-design)
 
 ## Open issues
+- 2026-12-26 · design-direction.md asset_plan still binds /images/bench-mark.png (role section-media, route /, section how-it-works) but no such file exists in public/ and no page references it — hand_off submitted to platform for remo — why: Post-launch advisory A19 (run ver_4def5733-99c re-check): planned-media-not-rendered. Repo-wide grep for bench-mark in app/components/lib/content/scripts/public/worker.mjs: no matches; public/images holds only derived share logos. (from run_63e26d0b-345)
 - 2026-12-25 · Compatibility page first-screen "decisions ≤6" advisory (A12) conflicts with the frozen tool-spec: six required date inputs + start = 7 controls minimum; left as-is on purpose. — why: tool-specs.json compatibility inputs (month-a…year-b, all required) and acceptance pair-sample play all six; done-criterion D04 depends on that press. Hiding an input behind a closed More options breaks the fill; emptying partner B disables the start (P17) or  (from run_90ba9e0d-368)
 
 ## Lessons

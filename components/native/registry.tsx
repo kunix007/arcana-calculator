@@ -11,6 +11,7 @@ import DestinyMatrixPage from "./DestinyMatrixPage";
 import CompatibilityPage from "./CompatibilityPage";
 import DisclaimerPage from "./DisclaimerPage";
 import KarmicTailPage from "./KarmicTailPage";
+import HowToCalculatePage from "./HowToCalculatePage";
 import MethodologyPage from "./MethodologyPage";
 import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
@@ -33,6 +34,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/destiny-matrix-compatibility/": CompatibilityPage,
   "/disclaimer/": DisclaimerPage,
   "/karmic-tail-calculator/": KarmicTailPage,
+  "/how-to-calculate-your-destiny-matrix/": HowToCalculatePage,
   "/methodology/": MethodologyPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
