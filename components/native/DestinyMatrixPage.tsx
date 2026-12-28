@@ -31,7 +31,9 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
   const sections = content.sections ?? [];
   const withBody = sections.filter((s) => (s.steps?.length ?? 0) > 0 || (s.items?.length ?? 0) > 0);
-  const closings = sections.filter((s) => (s.steps?.length ?? 0) === 0 && (s.items?.length ?? 0) === 0);
+  const closings = sections.filter(
+    (s) => (s.steps?.length ?? 0) === 0 && (s.items?.length ?? 0) === 0 && s.id !== "faq",
+  );
   const ctas = content.ctas ?? [];
   const primary = ctas[0];
   const secondary = ctas[1];
@@ -55,13 +57,19 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
             {section.id === "chart-guide" ? <SectionTable table={CHART_TABLE} /> : null}
           </Section>
         ))}
-        {content.faq?.length ? <Faq items={content.faq} /> : null}
-        <p className="ss-legal-back">
-          Want to check the arithmetic behind every number?{" "}
-          <a href="/methodology/">Arcana calculation methods</a> works the whole sum by hand, and{" "}
-          <a href="/how-to-calculate-your-destiny-matrix/">how to calculate your destiny matrix</a>{" "}
-          walks one birth date line by line.
-        </p>
+        {content.faq?.length ? (
+          <Section id="faq" title="Frequently asked questions">
+            <Faq items={content.faq} />
+            {/* The back-link lives inside the FAQ section so every pair of
+                same-level sections stays one spacing token apart. */}
+            <p className="ss-legal-back">
+              Want to check the arithmetic behind every number?{" "}
+              <a href="/methodology/">Arcana calculation methods</a> works the whole sum by hand, and{" "}
+              <a href="/how-to-calculate-your-destiny-matrix/">how to calculate your destiny matrix</a>{" "}
+              walks one birth date line by line.
+            </p>
+          </Section>
+        ) : null}
         {closings.map((section) => (
           <Closing
             key={section.id}

@@ -37,7 +37,17 @@
     {
       "id": "worked-example",
       "title": "A real worked example: the sample pair",
-      "body": "The calculator's editable sample is a real pair: 22 December 1964 and 5 April 1983. Each partner's corners reduce from their own date, and the together column adds the two charts position by position before reducing the sum. Press Compare our dates and the same figures come back, each with its name and a one-line meaning beside it; the single-chart arithmetic behind every figure is worked by hand, step by step, in the [arcana calculation methods](/methodology/) guide."
+      "body": "The calculator's editable sample is a real pair: 22 December 1964 and 5 April 1983. Each partner's corners reduce from their own date, and the together column adds the two charts position by position before reducing the sum. Press Compare our dates and the same figures come back, each with its name and a one-line meaning beside it; the single-chart arithmetic behind every figure is worked by hand, step by step, in the [arcana calculation methods](/methodology/) guide.",
+      "table": {
+        "caption": "The sample pair worked by the engine: 22 December 1964 and 5 April 1983",
+        "columns": ["Line", "22 Dec 1964", "5 Apr 1983", "Together"],
+        "rows": [
+          { "cells": ["Centre (E)", "9 · The Hermit", "6 · The Lovers", "6 · The Lovers"] },
+          { "cells": ["Love line", "18-11-11", "9-9-18", "9-20-11"] },
+          { "cells": ["Money line", "11-22-11", "18-9-9", "11-4-20"] },
+          { "cells": ["Karmic tail", "18-9-9", "9-12-3", "9-21-12"] }
+        ]
+      }
     },
     {
       "id": "worth-comparing",
@@ -60,7 +70,17 @@
           "title": "The money lines and the karmic tail",
           "body": "For flatmates, business partners or couples merging finances, the pair's money line (11-4-20 here) and the shared karmic tail code 9-21-12 describe how the two of you handle obligations together."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The four comparisons, in reading order",
+        "columns": ["Comparison", "What it answers", "In the sample pair"],
+        "rows": [
+          { "cells": ["The centres (E)", "Do both people want the same kind of life?", "The Hermit (9) meets The Lovers (6)"] },
+          { "cells": ["The base corners (D)", "Where day-to-day friction comes from", "Each partner's own bottom corners"] },
+          { "cells": ["The love lines", "The number most compatibility readings quote", "18-11-11 · 9-9-18 → pair 9-20-11"] },
+          { "cells": ["Money line and karmic tail", "How the two of you handle obligations together", "Money line 11-4-20 · tail 9-21-12"] }
+        ]
+      }
     },
     {
       "id": "reading-alignment",

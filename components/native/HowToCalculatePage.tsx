@@ -37,20 +37,28 @@ export default function HowToCalculatePage({ content }: NativeRouteProps) {
         <Section id="intro" level={1} title={content.h1} lead={content.heroText}>
           <CtaRow ctas={content.ctas} />
         </Section>
-        {sections.map((section) => (
-          <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-            {section.items?.length ? (
-              <Cards>
-                {section.items.map((item) => (
-                  <article key={item.title} className="ss-method-card">
-                    <h3>{item.title}</h3>
-                    <p>{inline(item.body)}</p>
-                  </article>
-                ))}
-              </Cards>
-            ) : null}
-          </Section>
-        ))}
+        {sections.map((section) => {
+          // The long-lead reading finding: a body of more than one paragraph
+          // keeps its first paragraph as the section lead and the rest follow
+          // as plain paragraphs in the section body, so the block stays
+          // scannable with every fact kept.
+          const paragraphs = (section.body ?? "").split(/\n{2,}/);
+          return (
+            <Section key={section.id} id={section.id} title={section.title} lead={paragraphs[0]}>
+              {paragraphs.length > 1 ? paragraphs.slice(1).join("\n\n") : null}
+              {section.items?.length ? (
+                <Cards>
+                  {section.items.map((item) => (
+                    <article key={item.title} className="ss-method-card">
+                      <h3>{item.title}</h3>
+                      <p>{inline(item.body)}</p>
+                    </article>
+                  ))}
+                </Cards>
+              ) : null}
+            </Section>
+          );
+        })}
         {content.faq?.length ? (
           <Section id="faq" title="Frequently asked questions">
             <Faq items={content.faq} />
