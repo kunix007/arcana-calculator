@@ -31,7 +31,9 @@ export default function DestinyMatrixPage({ content }: NativeRouteProps) {
   const t = uiStringsFor();
   const sections = content.sections ?? [];
   const withBody = sections.filter((s) => (s.steps?.length ?? 0) > 0 || (s.items?.length ?? 0) > 0);
-  const closings = sections.filter((s) => (s.steps?.length ?? 0) === 0 && (s.items?.length ?? 0) === 0);
+  const closings = sections.filter(
+    (s) => (s.steps?.length ?? 0) === 0 && (s.items?.length ?? 0) === 0 && s.id !== "faq",
+  );
   const ctas = content.ctas ?? [];
   const primary = ctas[0];
   const secondary = ctas[1];
