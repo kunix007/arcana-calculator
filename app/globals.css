@@ -132,8 +132,7 @@ summary {
 .ss-skip {
   position: fixed;
   top: 10px;
-  left: 0;
-  transform: translateX(calc(-100% - 24px));
+  left: 16px;
   z-index: 60;
   background: var(--accent, #1f6f5b);
   color: #f4f7f4;
@@ -141,9 +140,19 @@ summary {
   padding: 10px 16px;
   border-radius: 8px;
   text-decoration: none;
+  /* Hidden where it stands, not off-canvas: a fixed box translated past the
+     viewport edge reads as overflow beyond the viewport (post-launch finding).
+     The clip keeps the link's own box on-screen until focus expands it. */
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .ss-skip:focus-visible {
-  transform: none;
+  inline-size: auto;
+  block-size: auto;
+  clip-path: none;
   outline: 2px solid #c4a35a;
   outline-offset: 3px;
 }
@@ -737,7 +746,11 @@ main > .ss-section.ss-band {
   padding-block: 0;
 }
 main > .ss-section.ss-band > .ss-container {
-  padding: calc(var(--ss-section) - var(--ss-gutter)) var(--ss-section);
+  padding-block: calc(var(--ss-section) - var(--ss-gutter));
+  /* Text on the same left edge as the reading sections beside it (post-launch
+     finding): the frame's 64rem reading column, centred on the feature track,
+     as inline padding on the container that hugs the track's left edge. */
+  padding-inline: max(0px, calc((100% - 64rem) / 2));
   margin-block: var(--ss-gutter);
 }
 main > .ss-section:has(+ .ss-section.ss-band) {
@@ -928,12 +941,6 @@ main > .ss-section + .ss-legal-back {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     transform: none !important;
-  }
-  .ss-skip {
-    left: calc(-100% - 24px);
-  }
-  .ss-skip:focus-visible {
-    left: 0;
   }
 }
 
