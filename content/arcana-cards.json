@@ -1,0 +1,167 @@
+{
+  "title": "Major Arcana Cards: All 22 Numbers & Meanings",
+  "description": "All 22 major arcana cards with their numbers, Rider Waite Smith names and one-line meanings, plus how each arcana number is derived from a birth date.",
+  "h1": "The 22 Major Arcana Cards: Numbers and Meanings",
+  "heroText": "The major arcana are the 22 named cards of the Rider–Waite–Smith tarot deck, numbered 1 The Magician through 22 The Fool, and every number between 1 and 22 carries exactly one card and one meaning. Arcana Calculator reads birth dates through these numbers: a destiny matrix chart, a karmic tail and a compatibility chart each land on positions in this same list of 22, so once you know the list you can read any chart position the tools produce. Below you will find all 22 cards in number order, the rule that maps a birth date to them, a worked example you can check by hand, and the calculator to run your own date.",
+  "ctas": [
+    {
+      "label": "Open the destiny matrix calculator",
+      "href": "/destiny-matrix-calculator/",
+      "primary": true
+    },
+    {
+      "label": "See the full calculation method",
+      "href": "/methodology/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-are-the-major-arcana",
+      "title": "What the major arcana are",
+      "body": "The major arcana are the 22 trump cards of the Rider–Waite–Smith deck, and unlike the pip cards of a full tarot deck they are not drawn from a shuffled pack here — they are reached by arithmetic. On this site, every calculation is deterministic: the digits of a birth date are summed, one reduction rule is applied, and the resulting number is read as its fixed card. The same date always returns the same cards, on every run, in every tool.\n\nThat one list of 22 carries the whole site. The [destiny matrix calculator](/destiny-matrix-calculator/) fills its chart positions — corners, diagonals, centre and lines — with numbers from 1 to 22. The karmic tail calculator reaches its three numbers the same way, and the compatibility calculator builds both partners' charts from the same list before comparing them. Wherever a chart shows a number, the card beside it comes from the table below."
+    },
+    {
+      "id": "all-22-cards",
+      "title": "All 22 major arcana cards in number order",
+      "body": "This is the complete list the calculators draw from. Numbers 1 to 22 follow the Rider–Waite–Smith ordering exactly, so any number printed on a chart can be looked up here directly.",
+      "items": [
+        {
+          "title": "1 — The Magician",
+          "body": "Focused will, and the skill and resources to act on it."
+        },
+        {
+          "title": "2 — The High Priestess",
+          "body": "Hidden knowledge, intuition, and what is known quietly rather than said."
+        },
+        {
+          "title": "3 — The Empress",
+          "body": "Abundance, growth and nurture; things tended until they flourish."
+        },
+        {
+          "title": "4 — The Emperor",
+          "body": "Structure, authority and stability; order built and held."
+        },
+        {
+          "title": "5 — The Hierophant",
+          "body": "Tradition, teaching and established knowledge passed down."
+        },
+        {
+          "title": "6 — The Lovers",
+          "body": "Choice, partnership, and the alignment of values with actions."
+        },
+        {
+          "title": "7 — The Chariot",
+          "body": "Directed will moving forward, holding opposing forces in harness."
+        },
+        {
+          "title": "8 — Strength",
+          "body": "Gentle courage; patience prevailing where force would fail."
+        },
+        {
+          "title": "9 — The Hermit",
+          "body": "Stepping back to search inward, and the guidance found alone."
+        },
+        {
+          "title": "10 — Wheel of Fortune",
+          "body": "Turning cycles and changing circumstances; what rises and what settles."
+        },
+        {
+          "title": "11 — Justice",
+          "body": "Balance and fair weighing; cause meeting its honest effect."
+        },
+        {
+          "title": "12 — The Hanged Man",
+          "body": "A deliberate pause that turns the world upside down into a new view."
+        },
+        {
+          "title": "13 — Death",
+          "body": "An ending that clears the ground; one phase closing so the next can begin."
+        },
+        {
+          "title": "14 — Temperance",
+          "body": "Moderation and careful blending; opposite parts brought into balance."
+        },
+        {
+          "title": "15 — The Devil",
+          "body": "Attachment and the chains that bind; naming them is the first loosening."
+        },
+        {
+          "title": "16 — The Tower",
+          "body": "Sudden upheaval; a structure falls so what was hidden stands exposed."
+        },
+        {
+          "title": "17 — The Star",
+          "body": "Hope and renewal; quiet faith after the storm has passed."
+        },
+        {
+          "title": "18 — The Moon",
+          "body": "Uncertainty in half-light; the path between fear and instinct, read slowly."
+        },
+        {
+          "title": "19 — The Sun",
+          "body": "Clarity and vitality; things seen plainly and warmly in daylight."
+        },
+        {
+          "title": "20 — Judgement",
+          "body": "An honest reckoning; the call to rise, review and account for what was lived."
+        },
+        {
+          "title": "21 — The World",
+          "body": "Completion and wholeness; a cycle closed and its lesson carried forward."
+        },
+        {
+          "title": "22 — The Fool",
+          "body": "The open beginning; trust stepping into the unknown without a map."
+        }
+      ]
+    },
+    {
+      "id": "how-numbers-are-derived",
+      "title": "How a birth date becomes an arcana number",
+      "body": "Every arcana number on this site is derived by the same two moves. First, the components of the birth date — the day, the month and the year — are each summed into a number. Second, one reduction rule is applied: a total above 22 is reduced by adding its digits, and a total of 22 or less stays exactly as it is. The final number is then read as its card from the list above.\n\nThe numbering follows the Rider–Waite–Smith deck, the 22-card table cited on the [methodology page](/methodology/), where each method the calculators use is published with its formulas in full. Nothing is drawn at random and nothing is rounded to a single digit: a position landing on 16 is The Tower, not a flattened 7, because in the 22-arcana system the full number carries its own card.\n\nThe three things the calculator requires are simply the day, the month and the year — entered as three separate fields. Everything after that, including every sum shown beside each card on a finished chart, is a derived value you can re-do on paper."
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: 31 December 1991",
+      "body": "This is the sample date the homepage calculator ships with, and the arithmetic is short enough to verify with a pencil. The inputs the calculator takes are three fields — day 31, month 12, year 1991. Everything below is derived from them.",
+      "items": [
+        {
+          "title": "Reduce each part",
+          "body": "The day 31 is above 22, so its digits are added: 3+1 = 4. The month 12 is 22 or less, so it stays 12. The year's digits sum to 1+9+9+1 = 20, which is 22 or less, so it stays 20."
+        },
+        {
+          "title": "Sum the parts",
+          "body": "4 + 12 + 20 = 36. The printed sum on the chart for this date's core position is 36."
+        },
+        {
+          "title": "Apply the rule once more",
+          "body": "36 is above 22, so its digits are added: 3+6 = 9. The result is 9 — The Hermit, card 9 of the list above."
+        },
+        {
+          "title": "Cross-check",
+          "body": "Adding every digit of the whole date in one line gives 3+1+1+2+1+9+9+1 = 27, and 27 above 22 reduces to 2+7 = 9. Both routes land on The Hermit, and the [methodology page](/methodology/) works this same date by hand at every step of every method, so you can compare the working line by line."
+        }
+      ]
+    },
+    {
+      "id": "invalid-dates",
+      "title": "What happens with an impossible date",
+      "body": "A missing or impossible date yields no card. The calculator's button stays inert until all three fields hold a valid date — a real day, a real month and a real year — so a blank field or a day that does not exist in that month simply produces no result rather than a wrong one. No input means no derived value; the rule that protects the worked example above protects your own date too."
+    },
+    {
+      "id": "find-your-card",
+      "title": "Find your own cards",
+      "body": "To see which major arcana your date returns, enter your day, month and year in the [destiny matrix calculator](/destiny-matrix-calculator/). It builds the full chart in your browser — every position with its number, its printed sum and its card name from the list above — free, instantly, with no sign-up and nothing stored. For the full comparison of how each number is calculated across the destiny matrix, the karmic tail, the birth cards and compatibility, read the [methodology page](/methodology/).\n\nThese cards are offered for reflection and entertainment. They describe themes in a system you can audit by hand; they do not predict events or tell you what to do."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does another site give me a single digit instead of a card up to 22?",
+      "answer": "Some calculators reduce every result to the digits 1–9, which collapses 16 The Tower into 7 The Chariot and 11 Justice into 2 The High Priestess. This site keeps the full numbers 1 to 22, matching the Rider–Waite–Smith ordering and the published method on /methodology/, so the two approaches can legitimately disagree."
+    },
+    {
+      "question": "Do the karmic tail and compatibility tools use a different card list?",
+      "answer": "No. Every tool on the site reads from this same list of 22 cards; they differ only in which birth-date components they sum and how many positions they fill, as set out on /methodology/."
+    }
+  ]
+}
