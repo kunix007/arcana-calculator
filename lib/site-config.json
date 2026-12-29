@@ -288,6 +288,17 @@
       "navLabel": "How to Calculate",
       "lastModified": "2026-12-27",
       "canonical": "/how-to-calculate-your-destiny-matrix/"
+    },
+    {
+      "path": "/arcana-cards/",
+      "contentKey": "arcana-cards",
+      "role": "guide",
+      "title": "Major Arcana Cards: All 22 Numbers & Meanings",
+      "description": "All 22 major arcana cards with their numbers, Rider Waite Smith names and one-line meanings, plus how each arcana number is derived from a birth date.",
+      "index": true,
+      "navLabel": "Major Arcana Cards",
+      "lastModified": "2026-12-29",
+      "canonical": "/arcana-cards/"
     }
   ],
   "nav": [
@@ -331,6 +342,10 @@
         {
           "label": "How to Calculate",
           "href": "/how-to-calculate-your-destiny-matrix/"
+        },
+        {
+          "label": "Major Arcana Cards",
+          "href": "/arcana-cards/"
         }
       ]
     }
@@ -982,6 +997,10 @@
         {
           "label": "Methodology",
           "href": "/methodology/"
+        },
+        {
+          "label": "Major Arcana Cards",
+          "href": "/arcana-cards/"
         }
       ]
     },
