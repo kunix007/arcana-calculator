@@ -141,15 +141,17 @@ summary {
   border-radius: 8px;
   text-decoration: none;
   /* Hidden where it stands, not off-canvas and not shrunk: a box translated
-     past the viewport edge reads as overflow (earlier finding), and a 1px box
-     clipped its own label by 88px (post-launch finding). The link keeps its
-     natural, word-sized box fully on-screen; clip-path alone hides it until
-     focus reveals it. */
-  clip-path: inset(50%);
+     past the viewport edge reads as overflow (earlier finding), a 1px box
+     clipped its own label by 88px (post-launch finding), and clip-path left
+     the resting label under the brand logo, which the hit-test read as
+     covered (re-check finding). Opacity hides the link without moving or
+     clipping its natural box — the link keeps its natural, word-sized box
+     fully on-screen — and focus reveals it in place. */
+  opacity: 0;
   white-space: nowrap;
 }
 .ss-skip:focus-visible {
-  clip-path: none;
+  opacity: 1;
   outline: 2px solid #c4a35a;
   outline-offset: 3px;
 }
@@ -702,6 +704,20 @@ input.ss-hint,
 .ss-points > li,
 .ss-cards > li {
   box-shadow: none;
+}
+/* Reading cards (the method and guide pages) keep a readable measure: three
+   or four columns at 1440px squeezed their paragraphs to about 32 characters
+   a line, and a long card beside short ones left its column two-thirds empty.
+   Two columns, with a row's leftover card taking the full width, keep every
+   line inside the 45-90 character band and give the long card a row of its
+   own below the short pair. */
+@container (min-width: 56rem) {
+  .ss-cards:has(> .ss-method-card):is([data-columns="3"], [data-columns="4"]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ss-cards:has(> .ss-method-card)[data-odd] > :last-child {
+    grid-column: 1 / -1;
+  }
 }
 .ss-points > li .ss-point span {
   color: var(--page-muted);
