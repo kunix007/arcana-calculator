@@ -140,17 +140,19 @@ summary {
   padding: 10px 16px;
   border-radius: 8px;
   text-decoration: none;
-  /* Hidden where it stands, not off-canvas and not shrunk: a box translated
-     past the viewport edge reads as overflow (earlier finding), a 1px box
-     clipped its own label by 88px (post-launch finding), and clip-path left
-     the resting label under the brand logo, which the hit-test read as
-     covered (re-check finding). Opacity hides the link without moving or
-     clipping its natural box — the link keeps its natural, word-sized box
-     fully on-screen — and focus reveals it in place. */
-  opacity: 0;
   white-space: nowrap;
+  /* Off-screen until focused, without transforms: a box translated past the
+     viewport edge read as overflow (earlier finding), a 1px box clipped its
+     own label by 88px (post-launch finding), clip-path left the resting label
+     under the brand logo, which the hit-test read as covered (re-check
+     finding), and an opacity-hidden box still stood on-screen over the header
+     home link (phone re-check finding). Resting off-screen moves the whole
+     natural, word-sized box out of the header, and focus brings it back. */
+  left: -10000px;
 }
+.ss-skip:focus,
 .ss-skip:focus-visible {
+  left: 16px;
   opacity: 1;
   outline: 2px solid #c4a35a;
   outline-offset: 3px;
