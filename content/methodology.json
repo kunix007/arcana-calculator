@@ -16,6 +16,11 @@
   ],
   "sections": [
     {
+      "id": "short-answer",
+      "title": "The short answer: what an arcana calculator does",
+      "body": "An arcana calculator turns a birth date into cards of the 22 major arcana by arithmetic alone. It adds the digits of your date, applies one reduction rule — a total above 22 is reduced by adding its digits, a total of 22 or less stays exactly as it is — and reads each resulting number as its fixed card, from 1 The Magician to 22 The Fool. Nothing is random, nothing is drawn from a shuffled deck, and nothing is interpreted halfway through: the same date always produces the same chart, and every step can be re-done on paper in a minute.\n\nOn this site the [birthday arcana calculator](/) works the two birth-card methods side by side and prints the digit sums beside each card, and the [destiny matrix chart calculator](/destiny-matrix-calculator/) builds all 22 chart positions from the same date — corners, diagonals, centre and lines — each with its number and card name. Both run entirely in your browser, need no sign-up and store nothing, so the cards you see are exactly the cards the methods on this page describe, checkable line by line.\n\nThat is the short answer. The rest of this page sets out the arithmetic itself, method by method, and finishes with the yearly arcana — the one number on the page you work out by hand."
+    },
+    {
       "id": "numbering",
       "title": "Numbers 1 to 22, and the names they carry",
       "body": "Every arcana calculation on this site produces a number between 1 and 22, and each number carries one fixed name from the [Rider–Waite–Smith deck](https://en.wikipedia.org/wiki/Rider-Waite_tarot_deck): 1 The Magician, 2 The High Priestess, 3 The Empress, 4 The Emperor, 5 The Hierophant, 6 The Lovers, 7 The Chariot, 8 Strength, 9 The Hermit, 10 Wheel of Fortune, 11 Justice, 12 The Hanged Man, 13 Death, 14 Temperance, 15 The Devil, 16 The Tower, 17 The Star, 18 The Moon, 19 The Sun, 20 Judgement, 21 The World, 22 The Fool.\\n\\nThe arithmetic never produces anything outside this range, and a number is never renamed or treated as zero: a position that lands on 9 is read as The Hermit, a position on 16 as The Tower.\\n\\nEverything else on this page is about how those numbers are made."
@@ -47,14 +52,54 @@
       ],
       "table": {
         "caption": "The reduction rule at a glance",
-        "columns": ["Total", "What happens", "Becomes"],
+        "columns": [
+          "Total",
+          "What happens",
+          "Becomes"
+        ],
         "rows": [
-          { "cells": ["31 (a day)", "above 22: 3+1 = 4", "4, The Emperor"] },
-          { "cells": ["26 (a year's digit sum)", "above 22: 2+6 = 8", "8, Strength"] },
-          { "cells": ["36 (a corner total)", "above 22: 3+6 = 9", "9, The Hermit"] },
-          { "cells": ["17 (a day)", "22 or less: it stays", "17, The Star"] },
-          { "cells": ["12 (a month)", "22 or less: it stays", "12, The Hanged Man"] },
-          { "cells": ["20 (a year's digit sum)", "22 or less: it stays", "20, Judgement"] }
+          {
+            "cells": [
+              "31 (a day)",
+              "above 22: 3+1 = 4",
+              "4, The Emperor"
+            ]
+          },
+          {
+            "cells": [
+              "26 (a year's digit sum)",
+              "above 22: 2+6 = 8",
+              "8, Strength"
+            ]
+          },
+          {
+            "cells": [
+              "36 (a corner total)",
+              "above 22: 3+6 = 9",
+              "9, The Hermit"
+            ]
+          },
+          {
+            "cells": [
+              "17 (a day)",
+              "22 or less: it stays",
+              "17, The Star"
+            ]
+          },
+          {
+            "cells": [
+              "12 (a month)",
+              "22 or less: it stays",
+              "12, The Hanged Man"
+            ]
+          },
+          {
+            "cells": [
+              "20 (a year's digit sum)",
+              "22 or less: it stays",
+              "20, Judgement"
+            ]
+          }
         ]
       }
     },
@@ -82,10 +127,26 @@
       ],
       "table": {
         "caption": "Both methods on 31 December 1991, side by side",
-        "columns": ["Method", "Working", "Result"],
+        "columns": [
+          "Method",
+          "Working",
+          "Result"
+        ],
         "rows": [
-          { "cells": ["Method 1: whole-date sum", "3+1+1+2+1+9+9+1 = 27 → 2+7", "9, The Hermit"] },
-          { "cells": ["Method 2: part-by-part sum", "4 + 12 + 20 = 36 → 3+6", "9, The Hermit"] }
+          {
+            "cells": [
+              "Method 1: whole-date sum",
+              "3+1+1+2+1+9+9+1 = 27 → 2+7",
+              "9, The Hermit"
+            ]
+          },
+          {
+            "cells": [
+              "Method 2: part-by-part sum",
+              "4 + 12 + 20 = 36 → 3+6",
+              "9, The Hermit"
+            ]
+          }
         ]
       }
     },
@@ -132,13 +193,124 @@
       ],
       "table": {
         "caption": "The karmic tail of 31 December 1991, position by position",
-        "columns": ["Position", "Working", "Result"],
+        "columns": [
+          "Position",
+          "Working",
+          "Result"
+        ],
         "rows": [
-          { "cells": ["Left tail", "bottom-left corner 20 + bottom diagonal 11 = 31 → 3+1", "4, The Emperor"] },
-          { "cells": ["Right tail", "bottom-right corner 9 + bottom diagonal 11 = 20, 22 or less: it stays", "20, Judgement"] },
-          { "cells": ["Middle", "left tail 4 + right tail 20 = 24 → 2+4", "6, The Lovers"] }
+          {
+            "cells": [
+              "Left tail",
+              "bottom-left corner 20 + bottom diagonal 11 = 31 → 3+1",
+              "4, The Emperor"
+            ]
+          },
+          {
+            "cells": [
+              "Right tail",
+              "bottom-right corner 9 + bottom diagonal 11 = 20, 22 or less: it stays",
+              "20, Judgement"
+            ]
+          },
+          {
+            "cells": [
+              "Middle",
+              "left tail 4 + right tail 20 = 24 → 2+4",
+              "6, The Lovers"
+            ]
+          }
         ]
       }
+    },
+    {
+      "id": "yearly-arcana",
+      "title": "Method 5: the yearly arcana (hand method)",
+      "body": "The yearly arcana is the card of the twelve months from one birthday to the next, and it is a hand method on purpose: the sum is four lines long, needs no tool, and is meant to be reworked each year as the year changes. Where the birth cards and the destiny matrix chart are fixed for life by a date that never changes, the year arcana moves — 2026 gives one card, 2027 another — which is why it stays on paper rather than inside a calculator.\n\nThe method reuses the whole-date sum from Method 1 and adds one ingredient: the digits of the year you are asking about. Add every digit of your full birth date, add every digit of the current year, put the two totals together, and apply the site's one reduction rule — above 22, add the digits; at 22 or less, stop.",
+      "items": [
+        {
+          "title": "Step 1: the birth-date sum",
+          "body": "Write your full birth date as digits and add them all. For 31 December 1991 that is 3+1+1+2+1+9+9+1 = 27 — the same whole-date total Method 1 uses for the birth cards. Carry the raw total forward; do not reduce it yet."
+        },
+        {
+          "title": "Step 2: the year sum",
+          "body": "Write the year you are asking about as digits and add them. For 2026 that is 2+0+2+6 = 10. Use the full calendar year itself, never your age in it."
+        },
+        {
+          "title": "Step 3: add the totals, reduce once",
+          "body": "Add the two totals — 27 + 10 = 37 — and apply the reduction rule once: 3+7 = 10. Whatever number survives is the yearly arcana, and the fixed name of that number is the card of the year."
+        },
+        {
+          "title": "When the year runs",
+          "body": "By the birthday convention, the yearly arcana runs from one birthday to the next, so for 31 December 1991 the 2026 card covers December 2025 to December 2026; by the calendar convention it simply covers 2026. Pick one convention and keep it — the arithmetic is identical either way."
+        }
+      ]
+    },
+    {
+      "id": "yearly-example",
+      "title": "Worked example: 31 December 1991 in 2026",
+      "body": "Here is the whole hand method on one date, the site's sample date, asked about 2026. Take 31 December 1991, write the date out digit by digit, write the year out digit by digit, add in two stages and reduce once. The whole working fits in the margin of a notebook page.",
+      "items": [
+        {
+          "title": "The birth-date digits",
+          "body": "3 + 1 + 1 + 2 + 1 + 9 + 9 + 1 = 27. This is the same 27 that Method 1 reduces to 9, The Hermit — but the yearly arcana does not reduce it here; the raw total carries forward."
+        },
+        {
+          "title": "The year digits",
+          "body": "2 + 0 + 2 + 6 = 10. The year sum already sits at 22 or less, so the reduction rule leaves it exactly as it is."
+        },
+        {
+          "title": "Combine and reduce once",
+          "body": "27 + 10 = 37, which is above 22, so one pass of digit-adding: 3 + 7 = 10. The yearly arcana of 31 December 1991 in 2026 is 10, Wheel of Fortune."
+        },
+        {
+          "title": "Why the raw total is kept",
+          "body": "Reducing the birth date to 9 first would give 9 + 10 = 19, Judgement — a different card from a different method. The hand method keeps the unreduced total for the same reason Method 1 does: the full sum carries more of the date into the result."
+        }
+      ],
+      "table": {
+        "caption": "The yearly arcana of 31 December 1991 in 2026, line by line",
+        "columns": [
+          "Stage",
+          "Working",
+          "Running total"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Birth-date digits",
+              "3+1+1+2+1+9+9+1",
+              "27"
+            ]
+          },
+          {
+            "cells": [
+              "Year digits",
+              "2+0+2+6",
+              "10"
+            ]
+          },
+          {
+            "cells": [
+              "Combined",
+              "27 + 10 = 37",
+              "37"
+            ]
+          },
+          {
+            "cells": [
+              "Reduced once",
+              "3+7 = 10; 10 is 22 or less, so it stops",
+              "10, Wheel of Fortune"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "yearly-arcana-10",
+      "title": "What yearly arcana 10 means",
+      "body": "Yearly arcana 10 is Wheel of Fortune: the card of cycles, turning points and things coming round again. In the fixed numbering this site uses, 10 sits between The Hermit (9) and Justice (11), and its meaning is read from the number itself — a wheel, a cycle, a year in which the direction of travel changes rather than simply continues. When the hand method lands on 10, the card is Wheel of Fortune for every date that produces it; the card belongs to the number, not to the person.\n\nRead as a year, yearly arcana 10 points at movement already in motion: a phase that ends so another can begin, luck that turns, a situation that comes back around to be handled differently this time. The useful reading is practical — notice what in the year is cyclical (habits, offers, work rhythms, returning people) and decide which cycles are worth stepping back into and which are best let pass.\n\nThe method generalises the same way every year. In 2027 the year digits give 2+0+2+7 = 11, so the same birth date produces 27 + 11 = 38, and 3+8 = 11, Justice — a different card for the next year, from the same four lines of arithmetic. That is the point of a hand method: when the year changes, you change one number and work it again.\n\nOne caution belongs with every card on this site and doubly with a card you worked out by hand: the arithmetic is checkable — the digits of 31 December 1991 and 2026 genuinely sum to a 10 — but what Wheel of Fortune says about a year is a prompt for reflection, not a forecast of events. Work the sum, read the card, and treat it as a lens, not a verdict."
     }
   ],
   "faq": [
