@@ -140,18 +140,15 @@ summary {
   padding: 10px 16px;
   border-radius: 8px;
   text-decoration: none;
-  /* Hidden where it stands, not off-canvas: a fixed box translated past the
-     viewport edge reads as overflow beyond the viewport (post-launch finding).
-     The clip keeps the link's own box on-screen until focus expands it. */
-  inline-size: 1px;
-  block-size: 1px;
-  overflow: hidden;
+  /* Hidden where it stands, not off-canvas and not shrunk: a box translated
+     past the viewport edge reads as overflow (earlier finding), and a 1px box
+     clipped its own label by 88px (post-launch finding). The link keeps its
+     natural, word-sized box fully on-screen; clip-path alone hides it until
+     focus reveals it. */
   clip-path: inset(50%);
   white-space: nowrap;
 }
 .ss-skip:focus-visible {
-  inline-size: auto;
-  block-size: auto;
   clip-path: none;
   outline: 2px solid #c4a35a;
   outline-offset: 3px;
