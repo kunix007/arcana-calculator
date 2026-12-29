@@ -23,7 +23,7 @@
     {
       "id": "inputs",
       "title": "Three inputs, everything else derived",
-      "body": "Separate what you supply from what the method makes. The only inputs are three numbers: the day, the month and the year of birth. Nothing else — no time of day, no place.\\n\\nEvery arcana number on the finished chart on the finished chart is derived from those three and then decoded, meaning each result is a number from 1 to 22 mapped to its fixed card name.\\n\\nThe consequence is strict: an incomplete or unknown date produces no derived result. On the destiny matrix calculator this is visible behaviour — the calculate button stays inert until all three fields are filled, and an invalid date yields no chart. If you are missing part of your date, there is nothing to calculate, and no substitute value should ever be guessed."
+      "body": "Separate what you supply from what the method makes. Everything supplied comes from that one birth date, and nothing else enters the arithmetic — no time of day, no place.\\n\\nEvery arcana number on the finished chart on the finished chart is derived from those three and then decoded, meaning each result is a number from 1 to 22 mapped to its fixed card name.\\n\\nThe consequence is strict: an incomplete or unknown date produces no derived result. On the destiny matrix calculator this is visible behaviour — the calculate button stays inert until all three fields are filled, and an invalid date yields no chart. If you are missing part of your date, there is nothing to calculate, and no substitute value should ever be guessed."
     },
     {
       "id": "steps",
