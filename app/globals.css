@@ -721,6 +721,16 @@ input.ss-hint,
     grid-column: 1 / -1;
   }
 }
+/* In the reading layout (text in the measure column beside the page's index)
+   the card set sits inside that narrow column: two columns there squeeze a
+   card body back down to about 22 characters a line. Below a full-width
+   container the reading cards keep one column, where the body again fills
+   the 45-90 character band. */
+@container (max-width: 55.99rem) {
+  .ss-cards:has(> .ss-method-card):not([data-columns="1"]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 .ss-points > li .ss-point span {
   color: var(--page-muted);
 }

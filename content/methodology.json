@@ -230,7 +230,7 @@
       "items": [
         {
           "title": "Step 1: the birth-date sum",
-          "body": "Write your full birth date as digits and add them all. For 31 December 1991 that is 3+1+1+2+1+9+9+1 = 27 — the same whole-date total Method 1 uses for the birth cards. Carry the raw total forward; do not reduce it yet."
+          "body": "Use the whole-date sum from Method 1: for 31 December 1991 that is 3+1+1+2+1+9+9+1 = 27 — the same total the birth cards use. Carry the raw total forward; do not reduce it yet."
         },
         {
           "title": "Step 2: the year sum",
