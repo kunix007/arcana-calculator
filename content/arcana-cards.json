@@ -161,7 +161,7 @@
     },
     {
       "question": "Do the karmic tail and compatibility tools use a different card list?",
-      "answer": "No. Every tool on the site reads from this same list of 22 cards; they differ only in which birth-date components they sum and how many positions they fill, as set out on /methodology/."
+      "answer": "No. Every tool on the site reads from this same list of 22 cards; they differ only in which birth-date components they sum and how many positions they fill, as set out on /methodology/. The [karmic tail calculator](/karmic-tail-calculator/), for instance, fills only the three tail positions, which makes its output the shortest of the tools to verify against this list by hand."
     }
   ]
 }

@@ -86,7 +86,7 @@
         },
         {
           "title": "Karmic tail: three positions from the bottom edge",
-          "body": "Each outer tail position is the reduced sum of the bottom corner above it and the bottom diagonal; the middle position is the two outer tails summed and reduced once more. From the example: left 20+11 = 31 → 3+1 = 4, The Emperor; right 9+11 = 20, Judgement; middle 4+20 = 24 → 2+4 = 6, The Lovers. The tail reads 4 · 6 · 20, and [the karmic tail calculator](/karmic-tail-calculator/) prints exactly these three positions with their sums, so the tail is the easiest place to cross-check a hand calculation."
+          "body": "Each outer tail position is the reduced sum of the bottom corner above it and the bottom diagonal; the middle position is the two outer tails summed and reduced once more. From the example: left 20+11 = 31 → 3+1 = 4, The Emperor; right 9+11 = 20, Judgement; middle 4+20 = 24 → 2+4 = 6, The Lovers. The tail reads 4 · 6 · 20, and [the karmic tail calculator](/karmic-tail-calculator/) prints exactly these three positions with their sums, so the tail is the easiest place to cross-check a hand calculation. Write your own three positions down first, then run them through the [karmic tail calculator](/karmic-tail-calculator/) to confirm each sum before you build the rest of the chart on top of them."
         }
       ]
     },
