@@ -118,7 +118,7 @@
     {
       "id": "how-numbers-are-derived",
       "title": "How a birth date becomes an arcana number",
-      "body": "Every arcana number on this site is derived by the same two moves. First, the components of the birth date — the day, the month and the year — are each summed into a number. Second, one reduction rule is applied: a total above 22 is reduced by adding its digits, and a total of 22 or less stays exactly as it is. The final number is then read as its card from the list above.\n\nThe numbering follows the Rider–Waite–Smith deck, the 22-card table cited on the [methodology page](/methodology/), where each method the calculators use is published with its formulas in full. Nothing is drawn at random and nothing is rounded to a single digit: a position landing on 16 is The Tower, not a flattened 7, because in the 22-arcana system the full number carries its own card.\n\nThe three things the calculator requires are simply the day, the month and the year — entered as three separate fields. Everything after that, including every sum shown beside each card on a finished chart, is a derived value you can re-do on paper."
+      "body": "Every arcana number on this site is derived by the same two moves. First, the components of the birth date — the day, the month and the year — are each summed into a number. Second, one reduction rule is applied: a total above 22 is reduced by adding its digits, and a total of 22 or less stays exactly as it is. The final number is then read as its card from the list above.\n\nThe numbering follows the Rider–Waite–Smith deck, the 22-card table cited on the [methodology page](/methodology/), where each method the calculators use is published with its formulas in full. Nothing is drawn at random and nothing is rounded to a single digit: a position landing on 16 is The Tower, not a flattened 7, because in the 22-arcana system the full number carries its own card.\n\nEverything the calculator returns, including every sum shown beside each card on a finished chart, is a derived value you can re-do on paper."
     },
     {
       "id": "worked-example",
@@ -146,7 +146,7 @@
     {
       "id": "invalid-dates",
       "title": "What happens with an impossible date",
-      "body": "A missing or impossible date yields no card. The calculator's button stays inert until all three fields hold a valid date — a real day, a real month and a real year — so a blank field or a day that does not exist in that month simply produces no result rather than a wrong one. No input means no derived value; the rule that protects the worked example above protects your own date too."
+      "body": "A missing or impossible date yields no card. The calculator's button stays inert until the date given is a real one — a valid day, month and year — so a blank field or a day that does not exist in that month simply produces no result rather than a wrong one. No input means no derived value; the rule that protects the worked example above protects your own date too."
     },
     {
       "id": "find-your-card",
