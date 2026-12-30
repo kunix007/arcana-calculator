@@ -90,7 +90,8 @@ h3 {
   text-wrap: balance;
 }
 
-p {
+p,
+li {
   text-wrap: pretty;
 }
 
@@ -702,6 +703,7 @@ input.ss-hint,
 .ss-lead {
   color: var(--page-muted);
   max-inline-size: min(var(--ss-lead, 880px), 100%);
+  text-wrap: balance;
 }
 .ss-points > li,
 .ss-cards > li {

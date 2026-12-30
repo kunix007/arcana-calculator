@@ -14,7 +14,7 @@
     {
       "id": "chart-guide",
       "title": "What the chart shows",
-      "body": "The matrix of destiny chart is an eight-pointed map of arcana numbers built from your date alone. The calculator draws the whole octagram from the day, month and year you enter, lists your main lines under it — each as three numbers with the card names beside them — and finishes with every one of the 22 positions in a single list you can check against the arithmetic.",
+      "body": "The matrix of destiny chart is an eight-pointed map of arcana numbers built from your date alone. The calculator draws the whole octagram from the day, month and year you enter, lists your main lines under it — each as three numbers with the card names beside them — and finishes with every one of the 22 positions in a single list you can check against the arithmetic. Where a hand calculation prints only the finished numbers, the destiny matrix calculator shows the intermediate sum beside each position, so every step can be checked as you read.",
       "items": [
         {
           "title": "The four corners",
@@ -41,7 +41,7 @@
     {
       "id": "method",
       "title": "How the 22 positions are calculated",
-      "body": "One rule fills the whole chart: sum the digits, and any total above 22 is reduced again by adding its digits. A total of 22 or less stays as it is. Each reduction, worked number by number with examples you can check, is shown in the [arcana calculation methods](/methodology/) guide.",
+      "body": "One rule fills the whole chart: sum the digits, and any total above 22 is reduced again by adding its digits. A total of 22 or less stays as it is. Each reduction, worked number by number with examples you can check, is shown in the [arcana calculation methods](/methodology/) guide. The destiny matrix calculator applies these five steps in the order listed, so a chart you check against the worked example below matches it position for position.",
       "steps": [
         {
           "title": "Reduce day, month, year",
@@ -88,13 +88,13 @@
     {
       "id": "closing",
       "title": "Build your destiny matrix chart",
-      "body": "Enter your birth date in the calculator at the top of the page and all 22 positions come back at once, ready to check against the worked example above."
+      "body": "Enter your birth date in the calculator at the top of the page and all 22 positions come back at once, ready to check against the worked example above. This destiny matrix calculator is the same engine behind the site's other chart tools, so a position you verify here reads the same on any chart on the site."
     }
   ],
   "faq": [
     {
       "question": "What is a destiny matrix?",
-      "answer": "A 22-position chart of Major Arcana numbers derived from your birth date, a form of birth date numerology. Each position sits on a line with a theme: personality, love, money, purpose and the karmic tail. It is read as a map of recurring patterns, not as a forecast."
+      "answer": "A 22-position chart of Major Arcana numbers derived from your birth date, a form of birth date numerology. Each position sits on a line with a theme: personality, love, money, purpose and the karmic tail. It is read as a map of recurring patterns, not as a forecast. A destiny matrix calculator lays all 22 out at once, which is what lets the chart be read as one picture rather than a list of separate numbers."
     },
     {
       "question": "Do I need my birth time or place?",

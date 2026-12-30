@@ -56,6 +56,9 @@ export default function MethodologyPage({ content }: NativeRouteProps) {
       <main id="main">
         <Section id="intro" level={1} title={content.h1} lead={content.heroText}>
           <CtaRow ctas={content.ctas} />
+          <p className="ss-legal-updated">
+            Last updated: <time dateTime="2026-12-24">24 December 2026</time>
+          </p>
         </Section>
         {sections.map((section) => {
           // The long-lead reading finding: a body of more than one paragraph

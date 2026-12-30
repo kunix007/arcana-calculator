@@ -18,12 +18,12 @@
     {
       "id": "what-are-the-major-arcana",
       "title": "What the major arcana are",
-      "body": "The major arcana are the 22 trump cards of the Rider–Waite–Smith deck, and unlike the pip cards of a full tarot deck they are not drawn from a shuffled pack here — they are reached by arithmetic. On this site, every calculation is deterministic: the digits of a birth date are summed, one reduction rule is applied, and the resulting number is read as its fixed card. The same date always returns the same cards, on every run, in every tool.\n\nThat one list of 22 carries the whole site. The [destiny matrix calculator](/destiny-matrix-calculator/) fills its chart positions — corners, diagonals, centre and lines — with numbers from 1 to 22. [The karmic tail calculator](/karmic-tail-calculator/) reaches its three numbers the same way, and the compatibility calculator builds both partners' charts from the same list before comparing them. Wherever a chart shows a number, the card beside it comes from the table below."
+      "body": "The major arcana are the 22 trump cards of the Rider–Waite–Smith deck, and unlike the pip cards of a full tarot deck they are not drawn from a shuffled pack here — they are reached by arithmetic. On this site, every calculation is deterministic: the digits of a birth date are summed, one reduction rule is applied, and the resulting number is read as its fixed card. The same date always returns the same cards, on every run, in every tool.\n\nThat one list of 22 carries the whole site. The [destiny matrix calculator](/destiny-matrix-calculator/) fills its chart positions — corners, diagonals, centre and lines — with numbers from 1 to 22. [The karmic tail calculator](/karmic-tail-calculator/) reaches its three numbers the same way, and the compatibility calculator builds both partners' charts from the same list before comparing them. Wherever a chart shows a number, the card beside it comes from the table below. A full Rider–Waite–Smith deck holds 56 minor arcana cards alongside them, but a destiny matrix chart never touches the minors: only the 22 major arcana cards appear."
     },
     {
       "id": "all-22-cards",
       "title": "All 22 major arcana cards in number order",
-      "body": "This is the complete list the calculators draw from. Numbers 1 to 22 follow the Rider–Waite–Smith ordering exactly, so any number printed on a chart can be looked up here directly.",
+      "body": "This is the complete list the calculators draw from. Numbers 1 to 22 follow the Rider–Waite–Smith ordering exactly, so any number printed on a chart can be looked up here directly. Charts cross-reference it directly: a position printing 16 can be checked against the major arcana cards below without leaving the page.",
       "items": [
         {
           "title": "1 — The Magician",
@@ -118,7 +118,7 @@
     {
       "id": "how-numbers-are-derived",
       "title": "How a birth date becomes an arcana number",
-      "body": "Every arcana number on this site is derived by the same two moves. First, the components of the birth date — the day, the month and the year — are each summed into a number. Second, one reduction rule is applied: a total above 22 is reduced by adding its digits, and a total of 22 or less stays exactly as it is. The final number is then read as its card from the list above.\n\nThe numbering follows the Rider–Waite–Smith deck, the 22-card table cited on the [methodology page](/methodology/), where each method the calculators use is published with its formulas in full. Nothing is drawn at random and nothing is rounded to a single digit: a position landing on 16 is The Tower, not a flattened 7, because in the 22-arcana system the full number carries its own card.\n\nEverything the calculator returns, including every sum shown beside each card on a finished chart, is a derived value you can re-do on paper."
+      "body": "Every arcana number on this site is derived by the same two moves. First, the components of the birth date — the day, the month and the year — are each summed into a number. Second, one reduction rule is applied: a total above 22 is reduced by adding its digits, and a total of 22 or less stays exactly as it is. The final number is then read as its card from the list above.\n\nThe numbering follows the Rider–Waite–Smith deck, the 22-card table cited on the [methodology page](/methodology/), where each method the calculators use is published with its formulas in full. Nothing is drawn at random and nothing is rounded to a single digit: a position landing on 16 is The Tower, not a flattened 7, because in the 22-arcana system the full number carries its own card. Because the major arcana cards are numbered consecutively, every sum reduces digit by digit and still lands on a valid card — there are no gaps between 1 and 22 to fall into.\n\nEverything the calculator returns, including every sum shown beside each card on a finished chart, is a derived value you can re-do on paper."
     },
     {
       "id": "worked-example",
@@ -146,12 +146,12 @@
     {
       "id": "invalid-dates",
       "title": "What happens with an impossible date",
-      "body": "A missing or impossible date yields no card. The calculator's button stays inert until the date given is a real one — a valid day, month and year — so a blank field or a day that does not exist in that month simply produces no result rather than a wrong one. No input means no derived value; the rule that protects the worked example above protects your own date too."
+      "body": "A missing or impossible date yields no card. The calculator's button stays inert until the date given is a real one — a valid day, month and year — so a blank field or a day that does not exist in that month simply produces no result rather than a wrong one. No input means no derived value; the rule that protects the worked example above protects your own date too. None of the major arcana cards is ever substituted for a missing input, because an invented card would corrupt all twenty-two positions of the chart at once."
     },
     {
       "id": "find-your-card",
       "title": "Find your own cards",
-      "body": "To see which major arcana your date returns, enter your day, month and year in the [destiny matrix calculator](/destiny-matrix-calculator/). It builds the full chart in your browser — every position with its number, its printed sum and its card name from the list above — free, instantly, with no sign-up and nothing stored. For the full comparison of how each number is calculated across the destiny matrix, the karmic tail, the birth cards and compatibility, read the [methodology page](/methodology/).\n\nThese cards are offered for reflection and entertainment. They describe themes in a system you can audit by hand; they do not predict events or tell you what to do."
+      "body": "To see which major arcana your date returns, enter your day, month and year in the [destiny matrix calculator](/destiny-matrix-calculator/). It builds the full chart in your browser — every position with its number, its printed sum and its card name from the list above — free, instantly, with no sign-up and nothing stored. A date returns several major arcana cards at once — corners, diagonals, centre and lines — rather than one card for the day, which is why the chart is read as a whole. For the full comparison of how each number is calculated across the destiny matrix, the karmic tail, the birth cards and compatibility, read the [methodology page](/methodology/).\n\nThese cards are offered for reflection and entertainment. They describe themes in a system you can audit by hand; they do not predict events or tell you what to do."
     }
   ],
   "faq": [
