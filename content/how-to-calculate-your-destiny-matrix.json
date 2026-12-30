@@ -18,7 +18,7 @@
     {
       "id": "source",
       "title": "Where the formulas come from",
-      "body": "The primary source for everything on this page is the site's methodology page, which publishes the complete method: the 22-arcana numbering table, from 1 The Magician to 22 The Fool with their [Rider–Waite–Smith names](https://en.wikipedia.org/wiki/Rider%E2%80%93Waite%E2%80%93Smith_tarot_deck), and the formula for each position of the chart. The formulas come from the [public 22-arcana specification](https://github.com/Akarishiki233/destiny-matrix-22-arcana-spec) that page documents, together with its digit-reduction table. The specification is also the complete answer to how to calculate destiny matrix numbers by hand: take its numbering table, its digit-reduction rule and the position formulas, and nothing in the steps below goes beyond it.\\n\\nOne distinction runs through the whole page: the methodology page records documented intent, while every claim here about what the calculator does — what its button accepts, what it refuses, what it prints — is verified behaviour observed on the live tool.\\n\\nWhen the two ever disagree, that is a bug to report, not a matter of interpretation."
+      "body": "The primary source for everything on this page is the site's methodology page, which publishes the complete method: the 22-arcana numbering table, from 1 The Magician to 22 The Fool with their [Rider–Waite–Smith names](https://en.wikipedia.org/wiki/Rider%E2%80%93Waite%E2%80%93Smith_tarot_deck), and the formula for each position of the chart. The formulas come from the [public 22-arcana specification](https://github.com/Akarishiki233/destiny-matrix-22-arcana-spec) that page documents, together with its digit-reduction table.\\n\\nOne distinction runs through the whole page: the methodology page records documented intent, while every claim here about what the calculator does — what its button accepts, what it refuses, what it prints — is verified behaviour observed on the live tool.\\n\\nWhen the two ever disagree, that is a bug to report, not a matter of interpretation."
     },
     {
       "id": "inputs",
@@ -28,7 +28,7 @@
     {
       "id": "steps",
       "title": "The method, step by step",
-      "body": "The whole chart is built with additions and one reduction rule, in a fixed order. The units at every step are arcana numbers from 1 to 22 — not single digits, not zodiac signs. Learning how to calculate destiny matrix positions is therefore two skills — summing the right neighbours in the right order, and stopping the reduction at 22 rather than 9.",
+      "body": "The whole chart is built with additions and one reduction rule, in a fixed order. The units at every step are arcana numbers from 1 to 22 — not single digits, not zodiac signs.",
       "items": [
         {
           "title": "Step 1: write the date as three numbers",
@@ -55,7 +55,7 @@
     {
       "id": "worked-example",
       "title": "A fully worked example: 31 December 1991",
-      "body": "This is the date the destiny matrix calculator prefills, so you can compare every line below against what the tool prints. Each addition is shown in full. Keeping the four corner numbers of the finished chart — 4, 12, 20 and 9 on this date — in view while you read the working is the fastest way to see how to calculate destiny matrix values from single date parts.",
+      "body": "This is the date the destiny matrix calculator prefills, so you can compare every line below against what the tool prints. Each addition is shown in full.",
       "items": [
         {
           "title": "The corners",
@@ -93,7 +93,7 @@
     {
       "id": "mistakes",
       "title": "Four mistakes that break a manual calculation",
-      "body": "Almost every wrong hand result comes from one of these. Each has a specific fix. Three of the four trace back to one boundary every guide on how to calculate destiny matrix charts agrees on: reduce above 22, stop at 22 or below.",
+      "body": "Almost every wrong hand result comes from one of these. Each has a specific fix.",
       "items": [
         {
           "title": "Reducing past the valid arcana range",
@@ -116,7 +116,7 @@
     {
       "id": "verification",
       "title": "Check your numbers against the tool",
-      "body": "The destiny matrix calculator is the reference implementation of everything above, and checking your work takes one step: enter your date and compare each printed sum against your paper working, position by position. The check is also the clearest demonstration of how to calculate destiny matrix numbers defensibly: every total the tool prints has a paper twin you can point to. The behaviour to rely on is verified: the example date comes prefilled, and an invalid date produces no chart.\n\nYou can audit the tool the same way before trusting it — enter one valid date and read the chart, then an invalid one and confirm the previous output clears with nothing derived, then a second valid date and confirm the new chart fully replaces the old.\n\nThe form works by keyboard alone, on desktop and on mobile. Once your own chart checks out, the natural next step is comparing two people's charts on the destiny matrix compatibility page, which runs the same audited arithmetic across both dates."
+      "body": "The destiny matrix calculator is the reference implementation of everything above, and checking your work takes one step: enter your date and compare each printed sum against your paper working, position by position. The behaviour to rely on is verified: the example date comes prefilled, and an invalid date produces no chart.\n\nYou can audit the tool the same way before trusting it — enter one valid date and read the chart, then an invalid one and confirm the previous output clears with nothing derived, then a second valid date and confirm the new chart fully replaces the old. A paper working that follows how to calculate destiny matrix positions can be compared, line by line, with the sums the live calculator prints for the same date.\n\nThe form works by keyboard alone, on desktop and on mobile. Once your own chart checks out, the natural next step is comparing two people's charts on the destiny matrix compatibility page, which runs the same audited arithmetic across both dates."
     }
   ],
   "faq": [
