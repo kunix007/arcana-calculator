@@ -42,7 +42,7 @@
       ],
       "copyContractRef": "copy:4ab49fd1c2081f402d9d7f7d49466251804883e71080138494f06b5713898e16",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
+      "lastModified": "2027-01-01"
     },
     {
       "path": "/destiny-matrix-calculator/",
@@ -1035,6 +1035,7 @@
   "contactEmail": "hello@arcanacalculator.dev",
   "analyticsTags": {
     "ga4": "G-LTZ7T370B4",
+    "clarity": "101zy2wsa4a",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "arcanacalculator.dev"

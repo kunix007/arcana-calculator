@@ -57,19 +57,19 @@
     {
       "id": "more-tools",
       "title": "Beyond the birth cards",
-      "body": "Every tool on this site takes a birth date and returns its result in the browser, free.",
+      "body": "Just the three tail positions that describe the pattern you are working through, on their own [karmic tail calculator](/karmic-tail-calculator/) page.",
       "items": [
         {
-          "title": "Destiny matrix calculator",
-          "body": "The full 22-arcana chart: every position with its number, name and one-line meaning, including the karmic tail."
+          "body": "The full 22-arcana chart: every position with its number, name and one-line meaning, including the karmic tail.",
+          "title": "Destiny matrix calculator"
         },
         {
-          "title": "Karmic tail calculator",
-          "body": "Just the three tail positions that describe the pattern you are working through, on their own page."
+          "body": "Just the three tail positions that describe the pattern you are working through, on their own [karmic tail calculator](/karmic-tail-calculator/) page.",
+          "title": "Karmic tail calculator"
         },
         {
-          "title": "Compatibility calculator",
-          "body": "Two birth dates side by side, with the lines the two charts share."
+          "body": "Two birth dates side by side, with the lines the two charts share.",
+          "title": "Compatibility calculator"
         }
       ]
     },
