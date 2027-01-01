@@ -37,7 +37,7 @@ export default function HowToCalculatePage({ content }: NativeRouteProps) {
         <Section id="intro" level={1} title={content.h1} lead={content.heroText}>
           <CtaRow ctas={content.ctas} />
           <p className="ss-legal-updated">
-            Last updated: <time dateTime="2026-12-24">24 December 2026</time>
+            Last updated: <time dateTime="2026-12-27">27 December 2026</time>
           </p>
         </Section>
         {sections.map((section) => {
