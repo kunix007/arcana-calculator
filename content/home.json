@@ -55,6 +55,25 @@
       ]
     },
     {
+      "id": "arcana-chart",
+      "title": "Your arcana calculator chart: the 22 major arcana, with the year card",
+      "body": "Every number the calculator prints maps to one fixed card, so the result reads as a chart rather than a bare figure. The set is the 22 major arcana of the Rider Waite Smith deck: 1 The Magician, 2 The High Priestess, 3 The Empress, 4 The Emperor, 5 The Hierophant, 6 The Lovers, 7 The Chariot, 8 Strength, 9 The Hermit, 10 Wheel of Fortune, 11 Justice, 12 The Hanged Man, 13 Death, 14 Temperance, 15 The Devil, 16 The Tower, 17 The Star, 18 The Moon, 19 The Sun, 20 Judgement, 21 The World, and 22, read as The Fool (numbered 0 in most decks). The numbering is the same everywhere on the site, so a card you check here reads identically on the [destiny matrix calculator](/destiny-matrix-calculator/) and in the [arcana calculation methods](/methodology/) guide.",
+      "items": [
+        {
+          "title": "What the arcana calculator free chart contains",
+          "body": "The full chart runs all 22 positions of the destiny matrix from your date: the four corners, the diagonals and centre, the personality, love and money lines, and the karmic tail — each position with its arcana number, its card name and a one-line meaning. You can run the [arcana calculator free chart](/destiny-matrix-calculator/) as often as you like: it computes entirely in your browser, with no sign-up and no cap on use."
+        },
+        {
+          "title": "The year card in the chart",
+          "body": "The year of your birth enters the chart as its digit sum, reduced by the site's one rule: 1991 gives 1+9+9+1 = 20, Judgement, while a year whose digits sum to 26 reduces to 8, Strength. The yearly arcana — the card of the twelve months from one birthday to the next — is worked by hand on purpose, since it changes as the calendar moves: add the digits of your birth date (27 for the sample date 31 December 1991) to the digits of the year you are asking about (2+0+2+6 = 10 for 2026), then reduce once if the total is above 22: 27 + 10 = 37 → 3+7 = 10, Wheel of Fortune. The same date in 2027 gives 27 + 11 = 38 → 3+8 = 11, Justice. The full worked steps sit in the [methodology](/methodology/) guide."
+        },
+        {
+          "title": "Check every position before you read it",
+          "body": "This arcana chart calculator prints the sum that produced each position beside the position itself, so the whole chart can be re-done on paper in a minute. A chart only appears once the day, month and year are all valid: an empty field or an impossible date is caught with a message beside the field, and no position is ever guessed from partial input."
+        }
+      ]
+    },
+    {
       "id": "more-tools",
       "title": "Beyond the birth cards",
       "body": "Just the three tail positions that describe the pattern you are working through, on their own [karmic tail calculator](/karmic-tail-calculator/) page.",
